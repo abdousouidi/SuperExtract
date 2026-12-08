@@ -60,6 +60,7 @@ dev = [
   "python-multipart>=0.0.9",
   "onnxruntime>=1.17",
   "numpy>=1.24",
+  "psutil>=5.9",
 ]
 
 [project.urls]
