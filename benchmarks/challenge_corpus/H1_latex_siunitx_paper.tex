@@ -1,0 +1,43 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+
+\title{Cryogenic Characterization of Superconducting Quarter-Wave Microresonators}
+\author{SuperExtract Benchmark Suite}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+
+\section{Experimental Setup and Thin-Film Metrology}
+Resonator thickness was measured at \SI{12.5}{\micro\metre} across the sapphire wafer.
+Stage acceleration was calibrated at \SI{9.81 \pm 0.02}{\metre\per\second\squared} during cryogenic cooldown to \SI{15}{\milli\kelvin}.
+Thermal cycling spanned \SIrange[range-units=single,range-phrase=--]{10}{20}{\celsius}.
+Carrier flux reached \SI{1.5e-3}{\metre}.
+Detector area measured \SI{25}{\square\metre}.
+In the \negctrl{1st} and \negctrl{20th} benchmarks, \negctrl{1,000 kg} payloads logged \negctrl{100TFLOPs} in \negctrl{Section 2A}.
+
+\subsection{Microwave Impedance and Surface Roughness}
+Feedline resistance settled at \SI{4.7}{\kilo\ohm} while surface roughness measured \SI{10}{\angstrom} after deionized \negctrl{H2O} rinsing.
+
+\section{Superconducting Resonator Summary}
+\begin{table}[htbp]
+\centering
+\caption{Superconducting resonator metrics.}
+\label{tab:resonators}
+\begin{tabular}{lrrr}
+\toprule
+Resonator & Frequency (GHz) & Linewidth (kHz) & Temp (K) \\
+\midrule
+NbTiN-Q1 & 6.45 & 12.0 & 1.2 \\
+Al-Cav2 & 8.10 & 4.5 & 0.8 \\
+Ta-Film3 & 5.25 & 9.2 & 1.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}

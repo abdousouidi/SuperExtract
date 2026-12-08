@@ -1,0 +1,219 @@
+{
+  "papers_with_numeric_multiset_parity": 27,
+  "all_emitted_per_arm": 1597,
+  "claim_scored_papers": 15,
+  "papers_with_all_in_scope_observations_abstained": [
+    "PMC13378248",
+    "PMC13559541",
+    "PMC13566085",
+    "PMC13806508"
+  ],
+  "largest_abstention_share": 0.8163265306122449,
+  "largest_abstention_paper": "PMC13566085",
+  "in_scope_totals": {
+    "emitted": 418,
+    "retained": 222,
+    "abstained": 196,
+    "m3b_correct_all": 156,
+    "m3b_correct_retained": 146,
+    "m6_4_correct_retained": 167,
+    "wrong_to_right": 26,
+    "right_to_wrong": 5
+  },
+  "pooled_precision_lift_pp": 37.904651062545796,
+  "pooled_precision_lift_pp_leaving_out_each_paper": {
+    "PMC13036418": 43.20734587214251,
+    "PMC13159266": 36.0,
+    "PMC13194378": 43.5385036838387,
+    "PMC13273936": 38.79000359582884,
+    "PMC13353970": 38.34154351395731,
+    "PMC13378248": 39.44091149973502,
+    "PMC13481377": 38.092634538779976,
+    "PMC13530181": 38.6317781370227,
+    "PMC13559541": 37.36114755532231,
+    "PMC13566085": 14.760108946155459,
+    "PMC13660891": 37.904651062545796,
+    "PMC13667230": 39.23374025794883,
+    "PMC13696513": 38.201504444951,
+    "PMC13805448": 40.73798627002289,
+    "PMC13806508": 36.029245325727736
+  },
+  "retained_precision_lift_pp": 9.45945945945946,
+  "retained_precision_lift_bootstrap": {
+    "draws": 10000,
+    "seed": 42,
+    "paper_order": "ascending PMCID",
+    "draws_without_retained_claims": 0,
+    "percentile_95_ci_pp": [
+      -5.555555555555555,
+      28.620689655172413
+    ]
+  },
+  "per_paper": [
+    {
+      "pmcid": "PMC13036418",
+      "emitted": 15,
+      "retained": 15,
+      "abstained": 0,
+      "m3b_correct_all": 5,
+      "m3b_correct_retained": 5,
+      "m6_4_correct_retained": 0,
+      "wrong_to_right": 0,
+      "right_to_wrong": 5
+    },
+    {
+      "pmcid": "PMC13159266",
+      "emitted": 18,
+      "retained": 18,
+      "abstained": 0,
+      "m3b_correct_all": 0,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 14,
+      "wrong_to_right": 14,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13194378",
+      "emitted": 39,
+      "retained": 39,
+      "abstained": 0,
+      "m3b_correct_all": 0,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 12,
+      "wrong_to_right": 12,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13273936",
+      "emitted": 6,
+      "retained": 6,
+      "abstained": 0,
+      "m3b_correct_all": 3,
+      "m3b_correct_retained": 3,
+      "m6_4_correct_retained": 3,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13353970",
+      "emitted": 12,
+      "retained": 12,
+      "abstained": 0,
+      "m3b_correct_all": 12,
+      "m3b_correct_retained": 12,
+      "m6_4_correct_retained": 12,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13378248",
+      "emitted": 10,
+      "retained": 0,
+      "abstained": 10,
+      "m3b_correct_all": 10,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 0,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13481377",
+      "emitted": 5,
+      "retained": 5,
+      "abstained": 0,
+      "m3b_correct_all": 5,
+      "m3b_correct_retained": 5,
+      "m6_4_correct_retained": 5,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13530181",
+      "emitted": 21,
+      "retained": 21,
+      "abstained": 0,
+      "m3b_correct_all": 21,
+      "m3b_correct_retained": 21,
+      "m6_4_correct_retained": 21,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13559541",
+      "emitted": 6,
+      "retained": 0,
+      "abstained": 6,
+      "m3b_correct_all": 0,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 0,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13566085",
+      "emitted": 160,
+      "retained": 0,
+      "abstained": 160,
+      "m3b_correct_all": 0,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 0,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13660891",
+      "emitted": 0,
+      "retained": 0,
+      "abstained": 0,
+      "m3b_correct_all": 0,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 0,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13667230",
+      "emitted": 60,
+      "retained": 60,
+      "abstained": 0,
+      "m3b_correct_all": 60,
+      "m3b_correct_retained": 60,
+      "m6_4_correct_retained": 60,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13696513",
+      "emitted": 8,
+      "retained": 8,
+      "abstained": 0,
+      "m3b_correct_all": 8,
+      "m3b_correct_retained": 8,
+      "m6_4_correct_retained": 8,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13805448",
+      "emitted": 38,
+      "retained": 38,
+      "abstained": 0,
+      "m3b_correct_all": 32,
+      "m3b_correct_retained": 32,
+      "m6_4_correct_retained": 32,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    },
+    {
+      "pmcid": "PMC13806508",
+      "emitted": 20,
+      "retained": 0,
+      "abstained": 20,
+      "m3b_correct_all": 0,
+      "m3b_correct_retained": 0,
+      "m6_4_correct_retained": 0,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0
+    }
+  ]
+}

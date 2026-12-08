@@ -1,0 +1,282 @@
+{
+  "doc_id": "H3_multipage_stitched_table",
+  "pdf": "H3_multipage_stitched_table.pdf",
+  "pages": 2,
+  "reference_text": "Aerospace Structural Alloy Tensile Datasheet\n1. Elevated-Temperature Uniaxial Tensile Campaign\nUniaxial tensile characterization was conducted across six aerospace alloys under isothermal chamber control. The primary alloy matrix begins at the bottom of page one and continues directly at the top of page two.\nTable 1: Aerospace alloy tensile properties across page boundary\nSpecimen Yield Strength (MPa) Elongation (%) Test Temp (K)\nTi-6Al-4V 880.0 14.5 300.0\nInconel-718 1035.0 18.2 650.0\nSS-316L 290.0 42.0 295.0\nAl-7075 505.0 11.0 298.0\nCu-Be2 1100.0 6.5 310.0\nMg-AZ31 200.0 15.0 305.0\nPost-fracture fractography confirmed ductile dimple rupture across all six specimens.",
+  "ordered_anchors": [
+    "Aerospace Structural Alloy Tensile Datasheet",
+    "1. Elevated-Temperature Uniaxial Tensile Campaign",
+    "Ti-6Al-4V",
+    "Inconel-718",
+    "SS-316L",
+    "Al-7075",
+    "Cu-Be2",
+    "Mg-AZ31",
+    "Post-fracture fractography"
+  ],
+  "headings": [
+    [
+      1,
+      "Aerospace Structural Alloy Tensile Datasheet"
+    ],
+    [
+      2,
+      "1. Elevated-Temperature Uniaxial Tensile Campaign"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Specimen",
+        "Yield Strength (MPa)",
+        "Elongation (%)",
+        "Test Temp (K)"
+      ],
+      [
+        "Ti-6Al-4V",
+        "880.0",
+        "14.5",
+        "300.0"
+      ],
+      [
+        "Inconel-718",
+        "1035.0",
+        "18.2",
+        "650.0"
+      ],
+      [
+        "SS-316L",
+        "290.0",
+        "42.0",
+        "295.0"
+      ],
+      [
+        "Al-7075",
+        "505.0",
+        "11.0",
+        "298.0"
+      ],
+      [
+        "Cu-Be2",
+        "1100.0",
+        "6.5",
+        "310.0"
+      ],
+      [
+        "Mg-AZ31",
+        "200.0",
+        "15.0",
+        "305.0"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Aerospace alloy tensile properties across page boundary"
+  ],
+  "si_quantities": [
+    {
+      "value": 880.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 14.5,
+      "unit": "%"
+    },
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 1035.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 18.2,
+      "unit": "%"
+    },
+    {
+      "value": 650.0,
+      "unit": "K"
+    },
+    {
+      "value": 290.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 42.0,
+      "unit": "%"
+    },
+    {
+      "value": 295.0,
+      "unit": "K"
+    },
+    {
+      "value": 505.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 11.0,
+      "unit": "%"
+    },
+    {
+      "value": 298.0,
+      "unit": "K"
+    },
+    {
+      "value": 1100.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 6.5,
+      "unit": "%"
+    },
+    {
+      "value": 310.0,
+      "unit": "K"
+    },
+    {
+      "value": 200.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 15.0,
+      "unit": "%"
+    },
+    {
+      "value": 305.0,
+      "unit": "K"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Ti-6Al-4V",
+      "property_name": "Yield Strength",
+      "value": 880.0,
+      "unit": "MPa",
+      "condition": "Test Temp = 300 K"
+    },
+    {
+      "entity": "Ti-6Al-4V",
+      "property_name": "Elongation",
+      "value": 14.5,
+      "unit": "%",
+      "condition": "Test Temp = 300 K"
+    },
+    {
+      "entity": "Ti-6Al-4V",
+      "property_name": "Test Temp",
+      "value": 300.0,
+      "unit": "K",
+      "condition": null
+    },
+    {
+      "entity": "Inconel-718",
+      "property_name": "Yield Strength",
+      "value": 1035.0,
+      "unit": "MPa",
+      "condition": "Test Temp = 650 K"
+    },
+    {
+      "entity": "Inconel-718",
+      "property_name": "Elongation",
+      "value": 18.2,
+      "unit": "%",
+      "condition": "Test Temp = 650 K"
+    },
+    {
+      "entity": "Inconel-718",
+      "property_name": "Test Temp",
+      "value": 650.0,
+      "unit": "K",
+      "condition": null
+    },
+    {
+      "entity": "SS-316L",
+      "property_name": "Yield Strength",
+      "value": 290.0,
+      "unit": "MPa",
+      "condition": "Test Temp = 295 K"
+    },
+    {
+      "entity": "SS-316L",
+      "property_name": "Elongation",
+      "value": 42.0,
+      "unit": "%",
+      "condition": "Test Temp = 295 K"
+    },
+    {
+      "entity": "SS-316L",
+      "property_name": "Test Temp",
+      "value": 295.0,
+      "unit": "K",
+      "condition": null
+    },
+    {
+      "entity": "Al-7075",
+      "property_name": "Yield Strength",
+      "value": 505.0,
+      "unit": "MPa",
+      "condition": "Test Temp = 298 K"
+    },
+    {
+      "entity": "Al-7075",
+      "property_name": "Elongation",
+      "value": 11.0,
+      "unit": "%",
+      "condition": "Test Temp = 298 K"
+    },
+    {
+      "entity": "Al-7075",
+      "property_name": "Test Temp",
+      "value": 298.0,
+      "unit": "K",
+      "condition": null
+    },
+    {
+      "entity": "Cu-Be2",
+      "property_name": "Yield Strength",
+      "value": 1100.0,
+      "unit": "MPa",
+      "condition": "Test Temp = 310 K"
+    },
+    {
+      "entity": "Cu-Be2",
+      "property_name": "Elongation",
+      "value": 6.5,
+      "unit": "%",
+      "condition": "Test Temp = 310 K"
+    },
+    {
+      "entity": "Cu-Be2",
+      "property_name": "Test Temp",
+      "value": 310.0,
+      "unit": "K",
+      "condition": null
+    },
+    {
+      "entity": "Mg-AZ31",
+      "property_name": "Yield Strength",
+      "value": 200.0,
+      "unit": "MPa",
+      "condition": "Test Temp = 305 K"
+    },
+    {
+      "entity": "Mg-AZ31",
+      "property_name": "Elongation",
+      "value": 15.0,
+      "unit": "%",
+      "condition": "Test Temp = 305 K"
+    },
+    {
+      "entity": "Mg-AZ31",
+      "property_name": "Test Temp",
+      "value": 305.0,
+      "unit": "K",
+      "condition": null
+    }
+  ],
+  "citations": [],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

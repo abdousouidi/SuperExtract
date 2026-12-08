@@ -1,0 +1,148 @@
+{
+  "funnel": {
+    "total_papers": 27,
+    "total_jats_tables": 102,
+    "admitted_claim_tables": 25,
+    "claim_papers": 15,
+    "total_candidate_items": 740,
+    "admitted_gold_claims": 411
+  },
+  "position_and_case_sensitive_tables": {
+    "superextract_apex_m6_4": {
+      "pos_table_f1": 0.6170229046356264,
+      "cs_html_teds": 0.8449747186376754
+    },
+    "superextract_m3b": {
+      "pos_table_f1": 0.6170229046356264,
+      "cs_html_teds": 0.8449747186376754
+    },
+    "superextract_ultra": {
+      "pos_table_f1": 0.6013222858084473,
+      "cs_html_teds": 0.8029551480745517
+    },
+    "superextract_universal": {
+      "pos_table_f1": 0.6093303798553654,
+      "cs_html_teds": 0.8022070307400632
+    },
+    "docling": {
+      "pos_table_f1": 0.6740360539934706,
+      "cs_html_teds": 0.8651246608671905
+    },
+    "pymupdf4llm": {
+      "pos_table_f1": 0.4885737708089622,
+      "cs_html_teds": 0.8122161973041858
+    },
+    "pdfplumber": {
+      "pos_table_f1": 0.2533751320394617,
+      "cs_html_teds": 0.35615069066156635
+    }
+  },
+  "paired_pos_and_cs_ci": {
+    "apex_minus_docling": {
+      "pos_table_f1": [
+        -0.057013149357844205,
+        -0.14490809953125475,
+        0.036020719737020375
+      ],
+      "cs_html_teds": [
+        -0.020149942229515123,
+        -0.11076491469167529,
+        0.07416730456011257
+      ]
+    },
+    "apex_minus_pymupdf4llm": {
+      "pos_table_f1": [
+        0.12844913382666417,
+        0.03443974109745306,
+        0.22665280280776456
+      ],
+      "cs_html_teds": [
+        0.03275852133348957,
+        -0.04424851087550712,
+        0.10947805665959871
+      ]
+    },
+    "apex_minus_pdfplumber": {
+      "pos_table_f1": [
+        0.36364777259616465,
+        0.1915041304387697,
+        0.534828578627957
+      ],
+      "cs_html_teds": [
+        0.4888240279761091,
+        0.33977601644889904,
+        0.6340774569435044
+      ]
+    },
+    "apex_minus_superextract_universal": {
+      "pos_table_f1": [
+        0.007692524780260975,
+        -0.05277007686667506,
+        0.06405124213906462
+      ],
+      "cs_html_teds": [
+        0.04276768789761219,
+        -0.010938879255310608,
+        0.09477009557819303
+      ]
+    },
+    "apex_minus_superextract_ultra": {
+      "pos_table_f1": [
+        0.015700618827179085,
+        -0.035197860108178526,
+        0.0705054036293131
+      ],
+      "cs_html_teds": [
+        0.04201957056312368,
+        -0.006651088077279833,
+        0.09101450287706055
+      ]
+    }
+  },
+  "adapter_fixed_cached_claims": {
+    "superextract_ultra": {
+      "claim_papers": 15,
+      "correct": 136,
+      "emitted": 413,
+      "gold": 411,
+      "abstained": 226,
+      "accepted": 0,
+      "claim_f1_pooled": 0.3300970873786408,
+      "claim_f1_macro": 0.43143038591955,
+      "selective_precision": 0.7272727272727273,
+      "coverage": 0.45278450363196127,
+      "gold_recall": 0.3309002433090024
+    },
+    "superextract_universal": {
+      "claim_papers": 15,
+      "correct": 142,
+      "emitted": 413,
+      "gold": 411,
+      "abstained": 196,
+      "accepted": 0,
+      "claim_f1_pooled": 0.3446601941747573,
+      "claim_f1_macro": 0.43911626728964187,
+      "selective_precision": 0.6543778801843319,
+      "coverage": 0.5254237288135594,
+      "gold_recall": 0.34549878345498786
+    }
+  },
+  "matched_coverage_decomposition": {
+    "gold": 411,
+    "m3b_all_emitted": 418,
+    "m3b_all_correct": 156,
+    "m3b_all_precision": 0.37320574162679426,
+    "m3b_matched_emitted": 222,
+    "m3b_matched_correct": 146,
+    "m3b_matched_precision": 0.6576576576576577,
+    "m64_non_abstained_emitted": 222,
+    "m64_non_abstained_correct": 167,
+    "m64_non_abstained_precision": 0.7522522522522522,
+    "m64_abstained": 196,
+    "m64_auto_accepted": 0,
+    "m64_output_coverage": 0.5311004784688995,
+    "m64_gold_recall": 0.40632603406326034,
+    "abstention_selection_lift_pp": 28.445191603086347,
+    "binding_at_matched_coverage_lift_pp": 9.459459459459453
+  }
+}

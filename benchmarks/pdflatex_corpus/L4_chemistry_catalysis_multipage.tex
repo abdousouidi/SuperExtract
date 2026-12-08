@@ -1,0 +1,81 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,multirow,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+\newcommand{\docdoi}[1]{\par\noindent\textbf{DOI:} \href{https://doi.org/#1}{#1}\par}
+
+\title{Enthalpic Stabilization and Turnover Kinetics in Single-Atom Heterogeneous Catalysis}
+\author{Amara Patel \and Lukas Weber}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+\docdoi{10.1002/anie.202601847}
+
+\begin{abstract}
+Operando microcalorimetry confirmed that Pt1-CeO2 adsorption reaction enthalpy
+reached \qty{-42.8}{kJ.mol^{-1}} across a reactor temperature window spanning
+\qtyrange[range-units=single,range-phrase=--]{320}{450}{\kelvin}~\cite{flytzani2019,qiao2011}.
+\end{abstract}
+
+\section{Reactor Conditioning and Enthalpy Profiling}
+Fixed-bed syngas feeds were regulated at an operating pressure of \qty{2.4}{MPa}
+and volumetric flow rate of \qty{45.0}{mL.min^{-1}}~\cite{flytzani2019}.
+Control runs in \negctrl{Section 2A} archived the \negctrl{1st} breakthrough pulse
+over \negctrl{H2O}-saturated support pellets.
+Apparent Arrhenius turnover follows Eq.~\eqref{eq:arrhenius}:
+\begin{equation}
+k_{\mathrm{TOF}} = A \exp\left(-\frac{E_a}{RT}\right)
+\label{eq:arrhenius}
+\end{equation}
+
+\section{Cross-Page Catalyst Screening Matrix}
+Table~\ref{tab:catalysts} initiates on page one and continues at the top of page two with
+identical column headers for deterministic multi-page table stitching~\cite{qiao2011,mitchell2021}.
+
+\vspace{2.4in}
+
+\begin{table}[h!]
+\centering
+\caption{Single-atom catalyst enthalpy, operating temperature, and selectivity.}
+\label{tab:catalysts}
+\begin{tabular}{lccc}
+\toprule
+Catalyst & Enthalpy (\unit{kJ.mol^{-1}}) & Temperature (\unit{K}) & Selectivity (\unit{\percent}) \\
+\midrule
+Pt1-CeO2 & -42.8 & 385.0 & 96.4 \\
+Pd1-Al2O3 & -36.5 & 410.0 & 91.2 \\
+Rh1-ZrO2 & -49.1 & 360.0 & 94.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\newpage
+
+\begin{table}[h!]
+\centering
+\textbf{Table 1 (continued)}\\[4pt]
+\begin{tabular}{lccc}
+\toprule
+Catalyst & Enthalpy (\unit{kJ.mol^{-1}}) & Temperature (\unit{K}) & Selectivity (\unit{\percent}) \\
+\midrule
+Au1-TiO2 & -28.4 & 335.0 & 88.5 \\
+Ir1-MgO & -51.2 & 440.0 & 93.1 \\
+Ru1-SiO2 & -39.0 & 395.0 & 90.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Active-Site Stability and Desorption}
+Post-reaction desorption confirmed that Ir1-MgO retained \qty{93.1}{\percent} selectivity
+after \qty{120.0}{h} continuous stream operation~\cite{mitchell2021}.
+
+\begin{thebibliography}{9}
+\bibitem{flytzani2019} M. Flytzani-Stephanopoulos, Single-atom catalysis on oxide supports, \emph{Acc. Chem. Res.} 52, 2750 (2019).
+\bibitem{qiao2011} B. Qiao et al., Single-atom catalysis of CO oxidation using Pt1/FeOx, \emph{Nat. Chem.} 3, 634 (2011).
+\bibitem{mitchell2021} S. Mitchell and J. Perez-Ramirez, Single atom catalysis: a decade of progress, \emph{Nat. Commun.} 12, 1110 (2021).
+\end{thebibliography}
+\end{document}

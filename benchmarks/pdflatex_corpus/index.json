@@ -1,0 +1,85 @@
+{
+  "corpus_name": "SuperExtract Real pdflatex Scientific Corpus (L1-L6)",
+  "version": "1.0.0",
+  "count": 6,
+  "documents": [
+    {
+      "doc_id": "L1_physics_thermal_twocol",
+      "pdf": "L1_physics_thermal_twocol.pdf",
+      "tex": "L1_physics_thermal_twocol.tex",
+      "gt": "L1_physics_thermal_twocol.gt.json",
+      "pages": 2,
+      "tables": 1,
+      "captions": 1,
+      "si_quantities": 18,
+      "relational_measurements": 18,
+      "citations": 6,
+      "negative_controls": 3
+    },
+    {
+      "doc_id": "L2_biomed_pharmacology",
+      "pdf": "L2_biomed_pharmacology.pdf",
+      "tex": "L2_biomed_pharmacology.tex",
+      "gt": "L2_biomed_pharmacology.gt.json",
+      "pages": 1,
+      "tables": 1,
+      "captions": 1,
+      "si_quantities": 19,
+      "relational_measurements": 19,
+      "citations": 4,
+      "negative_controls": 4
+    },
+    {
+      "doc_id": "L3_electrochem_batteries",
+      "pdf": "L3_electrochem_batteries.pdf",
+      "tex": "L3_electrochem_batteries.tex",
+      "gt": "L3_electrochem_batteries.gt.json",
+      "pages": 1,
+      "tables": 1,
+      "captions": 1,
+      "si_quantities": 18,
+      "relational_measurements": 17,
+      "citations": 4,
+      "negative_controls": 3
+    },
+    {
+      "doc_id": "L4_chemistry_catalysis_multipage",
+      "pdf": "L4_chemistry_catalysis_multipage.pdf",
+      "tex": "L4_chemistry_catalysis_multipage.tex",
+      "gt": "L4_chemistry_catalysis_multipage.gt.json",
+      "pages": 2,
+      "tables": 1,
+      "captions": 1,
+      "si_quantities": 24,
+      "relational_measurements": 24,
+      "citations": 6,
+      "negative_controls": 3
+    },
+    {
+      "doc_id": "L5_ml_systems_benchmarks",
+      "pdf": "L5_ml_systems_benchmarks.pdf",
+      "tex": "L5_ml_systems_benchmarks.tex",
+      "gt": "L5_ml_systems_benchmarks.gt.json",
+      "pages": 2,
+      "tables": 1,
+      "captions": 1,
+      "si_quantities": 16,
+      "relational_measurements": 16,
+      "citations": 6,
+      "negative_controls": 7
+    },
+    {
+      "doc_id": "L6_metrology_uncertainty",
+      "pdf": "L6_metrology_uncertainty.pdf",
+      "tex": "L6_metrology_uncertainty.tex",
+      "gt": "L6_metrology_uncertainty.gt.json",
+      "pages": 1,
+      "tables": 1,
+      "captions": 1,
+      "si_quantities": 15,
+      "relational_measurements": 15,
+      "citations": 10,
+      "negative_controls": 4
+    }
+  ]
+}

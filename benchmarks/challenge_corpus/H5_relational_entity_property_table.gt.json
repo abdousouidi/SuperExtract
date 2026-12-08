@@ -1,0 +1,219 @@
+{
+  "doc_id": "H5_relational_entity_property_table",
+  "pdf": "H5_relational_entity_property_table.pdf",
+  "pages": 1,
+  "reference_text": "Heterogeneous Catalysis Turnover and Reactor Geometry Report\n1. Catalytic Activation Kinetics\nPlatinum catalyst activation energy reached 65.0 kJ/mol at 500 K.\nTable 1: Catalyst turnover performance\nCatalyst Turnover Freq (Hz) Selectivity (%) Temp (°C)\nPt-Al2O3 14.2 94.5 220.0\nPd-C 8.6 89.0 180.0\nRh-SiO2 21.5 97.2 250.0\n2. Fixed-Bed Reactor Calibration\nTable 2: Reactor Geometry\nParameter Measured Value Unit\nBed Length 0.45 m\nPore Diameter 12.0 nm",
+  "ordered_anchors": [
+    "Heterogeneous Catalysis Turnover and Reactor Geometry Report",
+    "1. Catalytic Activation Kinetics",
+    "65.0 kJ/mol",
+    "Table 1: Catalyst turnover performance",
+    "Pt-Al2O3",
+    "Rh-SiO2",
+    "2. Fixed-Bed Reactor Calibration",
+    "Table 2: Reactor Geometry",
+    "Bed Length",
+    "Pore Diameter"
+  ],
+  "headings": [
+    [
+      1,
+      "Heterogeneous Catalysis Turnover and Reactor Geometry Report"
+    ],
+    [
+      2,
+      "1. Catalytic Activation Kinetics"
+    ],
+    [
+      2,
+      "2. Fixed-Bed Reactor Calibration"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Catalyst",
+        "Turnover Freq (Hz)",
+        "Selectivity (%)",
+        "Temp (°C)"
+      ],
+      [
+        "Pt-Al2O3",
+        "14.2",
+        "94.5",
+        "220.0"
+      ],
+      [
+        "Pd-C",
+        "8.6",
+        "89.0",
+        "180.0"
+      ],
+      [
+        "Rh-SiO2",
+        "21.5",
+        "97.2",
+        "250.0"
+      ]
+    ],
+    [
+      [
+        "Parameter",
+        "Measured Value",
+        "Unit"
+      ],
+      [
+        "Bed Length",
+        "0.45",
+        "m"
+      ],
+      [
+        "Pore Diameter",
+        "12.0",
+        "nm"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Catalyst turnover performance",
+    "Table 2: Reactor Geometry"
+  ],
+  "si_quantities": [
+    {
+      "value": 65.0,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 500.0,
+      "unit": "K"
+    },
+    {
+      "value": 14.2,
+      "unit": "Hz"
+    },
+    {
+      "value": 94.5,
+      "unit": "%"
+    },
+    {
+      "value": 220.0,
+      "unit": "°C"
+    },
+    {
+      "value": 8.6,
+      "unit": "Hz"
+    },
+    {
+      "value": 89.0,
+      "unit": "%"
+    },
+    {
+      "value": 180.0,
+      "unit": "°C"
+    },
+    {
+      "value": 21.5,
+      "unit": "Hz"
+    },
+    {
+      "value": 97.2,
+      "unit": "%"
+    },
+    {
+      "value": 250.0,
+      "unit": "°C"
+    },
+    {
+      "value": 0.45,
+      "unit": "m"
+    },
+    {
+      "value": 12.0,
+      "unit": "nm"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Platinum catalyst",
+      "property_name": "activation energy",
+      "value": 65.0,
+      "unit": "kJ/mol"
+    },
+    {
+      "entity": "Platinum catalyst",
+      "property_name": "temperature",
+      "value": 500.0,
+      "unit": "K"
+    },
+    {
+      "entity": "Pt-Al2O3",
+      "property_name": "Turnover Freq",
+      "value": 14.2,
+      "unit": "Hz"
+    },
+    {
+      "entity": "Pt-Al2O3",
+      "property_name": "Selectivity",
+      "value": 94.5,
+      "unit": "%"
+    },
+    {
+      "entity": "Pt-Al2O3",
+      "property_name": "Temp",
+      "value": 220.0,
+      "unit": "°C"
+    },
+    {
+      "entity": "Pd-C",
+      "property_name": "Turnover Freq",
+      "value": 8.6,
+      "unit": "Hz"
+    },
+    {
+      "entity": "Pd-C",
+      "property_name": "Selectivity",
+      "value": 89.0,
+      "unit": "%"
+    },
+    {
+      "entity": "Pd-C",
+      "property_name": "Temp",
+      "value": 180.0,
+      "unit": "°C"
+    },
+    {
+      "entity": "Rh-SiO2",
+      "property_name": "Turnover Freq",
+      "value": 21.5,
+      "unit": "Hz"
+    },
+    {
+      "entity": "Rh-SiO2",
+      "property_name": "Selectivity",
+      "value": 97.2,
+      "unit": "%"
+    },
+    {
+      "entity": "Rh-SiO2",
+      "property_name": "Temp",
+      "value": 250.0,
+      "unit": "°C"
+    },
+    {
+      "entity": "Table 2: Reactor Geometry",
+      "property_name": "Bed Length",
+      "value": 0.45,
+      "unit": "m"
+    },
+    {
+      "entity": "Table 2: Reactor Geometry",
+      "property_name": "Pore Diameter",
+      "value": 12.0,
+      "unit": "nm"
+    }
+  ],
+  "citations": [],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

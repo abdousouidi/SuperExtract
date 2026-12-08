@@ -1,0 +1,26 @@
+{
+  "title": "SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.1.0",
+  "publication_date": "2026-12-08",
+  "creators": [
+    {
+      "name": "Souidi, Mohamed Abdou",
+      "affiliation": "Faculty of Mathematics, Computer Science and Telecommunications, University of Saida Dr. Moulay Tahar, Saida 20000, Algeria",
+      "orcid": "0000-0002-7034-9115"
+    }
+  ],
+  "description": "Open-source native-PDF scientific table extraction, SI unit normalization, measurement conservation auditing, opt-in copy-on-write /ToUnicode CMap repair, and deterministic structural abstention engine accompanying the IJDAR 2026 article. Includes the frozen STM-Eval manifest, SHA-256 verification seals, author-generated synthetic and CMap stress suites, and reproduction scripts (no third-party CC-BY-NC/ND article PDFs or XMLs are redistributed).",
+  "keywords": [
+    "table structure recognition",
+    "scientific document analysis",
+    "measurement auditing",
+    "SI unit normalization",
+    "selective abstention",
+    "PDF extraction",
+    "IJDAR"
+  ],
+  "notes": "SuperExtract source code and author-generated fixtures are MIT-licensed. Mandatory dependency PyMuPDF is distributed separately under GNU AGPL-3.0 (or commercial license). Third-party open-access PMC/OmniDocBench articles are excluded and retrieved directly from upstream via the provided manifests and SHA-256 seals."
+}

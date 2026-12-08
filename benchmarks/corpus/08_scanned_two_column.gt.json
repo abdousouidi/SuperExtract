@@ -1,0 +1,30 @@
+{
+  "doc_id": "08_scanned_two_column",
+  "pdf": "08_scanned_two_column.pdf",
+  "pages": 1,
+  "reference_text": "SCANNED TWO COLUMN STUDY\nSCAN_LEFT_1\nPrimary beam voltage reached 24.5 kV.\nThermal drift remained minimal.\nSCAN_LEFT_2\nSCAN_RIGHT_1\nCarrier frequency settled at 450 MHz.\nSignal stability was verified.\nSCAN_RIGHT_2",
+  "ordered_anchors": [
+    "SCANNED TWO COLUMN STUDY",
+    "SCAN_LEFT_1",
+    "SCAN_LEFT_2",
+    "SCAN_RIGHT_1",
+    "SCAN_RIGHT_2"
+  ],
+  "headings": [],
+  "tables": [],
+  "si_quantities": [
+    {
+      "value": 24.5,
+      "unit": "kV"
+    },
+    {
+      "value": 450.0,
+      "unit": "MHz"
+    }
+  ],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": [
+    1
+  ]
+}

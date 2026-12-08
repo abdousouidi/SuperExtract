@@ -1,0 +1,64 @@
+{
+  "doc_id": "02_two_column_paper",
+  "pdf": "02_two_column_paper.pdf",
+  "pages": 3,
+  "reference_text": "Layout-Aware Column Segmentation in Dense Scientific Manuscripts\nAbstract\nTwo-column typesetting frequently misleads naive extraction pipelines into interleaving horizontally adjacent lines across central column gutters.\n1. Introduction\nLEFT_ANCHOR_1 begins the primary narrative column on page one with deterministic spatial separation from the adjacent column. LEFT_ANCHOR_2 concludes the left column exposition before reading order transitions rightward.\n2. Related Work\nRIGHT_ANCHOR_1 opens the second column on page one after the full-width abstract banner and left column finish. RIGHT_ANCHOR_2 summarizes baseline text-stream extractors that fail when gutter gaps shrink below standard margins.\n3. Column Topology Algorithm\nLEFT_ANCHOR_3 details recursive XY-cut projection profiles computed in 15.4 ms per page without requiring neural layout models.\n4. Empirical Ablation\nRIGHT_ANCHOR_3 demonstrates how stripping repeating running headers restores clean reading flow across multi-page IEEE proceedings.\n5. Error Analysis\nLEFT_ANCHOR_4 examines residual boundary edge cases near inline figure captions and narrow multi-panel legends.\n6. Conclusion\nRIGHT_ANCHOR_4 closes the benchmark manuscript and confirms consistent column ordering across all three pages.",
+  "ordered_anchors": [
+    "Layout-Aware Column Segmentation",
+    "Abstract",
+    "LEFT_ANCHOR_1",
+    "LEFT_ANCHOR_2",
+    "RIGHT_ANCHOR_1",
+    "RIGHT_ANCHOR_2",
+    "LEFT_ANCHOR_3",
+    "RIGHT_ANCHOR_3",
+    "LEFT_ANCHOR_4",
+    "RIGHT_ANCHOR_4"
+  ],
+  "headings": [
+    [
+      1,
+      "Layout-Aware Column Segmentation in Dense Scientific Manuscripts"
+    ],
+    [
+      2,
+      "Abstract"
+    ],
+    [
+      2,
+      "1. Introduction"
+    ],
+    [
+      2,
+      "2. Related Work"
+    ],
+    [
+      2,
+      "3. Column Topology Algorithm"
+    ],
+    [
+      2,
+      "4. Empirical Ablation"
+    ],
+    [
+      2,
+      "5. Error Analysis"
+    ],
+    [
+      2,
+      "6. Conclusion"
+    ]
+  ],
+  "tables": [],
+  "si_quantities": [
+    {
+      "value": 15.4,
+      "unit": "ms"
+    }
+  ],
+  "negative_controls": [],
+  "expected_headers_footers": [
+    "Journal of Scientific Extraction — 2026"
+  ],
+  "scanned_pages": []
+}

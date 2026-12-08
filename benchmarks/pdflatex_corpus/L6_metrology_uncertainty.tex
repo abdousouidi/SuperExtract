@@ -1,0 +1,61 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,multirow,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+\newcommand{\docdoi}[1]{\par\noindent\textbf{DOI:} \href{https://doi.org/#1}{#1}\par}
+
+\title{Quantum Hall Resistance Traceability and Cryogenic Thermal Expansion Standards}
+\author{Claire Dubois \and Hans-Peter Richter}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+\docdoi{10.1088/1681-7575/ad4b12}
+
+\begin{abstract}
+Interferometric dilatometry determined that Zerodur-M thermal expansion coefficient
+measured \qty{-3.4e-5}{K^{-1}} with annual calibration drift of \qty{1.25}{ppm}~\cite{bipm2019,nist2022}.
+Manganin-Cu electrical resistivity averaged \qty{18.4}{\micro\ohm\cdot\centi\metre}
+against Josephson reference voltage of \qty{1.00024 +- 0.00005}{V}~\cite{taylor2008}.
+\end{abstract}
+
+\section{Josephson Array and Resistance Bridge Calibration}
+Primary standard resistance was maintained at \qty{100.012 +- 0.004}{\ohm} across a
+thermostated oil bath spanning \qtyrange[range-units=single,range-phrase=--]{273.15}{373.15}{\kelvin}~\cite{klitzing1980,bipm2019}.
+Reference audits in \negctrl{Section 2A} archived the \negctrl{1st} and \negctrl{20th}
+inter-laboratory transfers from the \negctrl{2020s} campaign~\cite{nist2022,taylor2008,jeanneret2009}.
+Combined standard uncertainty propagates via Eq.~\eqref{eq:gum}:
+\begin{equation}
+u_c^2(y) = \sum_{i=1}^{N} \left(\frac{\partial f}{\partial x_i}\right)^2 u^2(x_i)
+\label{eq:gum}
+\end{equation}
+
+\section{Reference Alloy Calibration Summary}
+Table~\ref{tab:metrology} compiles thermal expansion, resistivity, and drift across reference alloys~\cite{bipm2019,jeanneret2009}.
+
+\begin{table}[htbp]
+\centering
+\caption{Precision metrology alloy calibration coefficients and drift.}
+\label{tab:metrology}
+\begin{tabular}{lccc}
+\toprule
+Alloy & CTE (\unit{K^{-1}}) & Resistivity (\unit{\micro\ohm\cdot\centi\metre}) & Drift (\unit{ppm}) \\
+\midrule
+Invar-36 & 1.2e-6 & 78.5 & 0.85 \\
+Zerodur-M & -3.4e-5 & 12.4 & 0.42 \\
+Manganin-Cu & 1.5e-5 & 43.2 & 1.25 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{bipm2019} BIPM, \emph{The International System of Units (SI)}, 9th ed. (2019).
+\bibitem{nist2022} NIST Special Publication 330, Guide for the Use of the SI (2022).
+\bibitem{taylor2008} B. N. Taylor and A. Thompson, Uncertainty in Measurement, \emph{Metrologia} 45 (2008).
+\bibitem{klitzing1980} K. v. Klitzing et al., New method for high-accuracy determination of fine-structure constant, \emph{Phys. Rev. Lett.} 45, 494 (1980).
+\bibitem{jeanneret2009} B. Jeanneret and S. P. Benz, Application of the Josephson effect in electrical metrology, \emph{Eur. Phys. J. Spec. Top.} 172, 181 (2009).
+\end{thebibliography}
+\end{document}

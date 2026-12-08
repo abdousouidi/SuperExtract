@@ -1,0 +1,159 @@
+{
+  "doc_id": "03_tables_bordered_and_booktabs",
+  "pdf": "03_tables_bordered_and_booktabs.pdf",
+  "pages": 2,
+  "reference_text": "Experimental Material Properties\n1. Tensile Specimen Measurements\nTable 1 summarizes specimens conditioned at constant laboratory humidity prior to tensile loading.\nSpecimen Modulus (GPa) Thickness (mm) Temp (°C)\nAlloy-A1 71.5 1.20 22.0\nAlloy-B2 114.0 0.85 25.0\nPolymer-C3 3.4 2.50 23.5\n2. Thermal Conductivity Calibration\nTable 2 uses LaTeX booktabs rules separating header and body rows without vertical dividers.\nMaterial Conductivity (W/mK) Density (g/cm³) Peak Freq (MHz)\nCopper-OFHC 398.0 8.96 12.5\nSilicon-Mono 148.0 2.33 45.0\nAlumina-99 30.5 3.95 88.2",
+  "ordered_anchors": [
+    "Experimental Material Properties",
+    "Alloy-A1",
+    "Polymer-C3",
+    "2. Thermal Conductivity Calibration",
+    "Copper-OFHC",
+    "Alumina-99"
+  ],
+  "headings": [
+    [
+      1,
+      "Experimental Material Properties"
+    ],
+    [
+      2,
+      "1. Tensile Specimen Measurements"
+    ],
+    [
+      2,
+      "2. Thermal Conductivity Calibration"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Specimen",
+        "Modulus (GPa)",
+        "Thickness (mm)",
+        "Temp (°C)"
+      ],
+      [
+        "Alloy-A1",
+        "71.5",
+        "1.20",
+        "22.0"
+      ],
+      [
+        "Alloy-B2",
+        "114.0",
+        "0.85",
+        "25.0"
+      ],
+      [
+        "Polymer-C3",
+        "3.4",
+        "2.50",
+        "23.5"
+      ]
+    ],
+    [
+      [
+        "Material",
+        "Conductivity (W/mK)",
+        "Density (g/cm³)",
+        "Peak Freq (MHz)"
+      ],
+      [
+        "Copper-OFHC",
+        "398.0",
+        "8.96",
+        "12.5"
+      ],
+      [
+        "Silicon-Mono",
+        "148.0",
+        "2.33",
+        "45.0"
+      ],
+      [
+        "Alumina-99",
+        "30.5",
+        "3.95",
+        "88.2"
+      ]
+    ]
+  ],
+  "si_quantities": [
+    {
+      "value": 71.5,
+      "unit": "GPa"
+    },
+    {
+      "value": 1.2,
+      "unit": "mm"
+    },
+    {
+      "value": 22.0,
+      "unit": "°C"
+    },
+    {
+      "value": 114.0,
+      "unit": "GPa"
+    },
+    {
+      "value": 0.85,
+      "unit": "mm"
+    },
+    {
+      "value": 25.0,
+      "unit": "°C"
+    },
+    {
+      "value": 3.4,
+      "unit": "GPa"
+    },
+    {
+      "value": 2.5,
+      "unit": "mm"
+    },
+    {
+      "value": 23.5,
+      "unit": "°C"
+    },
+    {
+      "value": 398.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 8.96,
+      "unit": "g/cm³"
+    },
+    {
+      "value": 12.5,
+      "unit": "MHz"
+    },
+    {
+      "value": 148.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 2.33,
+      "unit": "g/cm³"
+    },
+    {
+      "value": 45.0,
+      "unit": "MHz"
+    },
+    {
+      "value": 30.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 3.95,
+      "unit": "g/cm³"
+    },
+    {
+      "value": 88.2,
+      "unit": "MHz"
+    }
+  ],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

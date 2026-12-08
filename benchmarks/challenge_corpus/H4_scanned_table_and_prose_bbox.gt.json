@@ -1,0 +1,48 @@
+{
+  "doc_id": "H4_scanned_table_and_prose_bbox",
+  "pdf": "H4_scanned_table_and_prose_bbox.pdf",
+  "pages": 1,
+  "reference_text": "SCANNED HIGH PRESSURE METROLOGY\nSCAN_PROSE_LEFT\nVessel pressure reached 55.0 MPa.\nSCAN_LEFT_END\nSCAN_PROSE_RIGHT\nFlange temperature settled at 120 °C.\nSCAN_RIGHT_END",
+  "ordered_anchors": [
+    "SCANNED HIGH PRESSURE METROLOGY",
+    "SCAN_PROSE_LEFT",
+    "55.0 MPa",
+    "SCAN_LEFT_END",
+    "SCAN_PROSE_RIGHT",
+    "120 °C",
+    "SCAN_RIGHT_END"
+  ],
+  "headings": [],
+  "tables": [],
+  "captions": [],
+  "si_quantities": [
+    {
+      "value": 55.0,
+      "unit": "MPa"
+    },
+    {
+      "value": 120.0,
+      "unit": "°C"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Vessel",
+      "property_name": "pressure",
+      "value": 55.0,
+      "unit": "MPa"
+    },
+    {
+      "entity": "Flange",
+      "property_name": "temperature",
+      "value": 120.0,
+      "unit": "°C"
+    }
+  ],
+  "citations": [],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": [
+    1
+  ]
+}

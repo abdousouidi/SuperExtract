@@ -1,0 +1,62 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,multirow,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+\newcommand{\docdoi}[1]{\par\noindent\textbf{DOI:} \href{https://doi.org/#1}{#1}\par}
+
+\title{High-Rate Cathode Interphase Kinetics in Nickel-Rich Layered Oxides}
+\author{Kenji Takahashi \and Laura Okafor}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+\docdoi{10.1021/jacs.2026.04192}
+
+\begin{abstract}
+Single-crystal NMC-811 electrodes exhibited discharge capacity of \qty{214.5}{mAh.g^{-1}}
+at applied current density of \qty{1.5}{mA.cm^{-2}} and pseudocapacitance of
+\qty{340.0}{F.g^{-1}} under cyclic sweep scan rate of \qty{20.0}{mV.s^{-1}}~\cite{goodenough2013,manthiram2020}.
+\end{abstract}
+
+\section{Cyclic Voltammetry and Diffusion Kinetics}
+Half-cells operated up to an upper cutoff potential of \qty{4.35}{V} while electrolyte
+ionic conductivity stabilized at \qty{12.4}{mS}~\cite{tarascon2019}.
+Diagnostic logs in \negctrl{Section 3B} verified the \negctrl{1st} formation cycle
+without residual \negctrl{Li2O} surface film artifacts.
+Peak diffusive current obeys the Randles-Sevcik relation in Eq.~\eqref{eq:randles}:
+\begin{equation}
+i_p = k n^{3/2} A C D^{1/2} \nu^{1/2}
+\label{eq:randles}
+\end{equation}
+
+\section{Cathode Rate-Capability Benchmark}
+Table~\ref{tab:cathodes} compares rate retention and interfacial capacitance across four cathode chemistries~\cite{armand2020}.
+
+\begin{table}[htbp]
+\centering
+\caption{Merged-header electrochemical performance across layered and olivine cathodes.}
+\label{tab:cathodes}
+\begin{tabular}{lccc}
+\toprule
+\multirow{2}{*}{Cathode} & \multicolumn{2}{c}{Specific Capacity (\unit{mAh.g^{-1}})} & \multirow{2}{*}{Capacitance (\unit{F.g^{-1}})} \\
+\cmidrule(lr){2-3}
+ & \qty{0.5}{mA.cm^{-2}} & \qty{5.0}{mA.cm^{-2}} & \\
+\midrule
+NMC-811 & 214.5 & 172.0 & 340.0 \\
+NCA-80 & 204.2 & 158.4 & 312.5 \\
+LFP-C & 162.0 & 144.8 & 285.0 \\
+LCO-Ref & 155.4 & 112.0 & 195.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{goodenough2013} J. B. Goodenough and K. S. Park, The Li-ion rechargeable battery, \emph{J. Am. Chem. Soc.} 135, 1167 (2013).
+\bibitem{manthiram2020} A. Manthiram, A reflection on lithium-ion battery cathode chemistry, \emph{Nat. Commun.} 11, 1550 (2020).
+\bibitem{tarascon2019} J. M. Tarascon, Key challenges in battery interfaces, \emph{Joule} 3, 2581 (2019).
+\bibitem{armand2020} M. Armand et al., Lithium-ion batteries: current state and future, \emph{J. Power Sources} 479, 228708 (2020).
+\end{thebibliography}
+\end{document}

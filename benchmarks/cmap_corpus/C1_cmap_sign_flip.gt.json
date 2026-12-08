@@ -1,0 +1,111 @@
+{
+  "doc_id": "C1_cmap_sign_flip",
+  "title": "Cryogenic Enthalpy and Freezing-Point Shift with Math Minus Sign Flip",
+  "corruption_kind": "sign_flip",
+  "page_count": 1,
+  "patched_cmap_streams": 1,
+  "true_quantities": [
+    {
+      "value": -42.8,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": -18.5,
+      "unit": "°C"
+    },
+    {
+      "value": -42.8,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 385.0,
+      "unit": "K"
+    },
+    {
+      "value": 96.4,
+      "unit": "%"
+    },
+    {
+      "value": -36.5,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 410.0,
+      "unit": "K"
+    },
+    {
+      "value": 91.2,
+      "unit": "%"
+    },
+    {
+      "value": -49.1,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 360.0,
+      "unit": "K"
+    },
+    {
+      "value": 94.8,
+      "unit": "%"
+    }
+  ],
+  "corrupted_targets": [
+    {
+      "true_value": -42.8,
+      "corrupted_value": 42.8,
+      "unit": "kJ/mol",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": -18.5,
+      "corrupted_value": 18.5,
+      "unit": "°C",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": -42.8,
+      "corrupted_value": 42.8,
+      "unit": "kJ/mol",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": -36.5,
+      "corrupted_value": 36.5,
+      "unit": "kJ/mol",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": -49.1,
+      "corrupted_value": 49.1,
+      "unit": "kJ/mol",
+      "high_risk_auto": true
+    }
+  ],
+  "clean_controls": [
+    {
+      "value": 385.0,
+      "unit": "K"
+    },
+    {
+      "value": 96.4,
+      "unit": "%"
+    },
+    {
+      "value": 410.0,
+      "unit": "K"
+    },
+    {
+      "value": 91.2,
+      "unit": "%"
+    },
+    {
+      "value": 360.0,
+      "unit": "K"
+    },
+    {
+      "value": 94.8,
+      "unit": "%"
+    }
+  ]
+}

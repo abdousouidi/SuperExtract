@@ -1,0 +1,41 @@
+{
+  "feature_names": [
+    "bias",
+    "is_abstained",
+    "has_fallback_or_unresolved",
+    "entity_missing",
+    "entity_long_prose",
+    "entity_compact_id",
+    "has_conservation_alarm",
+    "has_cross_corroborated",
+    "column_property_true",
+    "polarity_margin_pos",
+    "ocr_verified",
+    "ocr_mismatch",
+    "has_condition",
+    "table_has_multiple_cols",
+    "prop_missing_or_generic"
+  ],
+  "weights": [
+    1.4243389308326893,
+    -0.9254701576202471,
+    -1.6870175433192083,
+    -0.9254701576202471,
+    0.18042407238165603,
+    0.021804137768595567,
+    -0.465725202806468,
+    -0.5627383551092998,
+    -0.3591525023839991,
+    -1.241678689700092,
+    0.3621281310241928,
+    0.05532790978878117,
+    0.47672698151377774,
+    0.6541290636391539,
+    0.0
+  ],
+  "taus": {
+    "alpha_0.10": 1.01,
+    "alpha_0.15": 1.01,
+    "alpha_0.20": 0.7768
+  }
+}

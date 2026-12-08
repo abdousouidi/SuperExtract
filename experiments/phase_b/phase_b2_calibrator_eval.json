@@ -1,0 +1,239 @@
+{
+  "method": "L2-logistic entity/condition uncertainty + LOPO cross-conformal risk control on v9_dev+v10",
+  "weights": {
+    "bias": 1.4243,
+    "is_abstained": -0.9255,
+    "has_fallback_or_unresolved": -1.687,
+    "entity_missing": -0.9255,
+    "entity_long_prose": 0.1804,
+    "entity_compact_id": 0.0218,
+    "has_conservation_alarm": -0.4657,
+    "has_cross_corroborated": -0.5627,
+    "column_property_true": -0.3592,
+    "polarity_margin_pos": -1.2417,
+    "ocr_verified": 0.3621,
+    "ocr_mismatch": 0.0553,
+    "has_condition": 0.4767,
+    "table_has_multiple_cols": 0.6541,
+    "prop_missing_or_generic": 0.0
+  },
+  "conformal_thresholds_lopo_v9_v10": {
+    "alpha_0.10": 1.01,
+    "alpha_0.15": 1.01,
+    "alpha_0.20": 0.7768
+  },
+  "oof_v9_v10_calibration": {
+    "n": 309,
+    "base_rate": 0.7864,
+    "ece_10bin": 0.0766,
+    "occupied_bins": 5,
+    "brier": 0.1823,
+    "brier_base_rate": 0.168,
+    "brier_skill_score": -0.0856,
+    "auroc": 0.4765,
+    "prob_min": 0.459,
+    "prob_max": 0.9436
+  },
+  "splits": {
+    "audit_v8": {
+      "old_m6_4_calibrator": {
+        "n": 182,
+        "base_rate": 0.8187,
+        "ece_10bin": 0.0211,
+        "occupied_bins": 1,
+        "brier": 0.1475,
+        "brier_base_rate": 0.1484,
+        "brier_skill_score": 0.0066,
+        "auroc": 0.4571,
+        "prob_min": 0.8111,
+        "prob_max": 0.85
+      },
+      "phase_b2_calibrator": {
+        "n": 182,
+        "base_rate": 0.8187,
+        "ece_10bin": 0.0628,
+        "occupied_bins": 4,
+        "brier": 0.1501,
+        "brier_base_rate": 0.1484,
+        "brier_skill_score": -0.0114,
+        "auroc": 0.4412,
+        "prob_min": 0.0846,
+        "prob_max": 0.9296
+      },
+      "selective_auto_accept": {
+        "alpha_0.10": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.15": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.20": {
+          "tau": 0.7768,
+          "accepted": 166,
+          "correct": 136,
+          "coverage_pct": 91.2,
+          "precision_pct": 81.9,
+          "error_pct": 18.1
+        }
+      }
+    },
+    "test_v11_holdout_b": {
+      "old_m6_4_calibrator": {
+        "n": 716,
+        "base_rate": 0.3729,
+        "ece_10bin": 0.4521,
+        "occupied_bins": 1,
+        "brier": 0.4337,
+        "brier_base_rate": 0.2338,
+        "brier_skill_score": -0.8545,
+        "auroc": 0.6661,
+        "prob_min": 0.8111,
+        "prob_max": 0.85
+      },
+      "phase_b2_calibrator": {
+        "n": 716,
+        "base_rate": 0.3729,
+        "ece_10bin": 0.2241,
+        "occupied_bins": 8,
+        "brier": 0.1962,
+        "brier_base_rate": 0.2338,
+        "brier_skill_score": 0.1608,
+        "auroc": 0.7542,
+        "prob_min": 0.0846,
+        "prob_max": 0.9296
+      },
+      "selective_auto_accept": {
+        "alpha_0.10": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.15": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.20": {
+          "tau": 0.7768,
+          "accepted": 135,
+          "correct": 61,
+          "coverage_pct": 18.9,
+          "precision_pct": 45.2,
+          "error_pct": 54.8
+        }
+      }
+    },
+    "test_v12_pub_eval": {
+      "old_m6_4_calibrator": {
+        "n": 418,
+        "base_rate": 0.3995,
+        "ece_10bin": 0.4314,
+        "occupied_bins": 1,
+        "brier": 0.4129,
+        "brier_base_rate": 0.2399,
+        "brier_skill_score": -0.7211,
+        "auroc": 0.862,
+        "prob_min": 0.8111,
+        "prob_max": 0.8545
+      },
+      "phase_b2_calibrator": {
+        "n": 418,
+        "base_rate": 0.3995,
+        "ece_10bin": 0.1175,
+        "occupied_bins": 9,
+        "brier": 0.1184,
+        "brier_base_rate": 0.2399,
+        "brier_skill_score": 0.5064,
+        "auroc": 0.8529,
+        "prob_min": 0.0846,
+        "prob_max": 0.9296
+      },
+      "selective_auto_accept": {
+        "alpha_0.10": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.15": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.20": {
+          "tau": 0.7768,
+          "accepted": 82,
+          "correct": 53,
+          "coverage_pct": 19.6,
+          "precision_pct": 64.6,
+          "error_pct": 35.4
+        }
+      }
+    },
+    "test_pooled_unseen_22": {
+      "old_m6_4_calibrator": {
+        "n": 1134,
+        "base_rate": 0.3827,
+        "ece_10bin": 0.4444,
+        "occupied_bins": 1,
+        "brier": 0.426,
+        "brier_base_rate": 0.2362,
+        "brier_skill_score": -0.8033,
+        "auroc": 0.7518,
+        "prob_min": 0.8111,
+        "prob_max": 0.8545
+      },
+      "phase_b2_calibrator": {
+        "n": 1134,
+        "base_rate": 0.3827,
+        "ece_10bin": 0.173,
+        "occupied_bins": 10,
+        "brier": 0.1676,
+        "brier_base_rate": 0.2362,
+        "brier_skill_score": 0.2908,
+        "auroc": 0.7986,
+        "prob_min": 0.0846,
+        "prob_max": 0.9296
+      },
+      "selective_auto_accept": {
+        "alpha_0.10": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.15": {
+          "tau": 1.01,
+          "accepted": 0,
+          "coverage_pct": 0.0,
+          "precision_pct": null,
+          "error_pct": null
+        },
+        "alpha_0.20": {
+          "tau": 0.7768,
+          "accepted": 217,
+          "correct": 114,
+          "coverage_pct": 19.1,
+          "precision_pct": 52.5,
+          "error_pct": 47.5
+        }
+      }
+    }
+  }
+}

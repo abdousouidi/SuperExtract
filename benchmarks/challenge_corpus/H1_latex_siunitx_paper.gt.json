@@ -1,0 +1,257 @@
+{
+  "doc_id": "H1_latex_siunitx_paper",
+  "pdf": "H1_latex_siunitx_paper.pdf",
+  "tex": "H1_latex_siunitx_paper.tex",
+  "pages": 1,
+  "title": "Cryogenic Characterization of Superconducting Quarter-Wave Microresonators",
+  "authors": [
+    "SuperExtract Benchmark Suite"
+  ],
+  "abstract": "",
+  "doi": null,
+  "reference_text": "Cryogenic Characterization of Superconducting Quarter-Wave Microresonators\nSuperExtract Benchmark Suite\n1 Experimental Setup and Thin-Film Metrology\nResonator thickness was measured at 12.5 µm across the sapphire wafer. Stage acceleration was calibrated at (9.81 ± 0.02) m/s² during cryogenic cooldown to 15 mK. Thermal cycling spanned 10–20 °C. Carrier flux reached 1.5 × 10⁻³ m. Detector area measured 25 m². In the 1st and 20th benchmarks, 1,000 kg payloads logged 100TFLOPs in Section 2A.\n1.1 Microwave Impedance and Surface Roughness\nFeedline resistance settled at 4.7 kΩ while surface roughness measured 10 Å after deionized H2O rinsing.\n2 Superconducting Resonator Summary\nTable 1: Superconducting resonator metrics.\nResonator Frequency (GHz) Linewidth (kHz) Temp (K)\nNbTiN-Q1 6.45 12.0 1.2\nAl-Cav2 8.10 4.5 0.8\nTa-Film3 5.25 9.2 1.5",
+  "reference_markdown": "# Cryogenic Characterization of Superconducting Quarter-Wave Microresonators\n\nSuperExtract Benchmark Suite\n\n## 1 Experimental Setup and Thin-Film Metrology\n\nResonator thickness was measured at 12.5 µm across the sapphire wafer. Stage acceleration was calibrated at (9.81 ± 0.02) m/s² during cryogenic cooldown to 15 mK. Thermal cycling spanned 10–20 °C. Carrier flux reached 1.5 × 10⁻³ m. Detector area measured 25 m². In the 1st and 20th benchmarks, 1,000 kg payloads logged 100TFLOPs in Section 2A.\n\n### 1.1 Microwave Impedance and Surface Roughness\n\nFeedline resistance settled at 4.7 kΩ while surface roughness measured 10 Å after deionized H2O rinsing.\n\n## 2 Superconducting Resonator Summary\n\n**Table 1: Superconducting resonator metrics.**\n\n| Resonator | Frequency (GHz) | Linewidth (kHz) | Temp (K) |\n| --- | --- | --- | --- |\n| NbTiN-Q1 | 6.45 | 12.0 | 1.2 |\n| Al-Cav2 | 8.10 | 4.5 | 0.8 |\n| Ta-Film3 | 5.25 | 9.2 | 1.5 |\n",
+  "ordered_anchors": [
+    "Cryogenic Characterization of Superconducting Quarter-Wave Microresonators",
+    "1 Experimental Setup and Thin-Film Metrology",
+    "Resonator thickness was measured at",
+    "1.1 Microwave Impedance and Surface Roughness",
+    "Feedline resistance settled at 4.7",
+    "2 Superconducting Resonator Summary",
+    "NbTiN-Q1"
+  ],
+  "headings": [
+    [
+      1,
+      "Cryogenic Characterization of Superconducting Quarter-Wave Microresonators"
+    ],
+    [
+      2,
+      "1 Experimental Setup and Thin-Film Metrology"
+    ],
+    [
+      3,
+      "1.1 Microwave Impedance and Surface Roughness"
+    ],
+    [
+      2,
+      "2 Superconducting Resonator Summary"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Resonator",
+        "Frequency (GHz)",
+        "Linewidth (kHz)",
+        "Temp (K)"
+      ],
+      [
+        "NbTiN-Q1",
+        "6.45",
+        "12.0",
+        "1.2"
+      ],
+      [
+        "Al-Cav2",
+        "8.10",
+        "4.5",
+        "0.8"
+      ],
+      [
+        "Ta-Film3",
+        "5.25",
+        "9.2",
+        "1.5"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Superconducting resonator metrics."
+  ],
+  "si_quantities": [
+    {
+      "value": 12.5,
+      "unit": "µm"
+    },
+    {
+      "value": 9.81,
+      "unit": "m/s²",
+      "uncertainty": 0.02
+    },
+    {
+      "value": 15.0,
+      "unit": "mK"
+    },
+    {
+      "value": 15.0,
+      "unit": "°C",
+      "range_min": 10.0,
+      "range_max": 20.0
+    },
+    {
+      "value": 0.0015,
+      "unit": "m"
+    },
+    {
+      "value": 25.0,
+      "unit": "m²"
+    },
+    {
+      "value": 4.7,
+      "unit": "kΩ"
+    },
+    {
+      "value": 10.0,
+      "unit": "Å"
+    },
+    {
+      "value": 6.45,
+      "unit": "GHz"
+    },
+    {
+      "value": 12.0,
+      "unit": "kHz"
+    },
+    {
+      "value": 1.2,
+      "unit": "K"
+    },
+    {
+      "value": 8.1,
+      "unit": "GHz"
+    },
+    {
+      "value": 4.5,
+      "unit": "kHz"
+    },
+    {
+      "value": 0.8,
+      "unit": "K"
+    },
+    {
+      "value": 5.25,
+      "unit": "GHz"
+    },
+    {
+      "value": 9.2,
+      "unit": "kHz"
+    },
+    {
+      "value": 1.5,
+      "unit": "K"
+    },
+    {
+      "value": 1000.0,
+      "unit": "kg"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Resonator",
+      "property_name": "thickness",
+      "value": 12.5,
+      "unit": "µm",
+      "source": "prose"
+    },
+    {
+      "entity": "Microresonator",
+      "property_name": "temperature",
+      "value": 15.0,
+      "unit": "°C",
+      "range_min": 10.0,
+      "range_max": 20.0,
+      "source": "prose"
+    },
+    {
+      "entity": "Feedline",
+      "property_name": "resistance",
+      "value": 4.7,
+      "unit": "kΩ",
+      "source": "prose"
+    },
+    {
+      "entity": "NbTiN-Q1",
+      "property_name": "Frequency",
+      "value": 6.45,
+      "unit": "GHz",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "NbTiN-Q1",
+      "property_name": "Linewidth",
+      "value": 12.0,
+      "unit": "kHz",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "NbTiN-Q1",
+      "property_name": "Temp",
+      "value": 1.2,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Al-Cav2",
+      "property_name": "Frequency",
+      "value": 8.1,
+      "unit": "GHz",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Al-Cav2",
+      "property_name": "Linewidth",
+      "value": 4.5,
+      "unit": "kHz",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Al-Cav2",
+      "property_name": "Temp",
+      "value": 0.8,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ta-Film3",
+      "property_name": "Frequency",
+      "value": 5.25,
+      "unit": "GHz",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ta-Film3",
+      "property_name": "Linewidth",
+      "value": 9.2,
+      "unit": "kHz",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ta-Film3",
+      "property_name": "Temp",
+      "value": 1.5,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Microresonator",
+      "property_name": "payload mass",
+      "value": 1000.0,
+      "unit": "kg",
+      "source": "prose"
+    }
+  ],
+  "citations": [],
+  "citation_links": [],
+  "references": [],
+  "negative_controls": [
+    "1st",
+    "20th",
+    "1,000 kg",
+    "100TFLOPs",
+    "Section 2A",
+    "H2O"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

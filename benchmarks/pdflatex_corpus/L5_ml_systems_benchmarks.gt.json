@@ -1,0 +1,335 @@
+{
+  "doc_id": "L5_ml_systems_benchmarks",
+  "pdf": "L5_ml_systems_benchmarks.pdf",
+  "tex": "L5_ml_systems_benchmarks.tex",
+  "pages": 2,
+  "title": "Sub-Millisecond Kernel Fusion and Memory Bandwidth Scaling on Tensor Accelerators",
+  "authors": [
+    "Devon Brooks",
+    "Mei-Ling Zhou"
+  ],
+  "abstract": "Fused attention kernels reduced FlashAttn-3 inference latency to 1.85 ms while constraining peak memory footprint to 48.2 GB at sustained board power of 320.0 W [1, 2].",
+  "doi": "10.1145/3613424.3623791",
+  "reference_text": "Sub-Millisecond Kernel Fusion and Memory Bandwidth Scaling on Tensor Accelerators\nDevon Brooks, Mei-Ling Zhou\nDOI: 10.1145/3613424.3623791\nAbstract\nFused attention kernels reduced FlashAttn-3 inference latency to 1.85 ms while constraining peak memory footprint to 48.2 GB at sustained board power of 320.0 W [1, 2].\n1 Architecture and Workload Configuration\nAll profiling runs executed on A100 nodes deployed in 2024 alongside 4K video frame encoders and ResNet-50 vision backbones [1]. Telemetry traces in Section 2A recorded the 1st warmup iteration at 100TFLOPs sustained compute and core clock frequency of 1.41 GHz [3]. Roofline arithmetic intensity follows Eq. (1):\nPatt = min(Ppeak, \\, I · Bmem) (1)\n2 Merged-Header Inference Latency Benchmark\nTable 1 reports batch-16 kernel latency, memory footprint, and power draw [2, 4].\nTable 1: Batch-16 kernel inference latency, memory footprint, and board power.\nKernel Batch-16 Footprint Latency (ms) Batch-16 Footprint Memory (GB) Power (W)\nFlashAttn-3 1.85 48.2 320.0\nPagedGEMM 2.40 52.6 305.0\nTriton-Fuse 3.12 61.0 290.5\nBaseline-CUDA 5.80 74.4 345.0\nReferences\n[1] T. Dao et al., FlashAttention: Fast and memory-efficient exact attention, NeurIPS 35 (2022).\n[2] W. Kwon et al., Efficient memory management for LLM serving with PagedAttention, SOSP (2023).\n[3] N. Jouppi et al., TPU v4: An optically reconfigurable supercomputer, ISCA (2023).\n[4] M. Shoeybi et al., Megatron-LM: Training multi-billion parameter language models, arXiv:1909.08053 (2019).",
+  "reference_markdown": "# Sub-Millisecond Kernel Fusion and Memory Bandwidth Scaling on Tensor Accelerators\n\nDevon Brooks, Mei-Ling Zhou\n\nDOI: 10.1145/3613424.3623791\n\nAbstract\n\nFused attention kernels reduced FlashAttn-3 inference latency to 1.85 ms while constraining peak memory footprint to 48.2 GB at sustained board power of 320.0 W [1, 2].\n\n## 1 Architecture and Workload Configuration\n\nAll profiling runs executed on A100 nodes deployed in 2024 alongside 4K video frame encoders and ResNet-50 vision backbones [1]. Telemetry traces in Section 2A recorded the 1st warmup iteration at 100TFLOPs sustained compute and core clock frequency of 1.41 GHz [3]. Roofline arithmetic intensity follows Eq. (1):\n\n$$\nP_{\\mathrm{att}} = \\min(P_{\\mathrm{peak}}, \\, I \\cdot B_{\\mathrm{mem}})\n$$ (1)\n\n## 2 Merged-Header Inference Latency Benchmark\n\nTable 1 reports batch-16 kernel latency, memory footprint, and power draw [2, 4].\n\n**Table 1: Batch-16 kernel inference latency, memory footprint, and board power.**\n\n| Kernel | Batch-16 Footprint Latency (ms) | Batch-16 Footprint Memory (GB) | Power (W) |\n| --- | --- | --- | --- |\n| FlashAttn-3 | 1.85 | 48.2 | 320.0 |\n| PagedGEMM | 2.40 | 52.6 | 305.0 |\n| Triton-Fuse | 3.12 | 61.0 | 290.5 |\n| Baseline-CUDA | 5.80 | 74.4 | 345.0 |\n\n## References\n\n[1] T. Dao et al., FlashAttention: Fast and memory-efficient exact attention, NeurIPS 35 (2022).\n\n[2] W. Kwon et al., Efficient memory management for LLM serving with PagedAttention, SOSP (2023).\n\n[3] N. Jouppi et al., TPU v4: An optically reconfigurable supercomputer, ISCA (2023).\n\n[4] M. Shoeybi et al., Megatron-LM: Training multi-billion parameter language models, arXiv:1909.08053 (2019).\n",
+  "ordered_anchors": [
+    "Sub-Millisecond Kernel Fusion and Memory Bandwidth Scaling on Tensor Accelerators",
+    "Fused attention kernels reduced FlashAttn-3",
+    "1 Architecture and Workload Configuration",
+    "All profiling runs executed on",
+    "2 Merged-Header Inference Latency Benchmark",
+    "Table 1 reports batch-16 kernel",
+    "FlashAttn-3",
+    "References"
+  ],
+  "headings": [
+    [
+      1,
+      "Sub-Millisecond Kernel Fusion and Memory Bandwidth Scaling on Tensor Accelerators"
+    ],
+    [
+      2,
+      "1 Architecture and Workload Configuration"
+    ],
+    [
+      2,
+      "2 Merged-Header Inference Latency Benchmark"
+    ],
+    [
+      2,
+      "References"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Kernel",
+        "Batch-16 Footprint Latency (ms)",
+        "Batch-16 Footprint Memory (GB)",
+        "Power (W)"
+      ],
+      [
+        "FlashAttn-3",
+        "1.85",
+        "48.2",
+        "320.0"
+      ],
+      [
+        "PagedGEMM",
+        "2.40",
+        "52.6",
+        "305.0"
+      ],
+      [
+        "Triton-Fuse",
+        "3.12",
+        "61.0",
+        "290.5"
+      ],
+      [
+        "Baseline-CUDA",
+        "5.80",
+        "74.4",
+        "345.0"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Batch-16 kernel inference latency, memory footprint, and board power."
+  ],
+  "si_quantities": [
+    {
+      "value": 1.85,
+      "unit": "ms"
+    },
+    {
+      "value": 48.2,
+      "unit": "GB"
+    },
+    {
+      "value": 320.0,
+      "unit": "W"
+    },
+    {
+      "value": 1.41,
+      "unit": "GHz"
+    },
+    {
+      "value": 1.85,
+      "unit": "ms"
+    },
+    {
+      "value": 48.2,
+      "unit": "GB"
+    },
+    {
+      "value": 320.0,
+      "unit": "W"
+    },
+    {
+      "value": 2.4,
+      "unit": "ms"
+    },
+    {
+      "value": 52.6,
+      "unit": "GB"
+    },
+    {
+      "value": 305.0,
+      "unit": "W"
+    },
+    {
+      "value": 3.12,
+      "unit": "ms"
+    },
+    {
+      "value": 61.0,
+      "unit": "GB"
+    },
+    {
+      "value": 290.5,
+      "unit": "W"
+    },
+    {
+      "value": 5.8,
+      "unit": "ms"
+    },
+    {
+      "value": 74.4,
+      "unit": "GB"
+    },
+    {
+      "value": 345.0,
+      "unit": "W"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "FlashAttn-3",
+      "property_name": "inference latency",
+      "value": 1.85,
+      "unit": "ms",
+      "source": "prose"
+    },
+    {
+      "entity": "FlashAttn-3",
+      "property_name": "memory footprint",
+      "value": 48.2,
+      "unit": "GB",
+      "source": "prose"
+    },
+    {
+      "entity": "FlashAttn-3",
+      "property_name": "board power",
+      "value": 320.0,
+      "unit": "W",
+      "source": "prose"
+    },
+    {
+      "entity": "compute",
+      "property_name": "core clock frequency",
+      "value": 1.41,
+      "unit": "GHz",
+      "source": "prose"
+    },
+    {
+      "entity": "FlashAttn-3",
+      "property_name": "Latency",
+      "value": 1.85,
+      "unit": "ms",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "FlashAttn-3",
+      "property_name": "Memory",
+      "value": 48.2,
+      "unit": "GB",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "FlashAttn-3",
+      "property_name": "Power",
+      "value": 320.0,
+      "unit": "W",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "PagedGEMM",
+      "property_name": "Latency",
+      "value": 2.4,
+      "unit": "ms",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "PagedGEMM",
+      "property_name": "Memory",
+      "value": 52.6,
+      "unit": "GB",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "PagedGEMM",
+      "property_name": "Power",
+      "value": 305.0,
+      "unit": "W",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Triton-Fuse",
+      "property_name": "Latency",
+      "value": 3.12,
+      "unit": "ms",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Triton-Fuse",
+      "property_name": "Memory",
+      "value": 61.0,
+      "unit": "GB",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Triton-Fuse",
+      "property_name": "Power",
+      "value": 290.5,
+      "unit": "W",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Baseline-CUDA",
+      "property_name": "Latency",
+      "value": 5.8,
+      "unit": "ms",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Baseline-CUDA",
+      "property_name": "Memory",
+      "value": 74.4,
+      "unit": "GB",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Baseline-CUDA",
+      "property_name": "Power",
+      "value": 345.0,
+      "unit": "W",
+      "source": "table_header_inherited"
+    }
+  ],
+  "citations": [
+    "[1]",
+    "[2]",
+    "[1]",
+    "[3]",
+    "[2]",
+    "[4]"
+  ],
+  "citation_links": [
+    {
+      "marker": "[1]",
+      "target_ref_id": "dao2022"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "kwon2023"
+    },
+    {
+      "marker": "[1]",
+      "target_ref_id": "dao2022"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "jouppi2023"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "kwon2023"
+    },
+    {
+      "marker": "[4]",
+      "target_ref_id": "shoeybi2019"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "dao2022",
+      "marker": "[1]",
+      "raw": "T. Dao et al., FlashAttention: Fast and memory-efficient exact attention, NeurIPS 35 (2022).",
+      "year": 2022,
+      "doi": null
+    },
+    {
+      "ref_id": "kwon2023",
+      "marker": "[2]",
+      "raw": "W. Kwon et al., Efficient memory management for LLM serving with PagedAttention, SOSP (2023).",
+      "year": 2023,
+      "doi": null
+    },
+    {
+      "ref_id": "jouppi2023",
+      "marker": "[3]",
+      "raw": "N. Jouppi et al., TPU v4: An optically reconfigurable supercomputer, ISCA (2023).",
+      "year": 2023,
+      "doi": null
+    },
+    {
+      "ref_id": "shoeybi2019",
+      "marker": "[4]",
+      "raw": "M. Shoeybi et al., Megatron-LM: Training multi-billion parameter language models, arXiv:1909.08053 (2019).",
+      "year": 1909,
+      "doi": null
+    }
+  ],
+  "negative_controls": [
+    "A100",
+    "2024",
+    "4K",
+    "ResNet-50",
+    "Section 2A",
+    "1st",
+    "100TFLOPs"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

@@ -1,0 +1,77 @@
+{
+  "doc_id": "C3_cmap_digit_swap",
+  "title": "Silent Digit Swap (5 to 8) via Patched ToUnicode Range",
+  "corruption_kind": "digit_swap",
+  "page_count": 1,
+  "patched_cmap_streams": 1,
+  "true_quantities": [
+    {
+      "value": 12.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 398.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 385.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 148.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 30.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 64.5,
+      "unit": "W/mK"
+    }
+  ],
+  "corrupted_targets": [
+    {
+      "true_value": 12.5,
+      "corrupted_value": 12.8,
+      "unit": "W/mK",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 385.0,
+      "corrupted_value": 388.0,
+      "unit": "W/mK",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 30.5,
+      "corrupted_value": 30.8,
+      "unit": "W/mK",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 64.5,
+      "corrupted_value": 64.8,
+      "unit": "W/mK",
+      "high_risk_auto": false
+    }
+  ],
+  "clean_controls": [
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 398.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 148.0,
+      "unit": "W/mK"
+    }
+  ]
+}

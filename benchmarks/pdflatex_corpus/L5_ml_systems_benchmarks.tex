@@ -1,0 +1,62 @@
+\documentclass[twocolumn]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,multirow,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+\newcommand{\docdoi}[1]{\par\noindent\textbf{DOI:} \href{https://doi.org/#1}{#1}\par}
+
+\title{Sub-Millisecond Kernel Fusion and Memory Bandwidth Scaling on Tensor Accelerators}
+\author{Devon Brooks \and Mei-Ling Zhou}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+\docdoi{10.1145/3613424.3623791}
+
+\begin{abstract}
+Fused attention kernels reduced FlashAttn-3 inference latency to \qty{1.85}{ms}
+while constraining peak memory footprint to \qty{48.2}{GB} at sustained board power
+of \qty{320.0}{W}~\cite{dao2022,kwon2023}.
+\end{abstract}
+
+\section{Architecture and Workload Configuration}
+All profiling runs executed on \negctrl{A100} nodes deployed in \negctrl{2024} alongside
+\negctrl{4K} video frame encoders and \negctrl{ResNet-50} vision backbones~\cite{dao2022}.
+Telemetry traces in \negctrl{Section 2A} recorded the \negctrl{1st} warmup iteration at
+\negctrl{100TFLOPs} sustained compute and core clock frequency of \qty{1.41}{GHz}~\cite{jouppi2023}.
+Roofline arithmetic intensity follows Eq.~\eqref{eq:roofline}:
+\begin{equation}
+P_{\mathrm{att}} = \min(P_{\mathrm{peak}}, \, I \cdot B_{\mathrm{mem}})
+\label{eq:roofline}
+\end{equation}
+
+\section{Merged-Header Inference Latency Benchmark}
+Table~\ref{tab:mlsys} reports batch-16 kernel latency, memory footprint, and power draw~\cite{kwon2023,shoeybi2019}.
+
+\begin{table*}[htbp]
+\centering
+\caption{Batch-16 kernel inference latency, memory footprint, and board power.}
+\label{tab:mlsys}
+\begin{tabular}{lccc}
+\toprule
+\multirow{2}{*}{Kernel} & \multicolumn{2}{c}{Batch-16 Footprint} & \multirow{2}{*}{Power (\unit{W})} \\
+\cmidrule(lr){2-3}
+ & Latency (\unit{ms}) & Memory (\unit{GB}) & \\
+\midrule
+FlashAttn-3 & 1.85 & 48.2 & 320.0 \\
+PagedGEMM & 2.40 & 52.6 & 305.0 \\
+Triton-Fuse & 3.12 & 61.0 & 290.5 \\
+Baseline-CUDA & 5.80 & 74.4 & 345.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{thebibliography}{9}
+\bibitem{dao2022} T. Dao et al., FlashAttention: Fast and memory-efficient exact attention, \emph{NeurIPS} 35 (2022).
+\bibitem{kwon2023} W. Kwon et al., Efficient memory management for LLM serving with PagedAttention, \emph{SOSP} (2023).
+\bibitem{jouppi2023} N. Jouppi et al., TPU v4: An optically reconfigurable supercomputer, \emph{ISCA} (2023).
+\bibitem{shoeybi2019} M. Shoeybi et al., Megatron-LM: Training multi-billion parameter language models, \emph{arXiv:1909.08053} (2019).
+\end{thebibliography}
+\end{document}

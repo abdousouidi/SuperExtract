@@ -1,0 +1,109 @@
+{
+  "doc_id": "C4_cmap_decimal_drop",
+  "title": "Decimal Point Mapping Corruption in Dose and Concentration Values",
+  "corruption_kind": "decimal_drop",
+  "page_count": 1,
+  "patched_cmap_streams": 1,
+  "true_quantities": [
+    {
+      "value": 14.2,
+      "unit": "nM"
+    },
+    {
+      "value": 6.8,
+      "unit": "h"
+    },
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 2.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 50.0,
+      "unit": "mL"
+    },
+    {
+      "value": 4.35,
+      "unit": "V"
+    },
+    {
+      "value": 14.2,
+      "unit": "nM"
+    },
+    {
+      "value": 6.8,
+      "unit": "h"
+    },
+    {
+      "value": 2.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 4.35,
+      "unit": "V"
+    }
+  ],
+  "corrupted_targets": [
+    {
+      "true_value": 14.2,
+      "corrupted_value": 2.0,
+      "unit": "nM",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 6.8,
+      "corrupted_value": 8.0,
+      "unit": "h",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 2.5,
+      "corrupted_value": 5.0,
+      "unit": "mg/kg",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 4.35,
+      "corrupted_value": 35.0,
+      "unit": "V",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 14.2,
+      "corrupted_value": 2.0,
+      "unit": "nM",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 6.8,
+      "corrupted_value": 8.0,
+      "unit": "h",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 2.5,
+      "corrupted_value": 5.0,
+      "unit": "mg/kg",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 4.35,
+      "corrupted_value": 35.0,
+      "unit": "V",
+      "high_risk_auto": false
+    }
+  ],
+  "clean_controls": [
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 50.0,
+      "unit": "mL"
+    }
+  ]
+}

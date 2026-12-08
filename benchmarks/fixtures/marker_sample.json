@@ -1,0 +1,60 @@
+{
+  "id": "/document/0",
+  "block_type": "Document",
+  "children": [
+    {
+      "id": "/page/0/Page/0",
+      "block_type": "Page",
+      "bbox": [0.0, 0.0, 612.0, 792.0],
+      "polygon": [[0.0, 0.0], [612.0, 0.0], [612.0, 792.0], [0.0, 792.0]],
+      "children": [
+        {
+          "id": "/page/0/SectionHeader/1",
+          "block_type": "SectionHeader",
+          "html": "<h1>1. Cathode Rate Capability and Interphase Kinetics</h1>",
+          "bbox": [72.0, 68.0, 540.0, 96.0],
+          "polygon": [[72.0, 68.0], [540.0, 68.0], [540.0, 96.0], [72.0, 96.0]],
+          "children": null
+        },
+        {
+          "id": "/page/0/Text/2",
+          "block_type": "Text",
+          "html": "<p>NMC-811 discharge capacity reached 214.5 mAh/g at 1.5 mA/cm<sup>2</sup> and scan rate of 20.0 mV/s [1, 2].</p>",
+          "bbox": [72.0, 110.0, 540.0, 148.0],
+          "polygon": [[72.0, 110.0], [540.0, 110.0], [540.0, 148.0], [72.0, 148.0]],
+          "children": null
+        },
+        {
+          "id": "/page/0/Equation/3",
+          "block_type": "Equation",
+          "html": "<p block-type=\"Equation\"><math display=\"block\">i_p = k n^{3/2} A C D^{1/2} \\nu^{1/2}</math></p>",
+          "latex": "i_p = k n^{3/2} A C D^{1/2} \\nu^{1/2}",
+          "bbox": [160.0, 162.0, 452.0, 198.0],
+          "polygon": [[160.0, 162.0], [452.0, 162.0], [452.0, 198.0], [160.0, 198.0]],
+          "children": null
+        },
+        {
+          "id": "/page/0/Caption/4",
+          "block_type": "Caption",
+          "html": "<p>Table 1: Layered and olivine cathode electrochemical performance.</p>",
+          "bbox": [72.0, 214.0, 540.0, 234.0],
+          "polygon": [[72.0, 214.0], [540.0, 214.0], [540.0, 234.0], [72.0, 234.0]],
+          "children": null
+        },
+        {
+          "id": "/page/0/Table/5",
+          "block_type": "Table",
+          "html": "<table><thead><tr><th>Cathode</th><th>Capacity (mAh/g)</th><th>Capacitance (F/g)</th></tr></thead><tbody><tr><td>NMC-811</td><td>214.5</td><td>340.0</td></tr><tr><td>NCA-80</td><td>204.2</td><td>312.5</td></tr><tr><td>LFP-C</td><td>162.0</td><td>285.0</td></tr></tbody></table>",
+          "bbox": [72.0, 240.0, 540.0, 360.0],
+          "polygon": [[72.0, 240.0], [540.0, 240.0], [540.0, 360.0], [72.0, 360.0]],
+          "children": null
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "page_stats": [
+      {"page_id": 0, "text_extraction": {"method": "pdftext"}}
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Reacquired third-party open-access PDFs/XMLs (never commit)
+benchmarks/v12_pub/sources/
+benchmarks/v12_pub/gold.json
+benchmarks/external_corpus/
+benchmarks/blind_holdout_*/
+experiments/phase_a/a3_omnidocbench/ori_pdfs/
+experiments/phase_b/v13_unseen/sources/
+replay/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,119 @@
+{
+  "doc_id": "07_noisy_encoding_and_scripts",
+  "pdf": "07_noisy_encoding_and_scripts.pdf",
+  "pages": 2,
+  "reference_text": "Legacy Font Artifacts and Metrological Script Recovery\n1. Subscript, Superscript, and Compatibility Symbols\nCarrier flux reached 1.5 × 10⁻³ m across a 25 m² detector.\nExhaust gas contained CO₂ and H₂O vapor.\nSensor resistance measured 4.7 kΩ at -5.2 °C with 10 Å roughness and 3.3 V bias.\nOptical filter flow calibrated at 500 µm, 9.81 ± 0.02 m/s², and 10–20 °C.\nIn the 1st and 20th trials, 1,000 kg payloads ran 100TFLOPs in Section 2A.\n2. Header-Unit Metrology Table\nSample Thickness (µm) Temp (°C)\nFilm-A 12.5 25.0\nFilm-B 40.0 85.0",
+  "ordered_anchors": [
+    "Legacy Font Artifacts and Metrological Script Recovery",
+    "1. Subscript, Superscript, and Compatibility Symbols",
+    "Carrier flux reached",
+    "Exhaust gas contained",
+    "Sensor resistance measured",
+    "2. Header-Unit Metrology Table",
+    "Film-A",
+    "Film-B"
+  ],
+  "headings": [
+    [
+      1,
+      "Legacy Font Artifacts and Metrological Script Recovery"
+    ],
+    [
+      2,
+      "1. Subscript, Superscript, and Compatibility Symbols"
+    ],
+    [
+      2,
+      "2. Header-Unit Metrology Table"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Sample",
+        "Thickness (µm)",
+        "Temp (°C)"
+      ],
+      [
+        "Film-A",
+        "12.5",
+        "25.0"
+      ],
+      [
+        "Film-B",
+        "40.0",
+        "85.0"
+      ]
+    ]
+  ],
+  "si_quantities": [
+    {
+      "value": 0.0015,
+      "unit": "m"
+    },
+    {
+      "value": 25.0,
+      "unit": "m²"
+    },
+    {
+      "value": 4.7,
+      "unit": "kΩ"
+    },
+    {
+      "value": -5.2,
+      "unit": "°C"
+    },
+    {
+      "value": 10.0,
+      "unit": "Å"
+    },
+    {
+      "value": 3.3,
+      "unit": "V"
+    },
+    {
+      "value": 500.0,
+      "unit": "µm"
+    },
+    {
+      "value": 9.81,
+      "unit": "m/s²",
+      "uncertainty": 0.02
+    },
+    {
+      "value": 15.0,
+      "unit": "°C",
+      "range_min": 10.0,
+      "range_max": 20.0
+    },
+    {
+      "value": 1000.0,
+      "unit": "kg"
+    },
+    {
+      "value": 12.5,
+      "unit": "µm"
+    },
+    {
+      "value": 25.0,
+      "unit": "°C"
+    },
+    {
+      "value": 40.0,
+      "unit": "µm"
+    },
+    {
+      "value": 85.0,
+      "unit": "°C"
+    }
+  ],
+  "negative_controls": [
+    "1st",
+    "20th",
+    "1,000 kg",
+    "Section 2A",
+    "100TFLOPs"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

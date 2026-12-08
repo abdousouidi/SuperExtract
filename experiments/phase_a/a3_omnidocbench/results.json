@@ -1,0 +1,1966 @@
+{
+  "dataset": "OmniDocBench v1.0 (CVPR 2025) — Born-Digital Academic Literature Table Subset",
+  "filter_audit": {
+    "total_omnidocbench_pages": 981,
+    "academic_literature_pages": 129,
+    "academic_with_html_tables": 58,
+    "born_digital_kept": 58,
+    "skipped_scanned_lt20_words": 0,
+    "total_gold_tables": 79
+  },
+  "summary_means": {
+    "superextract_apex": {
+      "table_f1": 0.5443,
+      "html_teds": 0.5964,
+      "pos_f1": 0.3788,
+      "grits_top": 0.6848,
+      "grits_con": 0.6324
+    },
+    "hybrid_commit_on_clearance": {
+      "table_f1": 0.5471,
+      "html_teds": 0.6003,
+      "pos_f1": 0.3943,
+      "grits_top": 0.687,
+      "grits_con": 0.6347
+    },
+    "hybrid_unconditional_replace": {
+      "table_f1": 0.6044,
+      "html_teds": 0.6708,
+      "pos_f1": 0.4891,
+      "grits_top": 0.7441,
+      "grits_con": 0.6987
+    },
+    "docling_2_152_0": {
+      "table_f1": 0.6927,
+      "html_teds": 0.765,
+      "pos_f1": 0.6113,
+      "grits_top": 0.8529,
+      "grits_con": 0.7784
+    }
+  },
+  "paired_comparisons": {
+    "apex_minus_docling": {
+      "table_f1": {
+        "mean_diff": -0.1484,
+        "ci95_low": -0.2371,
+        "ci95_high": -0.059,
+        "W": 237.0,
+        "z": 3.4551,
+        "p_two_sided": 0.00055,
+        "wins": 12,
+        "ties": 11,
+        "losses": 35,
+        "n_nonzero": 47
+      },
+      "html_teds": {
+        "mean_diff": -0.1686,
+        "ci95_low": -0.2643,
+        "ci95_high": -0.0699,
+        "W": 272.0,
+        "z": 3.6603,
+        "p_two_sided": 0.000252,
+        "wins": 9,
+        "ties": 7,
+        "losses": 42,
+        "n_nonzero": 51
+      },
+      "pos_f1": {
+        "mean_diff": -0.2324,
+        "ci95_low": -0.3352,
+        "ci95_high": -0.1262,
+        "W": 178.0,
+        "z": 4.0794,
+        "p_two_sided": 4.5e-05,
+        "wins": 11,
+        "ties": 11,
+        "losses": 36,
+        "n_nonzero": 47
+      },
+      "grits_top": {
+        "mean_diff": -0.1681,
+        "ci95_low": -0.266,
+        "ci95_high": -0.0723,
+        "W": 208.0,
+        "z": 3.6274,
+        "p_two_sided": 0.000286,
+        "wins": 8,
+        "ties": 12,
+        "losses": 38,
+        "n_nonzero": 46
+      },
+      "grits_con": {
+        "mean_diff": -0.146,
+        "ci95_low": -0.2415,
+        "ci95_high": -0.0498,
+        "W": 296.0,
+        "z": 3.5745,
+        "p_two_sided": 0.000351,
+        "wins": 11,
+        "ties": 6,
+        "losses": 41,
+        "n_nonzero": 52
+      }
+    },
+    "hybrid_uncond_minus_apex": {
+      "table_f1": {
+        "mean_diff": 0.0601,
+        "ci95_low": 0.0244,
+        "ci95_high": 0.103,
+        "W": 9.0,
+        "z": 3.1717,
+        "p_two_sided": 0.001516,
+        "wins": 15,
+        "ties": 41,
+        "losses": 2,
+        "n_nonzero": 17
+      },
+      "html_teds": {
+        "mean_diff": 0.0745,
+        "ci95_low": 0.0328,
+        "ci95_high": 0.123,
+        "W": 11.0,
+        "z": 3.3602,
+        "p_two_sided": 0.000779,
+        "wins": 17,
+        "ties": 39,
+        "losses": 2,
+        "n_nonzero": 19
+      },
+      "pos_f1": {
+        "mean_diff": 0.1103,
+        "ci95_low": 0.0474,
+        "ci95_high": 0.1802,
+        "W": 10.0,
+        "z": 3.1243,
+        "p_two_sided": 0.001782,
+        "wins": 15,
+        "ties": 41,
+        "losses": 2,
+        "n_nonzero": 17
+      },
+      "grits_top": {
+        "mean_diff": 0.0593,
+        "ci95_low": 0.0252,
+        "ci95_high": 0.0991,
+        "W": 7.0,
+        "z": 3.1284,
+        "p_two_sided": 0.001758,
+        "wins": 14,
+        "ties": 42,
+        "losses": 2,
+        "n_nonzero": 16
+      },
+      "grits_con": {
+        "mean_diff": 0.0663,
+        "ci95_low": 0.0289,
+        "ci95_high": 0.1105,
+        "W": 11.0,
+        "z": 3.3602,
+        "p_two_sided": 0.000779,
+        "wins": 17,
+        "ties": 39,
+        "losses": 2,
+        "n_nonzero": 19
+      }
+    },
+    "hybrid_commit_minus_apex": {
+      "table_f1": {
+        "mean_diff": 0.0028,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0083,
+        "W": 0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 1,
+        "ties": 57,
+        "losses": 0,
+        "n_nonzero": 1
+      },
+      "html_teds": {
+        "mean_diff": 0.004,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0119,
+        "W": 0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 1,
+        "ties": 57,
+        "losses": 0,
+        "n_nonzero": 1
+      },
+      "pos_f1": {
+        "mean_diff": 0.0154,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0462,
+        "W": 0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 1,
+        "ties": 57,
+        "losses": 0,
+        "n_nonzero": 1
+      },
+      "grits_top": {
+        "mean_diff": 0.0022,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0066,
+        "W": 0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 1,
+        "ties": 57,
+        "losses": 0,
+        "n_nonzero": 1
+      },
+      "grits_con": {
+        "mean_diff": 0.0023,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0068,
+        "W": 0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 1,
+        "ties": 57,
+        "losses": 0,
+        "n_nonzero": 1
+      }
+    },
+    "hybrid_uncond_minus_docling": {
+      "table_f1": {
+        "mean_diff": -0.0882,
+        "ci95_low": -0.1717,
+        "ci95_high": -0.0059,
+        "W": 134.0,
+        "z": 2.0157,
+        "p_two_sided": 0.043832,
+        "wins": 10,
+        "ties": 28,
+        "losses": 20,
+        "n_nonzero": 30
+      },
+      "html_teds": {
+        "mean_diff": -0.0941,
+        "ci95_low": -0.1837,
+        "ci95_high": -0.0037,
+        "W": 147.0,
+        "z": 2.1784,
+        "p_two_sided": 0.029374,
+        "wins": 7,
+        "ties": 26,
+        "losses": 25,
+        "n_nonzero": 32
+      },
+      "pos_f1": {
+        "mean_diff": -0.1222,
+        "ci95_low": -0.2136,
+        "ci95_high": -0.0325,
+        "W": 100.0,
+        "z": 2.715,
+        "p_two_sided": 0.006627,
+        "wins": 9,
+        "ties": 28,
+        "losses": 21,
+        "n_nonzero": 30
+      },
+      "grits_top": {
+        "mean_diff": -0.1088,
+        "ci95_low": -0.2038,
+        "ci95_high": -0.017,
+        "W": 116.0,
+        "z": 2.3862,
+        "p_two_sided": 0.017024,
+        "wins": 6,
+        "ties": 28,
+        "losses": 24,
+        "n_nonzero": 30
+      },
+      "grits_con": {
+        "mean_diff": -0.0797,
+        "ci95_low": -0.1702,
+        "ci95_high": 0.01,
+        "W": 164.0,
+        "z": 2.0727,
+        "p_two_sided": 0.038203,
+        "wins": 9,
+        "ties": 25,
+        "losses": 24,
+        "n_nonzero": 33
+      }
+    }
+  },
+  "cost": {
+    "apex_init_s": 0.0,
+    "apex_total_warm_s": 114.5206,
+    "apex_peak_rss_mib": 141.06,
+    "docling_init_s": 9.1165,
+    "docling_total_warm_s": 473.2105,
+    "docling_peak_rss_mib": 1160.36,
+    "hybrid_alarmed_pages": 22,
+    "hybrid_alarmed_pct": 37.93,
+    "hybrid_cleared_pages": 1,
+    "hybrid_escalated_docling_warm_s": 218.51,
+    "hybrid_total_warm_excl_init_s": 333.03,
+    "hybrid_total_warm_incl_init_s": 342.15
+  },
+  "alarmed_stems": [
+    "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_7",
+    "docstructbench_llm-raw-scihub-o.O-ijc.22994.pdf_3",
+    "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.02.018.pdf_6",
+    "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4",
+    "docstructbench_llm-raw-scihub-o.O-s00374-003-0589-2.pdf_6",
+    "docstructbench_llm-raw-scihub-o.O-s00374-006-0103-8.pdf_11",
+    "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_8",
+    "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_8",
+    "docstructbench_llm-raw-scihub-o.O-s00128-007-9171-1.pdf_3",
+    "docstructbench_llm-raw-scihub-o.O-s00128-008-9367-z.pdf_4",
+    "docstructbench_llm-raw-scihub-o.O-s00128-010-0006-0.pdf_5",
+    "docstructbench_llm-raw-scihub-o.O-s0167-8655%2800%2900107-0.pdf_6",
+    "docstructbench_llm-raw-scihub-o.O-s10653-010-9369-8.pdf_11",
+    "docstructbench_llm-raw-the-eye-o.O-Player%27s%20Options%20-%20Halflings.pdf_11",
+    "scihub_bloodadvances.2019030924.pdf_3",
+    "scihub_iccwamtip51612.2020.9317329.pdf_4",
+    "scihub_ie102256j.pdf_4",
+    "scihub_ijcac.2012040101.pdf_5",
+    "scihub_j.ejcts.2011.04.042.pdf_3",
+    "scihub_jps.21547.pdf_7",
+    "scihub_s00586-010-1656-7.pdf_3",
+    "scihub_s11661-013-1726-7.pdf_2"
+  ],
+  "cleared_stems": [
+    "docstructbench_llm-raw-scihub-o.O-s10653-010-9369-8.pdf_11"
+  ],
+  "per_page_scores": {
+    "superextract_apex": {
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600266.pdf_2": {
+        "table_f1": 0.0833,
+        "html_teds": 0.8286,
+        "pos_f1": 0.0833,
+        "grits_top": 1.0,
+        "grits_con": 0.8163
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_5": {
+        "table_f1": 0.8229,
+        "html_teds": 0.9955,
+        "pos_f1": 0.8229,
+        "grits_top": 1.0,
+        "grits_con": 0.9961
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_7": {
+        "table_f1": 0.9048,
+        "html_teds": 0.7856,
+        "pos_f1": 0.8911,
+        "grits_top": 0.8537,
+        "grits_con": 0.8006
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.908.pdf_5": {
+        "table_f1": 0.3276,
+        "html_teds": 0.5588,
+        "pos_f1": 0.3889,
+        "grits_top": 0.6667,
+        "grits_con": 0.6149
+      },
+      "docstructbench_llm-raw-scihub-o.O-ijc.22994.pdf_3": {
+        "table_f1": 0.4807,
+        "html_teds": 0.4182,
+        "pos_f1": 0.2615,
+        "grits_top": 0.6463,
+        "grits_con": 0.5355
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.02.018.pdf_6": {
+        "table_f1": 0.6994,
+        "html_teds": 0.4976,
+        "pos_f1": 0.6984,
+        "grits_top": 0.5556,
+        "grits_con": 0.5549
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.03.134.pdf_6": {
+        "table_f1": 0.8954,
+        "html_teds": 0.7408,
+        "pos_f1": 0.08,
+        "grits_top": 0.8585,
+        "grits_con": 0.8532
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4": {
+        "table_f1": 0.3194,
+        "html_teds": 0.721,
+        "pos_f1": 0.3,
+        "grits_top": 1.0,
+        "grits_con": 0.7899
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.08.021.pdf_7": {
+        "table_f1": 0.75,
+        "html_teds": 0.9441,
+        "pos_f1": 0.7292,
+        "grits_top": 1.0,
+        "grits_con": 0.9318
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-003-0589-2.pdf_6": {
+        "table_f1": 0.8036,
+        "html_teds": 0.8205,
+        "pos_f1": 0.809,
+        "grits_top": 0.8893,
+        "grits_con": 0.8121
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-004-0768-9.pdf_2": {
+        "table_f1": 0.6917,
+        "html_teds": 0.661,
+        "pos_f1": 0.3422,
+        "grits_top": 0.7694,
+        "grits_con": 0.7067
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-006-0103-8.pdf_11": {
+        "table_f1": 0.4732,
+        "html_teds": 0.3095,
+        "pos_f1": 0.1553,
+        "grits_top": 0.3848,
+        "grits_con": 0.3794
+      },
+      "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4": {
+        "table_f1": 0.6869,
+        "html_teds": 0.7496,
+        "pos_f1": 0.6379,
+        "grits_top": 0.8272,
+        "grits_con": 0.7958
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200407001.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_8": {
+        "table_f1": 0.1198,
+        "html_teds": 0.1554,
+        "pos_f1": 0.1016,
+        "grits_top": 0.2645,
+        "grits_con": 0.1666
+      },
+      "docstructbench_llm-raw-scihub-o.O-chem.200700285.pdf_4": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_8": {
+        "table_f1": 0.8447,
+        "html_teds": 0.7219,
+        "pos_f1": 0.8078,
+        "grits_top": 0.7847,
+        "grits_con": 0.7447
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.1444-2906.2002.00466.x.pdf_4": {
+        "table_f1": 0.2501,
+        "html_teds": 0.4795,
+        "pos_f1": 0.1053,
+        "grits_top": 0.8429,
+        "grits_con": 0.6398
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.eswa.2008.01.070.pdf_5": {
+        "table_f1": 0.6395,
+        "html_teds": 0.4483,
+        "pos_f1": 0.6442,
+        "grits_top": 0.449,
+        "grits_con": 0.4516
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-007-9171-1.pdf_3": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-008-9367-z.pdf_4": {
+        "table_f1": 0.5467,
+        "html_teds": 0.5292,
+        "pos_f1": 0.5224,
+        "grits_top": 0.6349,
+        "grits_con": 0.5432
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-010-0006-0.pdf_5": {
+        "table_f1": 0.9,
+        "html_teds": 0.9624,
+        "pos_f1": 0.8804,
+        "grits_top": 1.0,
+        "grits_con": 0.9633
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00348-003-0689-7.pdf_3": {
+        "table_f1": 0.2821,
+        "html_teds": 0.4552,
+        "pos_f1": 0.0952,
+        "grits_top": 0.6154,
+        "grits_con": 0.5258
+      },
+      "docstructbench_llm-raw-scihub-o.O-s003950050126.pdf_6": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00396-003-0935-9.pdf_2": {
+        "table_f1": 0.7903,
+        "html_teds": 0.7862,
+        "pos_f1": 0.35,
+        "grits_top": 0.8833,
+        "grits_con": 0.8678
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2800%2900107-0.pdf_6": {
+        "table_f1": 0.9917,
+        "html_teds": 0.9925,
+        "pos_f1": 0.9876,
+        "grits_top": 1.0,
+        "grits_con": 0.9909
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2801%2900019-8.pdf_10": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0362-546x%2897%2900070-9.pdf_7": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10555-005-1578-8.pdf_5": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10653-010-9369-8.pdf_11": {
+        "table_f1": 0.8215,
+        "html_teds": 0.7545,
+        "pos_f1": 0.0876,
+        "grits_top": 0.8696,
+        "grits_con": 0.8564
+      },
+      "docstructbench_llm-raw-the-eye-o.O-1995_2418.pdf_1": {
+        "table_f1": 0.65,
+        "html_teds": 0.8159,
+        "pos_f1": 0.6875,
+        "grits_top": 0.9091,
+        "grits_con": 0.8821
+      },
+      "docstructbench_llm-raw-the-eye-o.O-Player%27s%20Options%20-%20Halflings.pdf_11": {
+        "table_f1": 0.5165,
+        "html_teds": 0.5066,
+        "pos_f1": 0.2154,
+        "grits_top": 0.7244,
+        "grits_con": 0.5692
+      },
+      "scihub_AEM.01420-09.pdf_3": {
+        "table_f1": 0.2422,
+        "html_teds": 0.2228,
+        "pos_f1": 0.0432,
+        "grits_top": 0.4374,
+        "grits_con": 0.3283
+      },
+      "scihub_TNANO.2007.893575.pdf_0": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_bloodadvances.2019030924.pdf_3": {
+        "table_f1": 0.7661,
+        "html_teds": 0.849,
+        "pos_f1": 0.0,
+        "grits_top": 0.852,
+        "grits_con": 0.8407
+      },
+      "scihub_carcin%2Fbgh032.pdf_2": {
+        "table_f1": 0.1737,
+        "html_teds": 0.5384,
+        "pos_f1": 0.0792,
+        "grits_top": 0.8288,
+        "grits_con": 0.5129
+      },
+      "scihub_iccwamtip51612.2020.9317329.pdf_4": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "scihub_ie102256j.pdf_4": {
+        "table_f1": 0.8,
+        "html_teds": 0.7625,
+        "pos_f1": 0.7812,
+        "grits_top": 0.9143,
+        "grits_con": 0.8612
+      },
+      "scihub_ijcac.2012040101.pdf_5": {
+        "table_f1": 0.95,
+        "html_teds": 0.9938,
+        "pos_f1": 0.95,
+        "grits_top": 1.0,
+        "grits_con": 0.9917
+      },
+      "scihub_ijop.12033.pdf_5": {
+        "table_f1": 0.9872,
+        "html_teds": 0.8412,
+        "pos_f1": 0.9151,
+        "grits_top": 0.8846,
+        "grits_con": 0.8846
+      },
+      "scihub_j.cbpb.2019.110324.pdf_6": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_j.ejcts.2011.04.042.pdf_3": {
+        "table_f1": 0.4713,
+        "html_teds": 0.5717,
+        "pos_f1": 0.4,
+        "grits_top": 0.7143,
+        "grits_con": 0.6925
+      },
+      "scihub_j.jallcom.2003.09.015.pdf_1": {
+        "table_f1": 0.7631,
+        "html_teds": 0.5574,
+        "pos_f1": 0.365,
+        "grits_top": 0.8603,
+        "grits_con": 0.7974
+      },
+      "scihub_j.jmb.2003.10.009.pdf_4": {
+        "table_f1": 0.7908,
+        "html_teds": 0.8951,
+        "pos_f1": 0.6207,
+        "grits_top": 0.96,
+        "grits_con": 0.9377
+      },
+      "scihub_jai.12343.pdf_3": {
+        "table_f1": 0.5995,
+        "html_teds": 0.6316,
+        "pos_f1": 0.0,
+        "grits_top": 0.7656,
+        "grits_con": 0.7439
+      },
+      "scihub_jb%2Fmvh022.pdf_1": {
+        "table_f1": 0.8,
+        "html_teds": 0.9895,
+        "pos_f1": 0.8,
+        "grits_top": 1.0,
+        "grits_con": 0.9903
+      },
+      "scihub_jgh.13044.pdf_2": {
+        "table_f1": 0.4667,
+        "html_teds": 0.9115,
+        "pos_f1": 0.4494,
+        "grits_top": 1.0,
+        "grits_con": 0.9317
+      },
+      "scihub_jneurosci.16-15-04625.1996.pdf_2": {
+        "table_f1": 0.6734,
+        "html_teds": 0.6711,
+        "pos_f1": 0.0376,
+        "grits_top": 0.7277,
+        "grits_con": 0.6388
+      },
+      "scihub_jps.21547.pdf_7": {
+        "table_f1": 0.5448,
+        "html_teds": 0.5818,
+        "pos_f1": 0.069,
+        "grits_top": 0.7089,
+        "grits_con": 0.6549
+      },
+      "scihub_mol.66.4.921.pdf_1": {
+        "table_f1": 0.3706,
+        "html_teds": 0.542,
+        "pos_f1": 0.2029,
+        "grits_top": 0.6859,
+        "grits_con": 0.6448
+      },
+      "scihub_s00586-010-1656-7.pdf_3": {
+        "table_f1": 0.7869,
+        "html_teds": 0.8733,
+        "pos_f1": 0.4705,
+        "grits_top": 0.9545,
+        "grits_con": 0.9087
+      },
+      "scihub_s00784-003-0233-4.pdf_1": {
+        "table_f1": 0.7319,
+        "html_teds": 0.7888,
+        "pos_f1": 0.2555,
+        "grits_top": 0.9326,
+        "grits_con": 0.787
+      },
+      "scihub_s00894-012-1568-z.pdf_2": {
+        "table_f1": 0.8163,
+        "html_teds": 0.937,
+        "pos_f1": 0.7568,
+        "grits_top": 0.9388,
+        "grits_con": 0.8802
+      },
+      "scihub_s11661-013-1726-7.pdf_2": {
+        "table_f1": 0.4143,
+        "html_teds": 0.689,
+        "pos_f1": 0.0833,
+        "grits_top": 0.84,
+        "grits_con": 0.7194
+      },
+      "scihub_j.1528-1167.2008.01552.x.pdf_3": {
+        "table_f1": 0.3144,
+        "html_teds": 0.3826,
+        "pos_f1": 0.0328,
+        "grits_top": 0.5128,
+        "grits_con": 0.4063
+      },
+      "scihub_journal.pone.0166577.pdf_5": {
+        "table_f1": 0.8506,
+        "html_teds": 0.742,
+        "pos_f1": 0.0176,
+        "grits_top": 0.8205,
+        "grits_con": 0.7981
+      },
+      "scihub_s00381-021-05138-3.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_s12237-014-9873-7.pdf_4": {
+        "table_f1": 0.9636,
+        "html_teds": 0.9778,
+        "pos_f1": 0.9586,
+        "grits_top": 0.9514,
+        "grits_con": 0.9395
+      }
+    },
+    "hybrid_commit_on_clearance": {
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600266.pdf_2": {
+        "table_f1": 0.0833,
+        "html_teds": 0.8286,
+        "pos_f1": 0.0833,
+        "grits_top": 1.0,
+        "grits_con": 0.8163
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_5": {
+        "table_f1": 0.8229,
+        "html_teds": 0.9955,
+        "pos_f1": 0.8229,
+        "grits_top": 1.0,
+        "grits_con": 0.9961
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_7": {
+        "table_f1": 0.9048,
+        "html_teds": 0.7856,
+        "pos_f1": 0.8911,
+        "grits_top": 0.8537,
+        "grits_con": 0.8006
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.908.pdf_5": {
+        "table_f1": 0.3276,
+        "html_teds": 0.5588,
+        "pos_f1": 0.3889,
+        "grits_top": 0.6667,
+        "grits_con": 0.6149
+      },
+      "docstructbench_llm-raw-scihub-o.O-ijc.22994.pdf_3": {
+        "table_f1": 0.4807,
+        "html_teds": 0.4182,
+        "pos_f1": 0.2615,
+        "grits_top": 0.6463,
+        "grits_con": 0.5355
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.02.018.pdf_6": {
+        "table_f1": 0.6994,
+        "html_teds": 0.4976,
+        "pos_f1": 0.6984,
+        "grits_top": 0.5556,
+        "grits_con": 0.5549
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.03.134.pdf_6": {
+        "table_f1": 0.8954,
+        "html_teds": 0.7408,
+        "pos_f1": 0.08,
+        "grits_top": 0.8585,
+        "grits_con": 0.8532
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4": {
+        "table_f1": 0.3194,
+        "html_teds": 0.721,
+        "pos_f1": 0.3,
+        "grits_top": 1.0,
+        "grits_con": 0.7899
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.08.021.pdf_7": {
+        "table_f1": 0.75,
+        "html_teds": 0.9441,
+        "pos_f1": 0.7292,
+        "grits_top": 1.0,
+        "grits_con": 0.9318
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-003-0589-2.pdf_6": {
+        "table_f1": 0.8036,
+        "html_teds": 0.8205,
+        "pos_f1": 0.809,
+        "grits_top": 0.8893,
+        "grits_con": 0.8121
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-004-0768-9.pdf_2": {
+        "table_f1": 0.6917,
+        "html_teds": 0.661,
+        "pos_f1": 0.3422,
+        "grits_top": 0.7694,
+        "grits_con": 0.7067
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-006-0103-8.pdf_11": {
+        "table_f1": 0.4732,
+        "html_teds": 0.3095,
+        "pos_f1": 0.1553,
+        "grits_top": 0.3848,
+        "grits_con": 0.3794
+      },
+      "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4": {
+        "table_f1": 0.6869,
+        "html_teds": 0.7496,
+        "pos_f1": 0.6379,
+        "grits_top": 0.8272,
+        "grits_con": 0.7958
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200407001.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_8": {
+        "table_f1": 0.1198,
+        "html_teds": 0.1554,
+        "pos_f1": 0.1016,
+        "grits_top": 0.2645,
+        "grits_con": 0.1666
+      },
+      "docstructbench_llm-raw-scihub-o.O-chem.200700285.pdf_4": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_8": {
+        "table_f1": 0.8447,
+        "html_teds": 0.7219,
+        "pos_f1": 0.8078,
+        "grits_top": 0.7847,
+        "grits_con": 0.7447
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.1444-2906.2002.00466.x.pdf_4": {
+        "table_f1": 0.2501,
+        "html_teds": 0.4795,
+        "pos_f1": 0.1053,
+        "grits_top": 0.8429,
+        "grits_con": 0.6398
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.eswa.2008.01.070.pdf_5": {
+        "table_f1": 0.6395,
+        "html_teds": 0.4483,
+        "pos_f1": 0.6442,
+        "grits_top": 0.449,
+        "grits_con": 0.4516
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-007-9171-1.pdf_3": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-008-9367-z.pdf_4": {
+        "table_f1": 0.5467,
+        "html_teds": 0.5292,
+        "pos_f1": 0.5224,
+        "grits_top": 0.6349,
+        "grits_con": 0.5432
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-010-0006-0.pdf_5": {
+        "table_f1": 0.9,
+        "html_teds": 0.9624,
+        "pos_f1": 0.8804,
+        "grits_top": 1.0,
+        "grits_con": 0.9633
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00348-003-0689-7.pdf_3": {
+        "table_f1": 0.2821,
+        "html_teds": 0.4552,
+        "pos_f1": 0.0952,
+        "grits_top": 0.6154,
+        "grits_con": 0.5258
+      },
+      "docstructbench_llm-raw-scihub-o.O-s003950050126.pdf_6": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00396-003-0935-9.pdf_2": {
+        "table_f1": 0.7903,
+        "html_teds": 0.7862,
+        "pos_f1": 0.35,
+        "grits_top": 0.8833,
+        "grits_con": 0.8678
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2800%2900107-0.pdf_6": {
+        "table_f1": 0.9917,
+        "html_teds": 0.9925,
+        "pos_f1": 0.9876,
+        "grits_top": 1.0,
+        "grits_con": 0.9909
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2801%2900019-8.pdf_10": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0362-546x%2897%2900070-9.pdf_7": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10555-005-1578-8.pdf_5": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10653-010-9369-8.pdf_11": {
+        "table_f1": 0.9821,
+        "html_teds": 0.984,
+        "pos_f1": 0.9816,
+        "grits_top": 0.9964,
+        "grits_con": 0.9883
+      },
+      "docstructbench_llm-raw-the-eye-o.O-1995_2418.pdf_1": {
+        "table_f1": 0.65,
+        "html_teds": 0.8159,
+        "pos_f1": 0.6875,
+        "grits_top": 0.9091,
+        "grits_con": 0.8821
+      },
+      "docstructbench_llm-raw-the-eye-o.O-Player%27s%20Options%20-%20Halflings.pdf_11": {
+        "table_f1": 0.5165,
+        "html_teds": 0.5066,
+        "pos_f1": 0.2154,
+        "grits_top": 0.7244,
+        "grits_con": 0.5692
+      },
+      "scihub_AEM.01420-09.pdf_3": {
+        "table_f1": 0.2422,
+        "html_teds": 0.2228,
+        "pos_f1": 0.0432,
+        "grits_top": 0.4374,
+        "grits_con": 0.3283
+      },
+      "scihub_TNANO.2007.893575.pdf_0": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_bloodadvances.2019030924.pdf_3": {
+        "table_f1": 0.7661,
+        "html_teds": 0.849,
+        "pos_f1": 0.0,
+        "grits_top": 0.852,
+        "grits_con": 0.8407
+      },
+      "scihub_carcin%2Fbgh032.pdf_2": {
+        "table_f1": 0.1737,
+        "html_teds": 0.5384,
+        "pos_f1": 0.0792,
+        "grits_top": 0.8288,
+        "grits_con": 0.5129
+      },
+      "scihub_iccwamtip51612.2020.9317329.pdf_4": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "scihub_ie102256j.pdf_4": {
+        "table_f1": 0.8,
+        "html_teds": 0.7625,
+        "pos_f1": 0.7812,
+        "grits_top": 0.9143,
+        "grits_con": 0.8612
+      },
+      "scihub_ijcac.2012040101.pdf_5": {
+        "table_f1": 0.95,
+        "html_teds": 0.9938,
+        "pos_f1": 0.95,
+        "grits_top": 1.0,
+        "grits_con": 0.9917
+      },
+      "scihub_ijop.12033.pdf_5": {
+        "table_f1": 0.9872,
+        "html_teds": 0.8412,
+        "pos_f1": 0.9151,
+        "grits_top": 0.8846,
+        "grits_con": 0.8846
+      },
+      "scihub_j.cbpb.2019.110324.pdf_6": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_j.ejcts.2011.04.042.pdf_3": {
+        "table_f1": 0.4713,
+        "html_teds": 0.5717,
+        "pos_f1": 0.4,
+        "grits_top": 0.7143,
+        "grits_con": 0.6925
+      },
+      "scihub_j.jallcom.2003.09.015.pdf_1": {
+        "table_f1": 0.7631,
+        "html_teds": 0.5574,
+        "pos_f1": 0.365,
+        "grits_top": 0.8603,
+        "grits_con": 0.7974
+      },
+      "scihub_j.jmb.2003.10.009.pdf_4": {
+        "table_f1": 0.7908,
+        "html_teds": 0.8951,
+        "pos_f1": 0.6207,
+        "grits_top": 0.96,
+        "grits_con": 0.9377
+      },
+      "scihub_jai.12343.pdf_3": {
+        "table_f1": 0.5995,
+        "html_teds": 0.6316,
+        "pos_f1": 0.0,
+        "grits_top": 0.7656,
+        "grits_con": 0.7439
+      },
+      "scihub_jb%2Fmvh022.pdf_1": {
+        "table_f1": 0.8,
+        "html_teds": 0.9895,
+        "pos_f1": 0.8,
+        "grits_top": 1.0,
+        "grits_con": 0.9903
+      },
+      "scihub_jgh.13044.pdf_2": {
+        "table_f1": 0.4667,
+        "html_teds": 0.9115,
+        "pos_f1": 0.4494,
+        "grits_top": 1.0,
+        "grits_con": 0.9317
+      },
+      "scihub_jneurosci.16-15-04625.1996.pdf_2": {
+        "table_f1": 0.6734,
+        "html_teds": 0.6711,
+        "pos_f1": 0.0376,
+        "grits_top": 0.7277,
+        "grits_con": 0.6388
+      },
+      "scihub_jps.21547.pdf_7": {
+        "table_f1": 0.5448,
+        "html_teds": 0.5818,
+        "pos_f1": 0.069,
+        "grits_top": 0.7089,
+        "grits_con": 0.6549
+      },
+      "scihub_mol.66.4.921.pdf_1": {
+        "table_f1": 0.3706,
+        "html_teds": 0.542,
+        "pos_f1": 0.2029,
+        "grits_top": 0.6859,
+        "grits_con": 0.6448
+      },
+      "scihub_s00586-010-1656-7.pdf_3": {
+        "table_f1": 0.7869,
+        "html_teds": 0.8733,
+        "pos_f1": 0.4705,
+        "grits_top": 0.9545,
+        "grits_con": 0.9087
+      },
+      "scihub_s00784-003-0233-4.pdf_1": {
+        "table_f1": 0.7319,
+        "html_teds": 0.7888,
+        "pos_f1": 0.2555,
+        "grits_top": 0.9326,
+        "grits_con": 0.787
+      },
+      "scihub_s00894-012-1568-z.pdf_2": {
+        "table_f1": 0.8163,
+        "html_teds": 0.937,
+        "pos_f1": 0.7568,
+        "grits_top": 0.9388,
+        "grits_con": 0.8802
+      },
+      "scihub_s11661-013-1726-7.pdf_2": {
+        "table_f1": 0.4143,
+        "html_teds": 0.689,
+        "pos_f1": 0.0833,
+        "grits_top": 0.84,
+        "grits_con": 0.7194
+      },
+      "scihub_j.1528-1167.2008.01552.x.pdf_3": {
+        "table_f1": 0.3144,
+        "html_teds": 0.3826,
+        "pos_f1": 0.0328,
+        "grits_top": 0.5128,
+        "grits_con": 0.4063
+      },
+      "scihub_journal.pone.0166577.pdf_5": {
+        "table_f1": 0.8506,
+        "html_teds": 0.742,
+        "pos_f1": 0.0176,
+        "grits_top": 0.8205,
+        "grits_con": 0.7981
+      },
+      "scihub_s00381-021-05138-3.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_s12237-014-9873-7.pdf_4": {
+        "table_f1": 0.9636,
+        "html_teds": 0.9778,
+        "pos_f1": 0.9586,
+        "grits_top": 0.9514,
+        "grits_con": 0.9395
+      }
+    },
+    "hybrid_unconditional_replace": {
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600266.pdf_2": {
+        "table_f1": 0.0833,
+        "html_teds": 0.8286,
+        "pos_f1": 0.0833,
+        "grits_top": 1.0,
+        "grits_con": 0.8163
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_5": {
+        "table_f1": 0.8229,
+        "html_teds": 0.9955,
+        "pos_f1": 0.8229,
+        "grits_top": 1.0,
+        "grits_con": 0.9961
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_7": {
+        "table_f1": 0.966,
+        "html_teds": 0.8463,
+        "pos_f1": 0.9595,
+        "grits_top": 0.8571,
+        "grits_con": 0.8472
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.908.pdf_5": {
+        "table_f1": 0.3276,
+        "html_teds": 0.5588,
+        "pos_f1": 0.3889,
+        "grits_top": 0.6667,
+        "grits_con": 0.6149
+      },
+      "docstructbench_llm-raw-scihub-o.O-ijc.22994.pdf_3": {
+        "table_f1": 0.927,
+        "html_teds": 0.8719,
+        "pos_f1": 0.7884,
+        "grits_top": 0.916,
+        "grits_con": 0.9556
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.02.018.pdf_6": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.03.134.pdf_6": {
+        "table_f1": 0.8954,
+        "html_teds": 0.7408,
+        "pos_f1": 0.08,
+        "grits_top": 0.8585,
+        "grits_con": 0.8532
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4": {
+        "table_f1": 0.3056,
+        "html_teds": 0.7446,
+        "pos_f1": 0.2878,
+        "grits_top": 0.9861,
+        "grits_con": 0.776
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.08.021.pdf_7": {
+        "table_f1": 0.75,
+        "html_teds": 0.9441,
+        "pos_f1": 0.7292,
+        "grits_top": 1.0,
+        "grits_con": 0.9318
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-003-0589-2.pdf_6": {
+        "table_f1": 0.6963,
+        "html_teds": 0.6866,
+        "pos_f1": 0.4,
+        "grits_top": 0.8077,
+        "grits_con": 0.739
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-004-0768-9.pdf_2": {
+        "table_f1": 0.6917,
+        "html_teds": 0.661,
+        "pos_f1": 0.3422,
+        "grits_top": 0.7694,
+        "grits_con": 0.7067
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-006-0103-8.pdf_11": {
+        "table_f1": 0.9317,
+        "html_teds": 0.9436,
+        "pos_f1": 0.9294,
+        "grits_top": 0.9672,
+        "grits_con": 0.951
+      },
+      "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4": {
+        "table_f1": 0.6869,
+        "html_teds": 0.7496,
+        "pos_f1": 0.6379,
+        "grits_top": 0.8272,
+        "grits_con": 0.7958
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200407001.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_8": {
+        "table_f1": 0.9602,
+        "html_teds": 0.8969,
+        "pos_f1": 0.9539,
+        "grits_top": 0.9107,
+        "grits_con": 0.9094
+      },
+      "docstructbench_llm-raw-scihub-o.O-chem.200700285.pdf_4": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_8": {
+        "table_f1": 0.8882,
+        "html_teds": 0.7599,
+        "pos_f1": 0.8571,
+        "grits_top": 0.8137,
+        "grits_con": 0.7648
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.1444-2906.2002.00466.x.pdf_4": {
+        "table_f1": 0.2501,
+        "html_teds": 0.4795,
+        "pos_f1": 0.1053,
+        "grits_top": 0.8429,
+        "grits_con": 0.6398
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.eswa.2008.01.070.pdf_5": {
+        "table_f1": 0.6395,
+        "html_teds": 0.4483,
+        "pos_f1": 0.6442,
+        "grits_top": 0.449,
+        "grits_con": 0.4516
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-007-9171-1.pdf_3": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-008-9367-z.pdf_4": {
+        "table_f1": 0.7143,
+        "html_teds": 0.9302,
+        "pos_f1": 0.6935,
+        "grits_top": 0.9714,
+        "grits_con": 0.933
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-010-0006-0.pdf_5": {
+        "table_f1": 0.9182,
+        "html_teds": 0.9786,
+        "pos_f1": 0.9022,
+        "grits_top": 1.0,
+        "grits_con": 0.9815
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00348-003-0689-7.pdf_3": {
+        "table_f1": 0.2821,
+        "html_teds": 0.4552,
+        "pos_f1": 0.0952,
+        "grits_top": 0.6154,
+        "grits_con": 0.5258
+      },
+      "docstructbench_llm-raw-scihub-o.O-s003950050126.pdf_6": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00396-003-0935-9.pdf_2": {
+        "table_f1": 0.7903,
+        "html_teds": 0.7862,
+        "pos_f1": 0.35,
+        "grits_top": 0.8833,
+        "grits_con": 0.8678
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2800%2900107-0.pdf_6": {
+        "table_f1": 0.9917,
+        "html_teds": 0.9934,
+        "pos_f1": 0.9876,
+        "grits_top": 1.0,
+        "grits_con": 0.9923
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2801%2900019-8.pdf_10": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0362-546x%2897%2900070-9.pdf_7": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10555-005-1578-8.pdf_5": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10653-010-9369-8.pdf_11": {
+        "table_f1": 0.9821,
+        "html_teds": 0.984,
+        "pos_f1": 0.9816,
+        "grits_top": 0.9964,
+        "grits_con": 0.9883
+      },
+      "docstructbench_llm-raw-the-eye-o.O-1995_2418.pdf_1": {
+        "table_f1": 0.65,
+        "html_teds": 0.8159,
+        "pos_f1": 0.6875,
+        "grits_top": 0.9091,
+        "grits_con": 0.8821
+      },
+      "docstructbench_llm-raw-the-eye-o.O-Player%27s%20Options%20-%20Halflings.pdf_11": {
+        "table_f1": 0.8635,
+        "html_teds": 0.9308,
+        "pos_f1": 0.8585,
+        "grits_top": 0.9524,
+        "grits_con": 0.9362
+      },
+      "scihub_AEM.01420-09.pdf_3": {
+        "table_f1": 0.2422,
+        "html_teds": 0.2228,
+        "pos_f1": 0.0432,
+        "grits_top": 0.4374,
+        "grits_con": 0.3283
+      },
+      "scihub_TNANO.2007.893575.pdf_0": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_bloodadvances.2019030924.pdf_3": {
+        "table_f1": 0.9375,
+        "html_teds": 0.902,
+        "pos_f1": 0.9162,
+        "grits_top": 0.9592,
+        "grits_con": 0.9645
+      },
+      "scihub_carcin%2Fbgh032.pdf_2": {
+        "table_f1": 0.1737,
+        "html_teds": 0.5384,
+        "pos_f1": 0.0792,
+        "grits_top": 0.8288,
+        "grits_con": 0.5129
+      },
+      "scihub_iccwamtip51612.2020.9317329.pdf_4": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "scihub_ie102256j.pdf_4": {
+        "table_f1": 0.8,
+        "html_teds": 0.7625,
+        "pos_f1": 0.7812,
+        "grits_top": 0.9143,
+        "grits_con": 0.8612
+      },
+      "scihub_ijcac.2012040101.pdf_5": {
+        "table_f1": 0.95,
+        "html_teds": 0.9847,
+        "pos_f1": 0.95,
+        "grits_top": 1.0,
+        "grits_con": 0.9958
+      },
+      "scihub_ijop.12033.pdf_5": {
+        "table_f1": 0.9872,
+        "html_teds": 0.8412,
+        "pos_f1": 0.9151,
+        "grits_top": 0.8846,
+        "grits_con": 0.8846
+      },
+      "scihub_j.cbpb.2019.110324.pdf_6": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_j.ejcts.2011.04.042.pdf_3": {
+        "table_f1": 0.8571,
+        "html_teds": 0.991,
+        "pos_f1": 0.8529,
+        "grits_top": 1.0,
+        "grits_con": 0.9936
+      },
+      "scihub_j.jallcom.2003.09.015.pdf_1": {
+        "table_f1": 0.7631,
+        "html_teds": 0.5574,
+        "pos_f1": 0.365,
+        "grits_top": 0.8603,
+        "grits_con": 0.7974
+      },
+      "scihub_j.jmb.2003.10.009.pdf_4": {
+        "table_f1": 0.7908,
+        "html_teds": 0.8951,
+        "pos_f1": 0.6207,
+        "grits_top": 0.96,
+        "grits_con": 0.9377
+      },
+      "scihub_jai.12343.pdf_3": {
+        "table_f1": 0.5995,
+        "html_teds": 0.6316,
+        "pos_f1": 0.0,
+        "grits_top": 0.7656,
+        "grits_con": 0.7439
+      },
+      "scihub_jb%2Fmvh022.pdf_1": {
+        "table_f1": 0.8,
+        "html_teds": 0.9895,
+        "pos_f1": 0.8,
+        "grits_top": 1.0,
+        "grits_con": 0.9903
+      },
+      "scihub_jgh.13044.pdf_2": {
+        "table_f1": 0.4667,
+        "html_teds": 0.9115,
+        "pos_f1": 0.4494,
+        "grits_top": 1.0,
+        "grits_con": 0.9317
+      },
+      "scihub_jneurosci.16-15-04625.1996.pdf_2": {
+        "table_f1": 0.6734,
+        "html_teds": 0.6711,
+        "pos_f1": 0.0376,
+        "grits_top": 0.7277,
+        "grits_con": 0.6388
+      },
+      "scihub_jps.21547.pdf_7": {
+        "table_f1": 0.6333,
+        "html_teds": 0.8262,
+        "pos_f1": 0.6071,
+        "grits_top": 1.0,
+        "grits_con": 0.7956
+      },
+      "scihub_mol.66.4.921.pdf_1": {
+        "table_f1": 0.3706,
+        "html_teds": 0.542,
+        "pos_f1": 0.2029,
+        "grits_top": 0.6859,
+        "grits_con": 0.6448
+      },
+      "scihub_s00586-010-1656-7.pdf_3": {
+        "table_f1": 0.8438,
+        "html_teds": 0.9515,
+        "pos_f1": 0.8077,
+        "grits_top": 1.0,
+        "grits_con": 0.9542
+      },
+      "scihub_s00784-003-0233-4.pdf_1": {
+        "table_f1": 0.7319,
+        "html_teds": 0.7888,
+        "pos_f1": 0.2555,
+        "grits_top": 0.9326,
+        "grits_con": 0.787
+      },
+      "scihub_s00894-012-1568-z.pdf_2": {
+        "table_f1": 0.8163,
+        "html_teds": 0.937,
+        "pos_f1": 0.7568,
+        "grits_top": 0.9388,
+        "grits_con": 0.8802
+      },
+      "scihub_s11661-013-1726-7.pdf_2": {
+        "table_f1": 0.4762,
+        "html_teds": 0.8303,
+        "pos_f1": 0.3529,
+        "grits_top": 0.9762,
+        "grits_con": 0.8845
+      },
+      "scihub_j.1528-1167.2008.01552.x.pdf_3": {
+        "table_f1": 0.3144,
+        "html_teds": 0.3826,
+        "pos_f1": 0.0328,
+        "grits_top": 0.5128,
+        "grits_con": 0.4063
+      },
+      "scihub_journal.pone.0166577.pdf_5": {
+        "table_f1": 0.8506,
+        "html_teds": 0.742,
+        "pos_f1": 0.0176,
+        "grits_top": 0.8205,
+        "grits_con": 0.7981
+      },
+      "scihub_s00381-021-05138-3.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_s12237-014-9873-7.pdf_4": {
+        "table_f1": 0.9636,
+        "html_teds": 0.9778,
+        "pos_f1": 0.9586,
+        "grits_top": 0.9514,
+        "grits_con": 0.9395
+      }
+    },
+    "docling_2_152_0": {
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600266.pdf_2": {
+        "table_f1": 0.38,
+        "html_teds": 0.5683,
+        "pos_f1": 0.069,
+        "grits_top": 0.8,
+        "grits_con": 0.6563
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_5": {
+        "table_f1": 0.9618,
+        "html_teds": 0.9974,
+        "pos_f1": 0.9618,
+        "grits_top": 1.0,
+        "grits_con": 0.9977
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_7": {
+        "table_f1": 0.966,
+        "html_teds": 0.8463,
+        "pos_f1": 0.9595,
+        "grits_top": 0.8571,
+        "grits_con": 0.8472
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.908.pdf_5": {
+        "table_f1": 0.5938,
+        "html_teds": 0.9672,
+        "pos_f1": 0.5517,
+        "grits_top": 1.0,
+        "grits_con": 0.976
+      },
+      "docstructbench_llm-raw-scihub-o.O-ijc.22994.pdf_3": {
+        "table_f1": 0.927,
+        "html_teds": 0.8719,
+        "pos_f1": 0.7884,
+        "grits_top": 0.916,
+        "grits_con": 0.9556
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.02.018.pdf_6": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.03.134.pdf_6": {
+        "table_f1": 0.8614,
+        "html_teds": 0.8832,
+        "pos_f1": 0.08,
+        "grits_top": 0.9391,
+        "grits_con": 0.9337
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4": {
+        "table_f1": 0.3056,
+        "html_teds": 0.7446,
+        "pos_f1": 0.2878,
+        "grits_top": 0.9861,
+        "grits_con": 0.776
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.08.021.pdf_7": {
+        "table_f1": 0.75,
+        "html_teds": 0.9449,
+        "pos_f1": 0.7292,
+        "grits_top": 1.0,
+        "grits_con": 0.9293
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-003-0589-2.pdf_6": {
+        "table_f1": 0.6963,
+        "html_teds": 0.6866,
+        "pos_f1": 0.4,
+        "grits_top": 0.8077,
+        "grits_con": 0.739
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-004-0768-9.pdf_2": {
+        "table_f1": 0.875,
+        "html_teds": 0.7543,
+        "pos_f1": 0.8324,
+        "grits_top": 0.7972,
+        "grits_con": 0.8222
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00374-006-0103-8.pdf_11": {
+        "table_f1": 0.9317,
+        "html_teds": 0.9436,
+        "pos_f1": 0.9294,
+        "grits_top": 0.9672,
+        "grits_con": 0.951
+      },
+      "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4": {
+        "table_f1": 0.3212,
+        "html_teds": 0.9738,
+        "pos_f1": 0.1825,
+        "grits_top": 1.0,
+        "grits_con": 0.926
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200407001.pdf_3": {
+        "table_f1": 0.4,
+        "html_teds": 0.681,
+        "pos_f1": 0.28,
+        "grits_top": 1.0,
+        "grits_con": 0.6977
+      },
+      "docstructbench_llm-raw-scihub-o.O-ceat.200600410.pdf_8": {
+        "table_f1": 0.9602,
+        "html_teds": 0.8969,
+        "pos_f1": 0.9539,
+        "grits_top": 0.9107,
+        "grits_con": 0.9094
+      },
+      "docstructbench_llm-raw-scihub-o.O-chem.200700285.pdf_4": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-hup.777.pdf_8": {
+        "table_f1": 0.8882,
+        "html_teds": 0.7599,
+        "pos_f1": 0.8571,
+        "grits_top": 0.8137,
+        "grits_con": 0.7648
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.1444-2906.2002.00466.x.pdf_4": {
+        "table_f1": 0.2857,
+        "html_teds": 0.6491,
+        "pos_f1": 0.1964,
+        "grits_top": 0.9841,
+        "grits_con": 0.7295
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.eswa.2008.01.070.pdf_5": {
+        "table_f1": 0.6667,
+        "html_teds": 0.4561,
+        "pos_f1": 0.6667,
+        "grits_top": 0.4524,
+        "grits_con": 0.4592
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-007-9171-1.pdf_3": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-008-9367-z.pdf_4": {
+        "table_f1": 0.7143,
+        "html_teds": 0.9302,
+        "pos_f1": 0.6935,
+        "grits_top": 0.9714,
+        "grits_con": 0.933
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00128-010-0006-0.pdf_5": {
+        "table_f1": 0.9182,
+        "html_teds": 0.9786,
+        "pos_f1": 0.9022,
+        "grits_top": 1.0,
+        "grits_con": 0.9815
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00348-003-0689-7.pdf_3": {
+        "table_f1": 0.625,
+        "html_teds": 0.9491,
+        "pos_f1": 0.625,
+        "grits_top": 1.0,
+        "grits_con": 0.9785
+      },
+      "docstructbench_llm-raw-scihub-o.O-s003950050126.pdf_6": {
+        "table_f1": 0.9877,
+        "html_teds": 0.9851,
+        "pos_f1": 0.989,
+        "grits_top": 0.9907,
+        "grits_con": 0.9911
+      },
+      "docstructbench_llm-raw-scihub-o.O-s00396-003-0935-9.pdf_2": {
+        "table_f1": 0.9583,
+        "html_teds": 0.9988,
+        "pos_f1": 0.9583,
+        "grits_top": 1.0,
+        "grits_con": 0.9987
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2800%2900107-0.pdf_6": {
+        "table_f1": 0.9917,
+        "html_teds": 0.9934,
+        "pos_f1": 0.9876,
+        "grits_top": 1.0,
+        "grits_con": 0.9923
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0167-8655%2801%2900019-8.pdf_10": {
+        "table_f1": 0.9357,
+        "html_teds": 0.9478,
+        "pos_f1": 0.9555,
+        "grits_top": 0.9595,
+        "grits_con": 0.9605
+      },
+      "docstructbench_llm-raw-scihub-o.O-s0362-546x%2897%2900070-9.pdf_7": {
+        "table_f1": 0.5929,
+        "html_teds": 0.7456,
+        "pos_f1": 0.2943,
+        "grits_top": 0.9057,
+        "grits_con": 0.8049
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10555-005-1578-8.pdf_5": {
+        "table_f1": 0.9411,
+        "html_teds": 0.9523,
+        "pos_f1": 0.936,
+        "grits_top": 1.0,
+        "grits_con": 0.9519
+      },
+      "docstructbench_llm-raw-scihub-o.O-s10653-010-9369-8.pdf_11": {
+        "table_f1": 0.9821,
+        "html_teds": 0.984,
+        "pos_f1": 0.9816,
+        "grits_top": 0.9964,
+        "grits_con": 0.9883
+      },
+      "docstructbench_llm-raw-the-eye-o.O-1995_2418.pdf_1": {
+        "table_f1": 0.26,
+        "html_teds": 0.3518,
+        "pos_f1": 0.2857,
+        "grits_top": 0.5714,
+        "grits_con": 0.3986
+      },
+      "docstructbench_llm-raw-the-eye-o.O-Player%27s%20Options%20-%20Halflings.pdf_11": {
+        "table_f1": 0.8635,
+        "html_teds": 0.9308,
+        "pos_f1": 0.8585,
+        "grits_top": 0.9524,
+        "grits_con": 0.9362
+      },
+      "scihub_AEM.01420-09.pdf_3": {
+        "table_f1": 0.5961,
+        "html_teds": 0.6617,
+        "pos_f1": 0.259,
+        "grits_top": 0.8111,
+        "grits_con": 0.69
+      },
+      "scihub_TNANO.2007.893575.pdf_0": {
+        "table_f1": 0.0,
+        "html_teds": 0.0,
+        "pos_f1": 0.0,
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "scihub_bloodadvances.2019030924.pdf_3": {
+        "table_f1": 0.9375,
+        "html_teds": 0.902,
+        "pos_f1": 0.9162,
+        "grits_top": 0.9592,
+        "grits_con": 0.9645
+      },
+      "scihub_carcin%2Fbgh032.pdf_2": {
+        "table_f1": 0.1587,
+        "html_teds": 0.3359,
+        "pos_f1": 0.0,
+        "grits_top": 0.8466,
+        "grits_con": 0.0952
+      },
+      "scihub_iccwamtip51612.2020.9317329.pdf_4": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "scihub_ie102256j.pdf_4": {
+        "table_f1": 0.8,
+        "html_teds": 0.7625,
+        "pos_f1": 0.7812,
+        "grits_top": 0.9143,
+        "grits_con": 0.8612
+      },
+      "scihub_ijcac.2012040101.pdf_5": {
+        "table_f1": 0.95,
+        "html_teds": 0.9847,
+        "pos_f1": 0.95,
+        "grits_top": 1.0,
+        "grits_con": 0.9958
+      },
+      "scihub_ijop.12033.pdf_5": {
+        "table_f1": 0.9872,
+        "html_teds": 0.9805,
+        "pos_f1": 0.9906,
+        "grits_top": 0.9872,
+        "grits_con": 0.9872
+      },
+      "scihub_j.cbpb.2019.110324.pdf_6": {
+        "table_f1": 1.0,
+        "html_teds": 1.0,
+        "pos_f1": 1.0,
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "scihub_j.ejcts.2011.04.042.pdf_3": {
+        "table_f1": 0.8571,
+        "html_teds": 0.991,
+        "pos_f1": 0.8529,
+        "grits_top": 1.0,
+        "grits_con": 0.9936
+      },
+      "scihub_j.jallcom.2003.09.015.pdf_1": {
+        "table_f1": 0.9506,
+        "html_teds": 0.8866,
+        "pos_f1": 0.9609,
+        "grits_top": 0.9691,
+        "grits_con": 0.9657
+      },
+      "scihub_j.jmb.2003.10.009.pdf_4": {
+        "table_f1": 0.9077,
+        "html_teds": 0.9826,
+        "pos_f1": 0.8636,
+        "grits_top": 1.0,
+        "grits_con": 0.9923
+      },
+      "scihub_jai.12343.pdf_3": {
+        "table_f1": 0.9528,
+        "html_teds": 0.9871,
+        "pos_f1": 0.9431,
+        "grits_top": 1.0,
+        "grits_con": 0.9884
+      },
+      "scihub_jb%2Fmvh022.pdf_1": {
+        "table_f1": 0.8,
+        "html_teds": 0.9895,
+        "pos_f1": 0.8,
+        "grits_top": 1.0,
+        "grits_con": 0.9903
+      },
+      "scihub_jgh.13044.pdf_2": {
+        "table_f1": 0.4444,
+        "html_teds": 0.9131,
+        "pos_f1": 0.427,
+        "grits_top": 1.0,
+        "grits_con": 0.9306
+      },
+      "scihub_jneurosci.16-15-04625.1996.pdf_2": {
+        "table_f1": 0.3189,
+        "html_teds": 0.2167,
+        "pos_f1": 0.0748,
+        "grits_top": 0.3056,
+        "grits_con": 0.2848
+      },
+      "scihub_jps.21547.pdf_7": {
+        "table_f1": 0.6333,
+        "html_teds": 0.8262,
+        "pos_f1": 0.6071,
+        "grits_top": 1.0,
+        "grits_con": 0.7956
+      },
+      "scihub_mol.66.4.921.pdf_1": {
+        "table_f1": 0.3179,
+        "html_teds": 0.5708,
+        "pos_f1": 0.0667,
+        "grits_top": 0.7576,
+        "grits_con": 0.689
+      },
+      "scihub_s00586-010-1656-7.pdf_3": {
+        "table_f1": 0.8438,
+        "html_teds": 0.9515,
+        "pos_f1": 0.8077,
+        "grits_top": 1.0,
+        "grits_con": 0.9542
+      },
+      "scihub_s00784-003-0233-4.pdf_1": {
+        "table_f1": 0.8815,
+        "html_teds": 0.8982,
+        "pos_f1": 0.8402,
+        "grits_top": 1.0,
+        "grits_con": 0.8477
+      },
+      "scihub_s00894-012-1568-z.pdf_2": {
+        "table_f1": 0.8163,
+        "html_teds": 0.937,
+        "pos_f1": 0.7568,
+        "grits_top": 1.0,
+        "grits_con": 0.9414
+      },
+      "scihub_s11661-013-1726-7.pdf_2": {
+        "table_f1": 0.4762,
+        "html_teds": 0.8303,
+        "pos_f1": 0.3529,
+        "grits_top": 0.9762,
+        "grits_con": 0.8845
+      },
+      "scihub_j.1528-1167.2008.01552.x.pdf_3": {
+        "table_f1": 0.0,
+        "html_teds": 0.0343,
+        "pos_f1": 0.0,
+        "grits_top": 0.0541,
+        "grits_con": 0.0142
+      },
+      "scihub_journal.pone.0166577.pdf_5": {
+        "table_f1": 0.5579,
+        "html_teds": 0.1734,
+        "pos_f1": 0.0,
+        "grits_top": 0.4912,
+        "grits_con": 0.1601
+      },
+      "scihub_s00381-021-05138-3.pdf_3": {
+        "table_f1": 0.44,
+        "html_teds": 0.1647,
+        "pos_f1": 0.0097,
+        "grits_top": 0.8095,
+        "grits_con": 0.1279
+      },
+      "scihub_s12237-014-9873-7.pdf_4": {
+        "table_f1": 0.0058,
+        "html_teds": 0.0149,
+        "pos_f1": 0.0,
+        "grits_top": 0.0081,
+        "grits_con": 0.0081
+      }
+    }
+  }
+}

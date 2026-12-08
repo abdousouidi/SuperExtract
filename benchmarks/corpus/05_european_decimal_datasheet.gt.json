@@ -1,0 +1,70 @@
+{
+  "doc_id": "05_european_decimal_datasheet",
+  "pdf": "05_european_decimal_datasheet.pdf",
+  "pages": 1,
+  "reference_text": "European Metrology Calibration Datasheet\n1. Reference Calibration Measurements\nOptical slit width was calibrated at 1,25 m baseline span with stage repeatability of 0,05 µm. Local gravitational acceleration measured 9,81 m/s² at a controlled lab temperature of 23,5 °C.\nParameter Measured Value Unit\nBaseline Length 1,25 m\nActuator Step 0,05 µm",
+  "ordered_anchors": [
+    "European Metrology Calibration Datasheet",
+    "1. Reference Calibration Measurements",
+    "Baseline Length",
+    "Actuator Step"
+  ],
+  "headings": [
+    [
+      1,
+      "European Metrology Calibration Datasheet"
+    ],
+    [
+      2,
+      "1. Reference Calibration Measurements"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Parameter",
+        "Measured Value",
+        "Unit"
+      ],
+      [
+        "Baseline Length",
+        "1,25",
+        "m"
+      ],
+      [
+        "Actuator Step",
+        "0,05",
+        "µm"
+      ]
+    ]
+  ],
+  "si_quantities": [
+    {
+      "value": 1.25,
+      "unit": "m"
+    },
+    {
+      "value": 0.05,
+      "unit": "µm"
+    },
+    {
+      "value": 9.81,
+      "unit": "m/s²"
+    },
+    {
+      "value": 23.5,
+      "unit": "°C"
+    },
+    {
+      "value": 1.25,
+      "unit": "m"
+    },
+    {
+      "value": 0.05,
+      "unit": "µm"
+    }
+  ],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

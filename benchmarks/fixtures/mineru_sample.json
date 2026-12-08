@@ -1,0 +1,52 @@
+[
+  {
+    "type": "text",
+    "text": "Single-Atom Catalysis Enthalpy and Kinetic Stability",
+    "text_level": 1,
+    "page_idx": 0,
+    "bbox": [72, 62, 540, 92]
+  },
+  {
+    "type": "text",
+    "text": "1. Microcalorimetry and Reactor Conditions",
+    "text_level": 2,
+    "page_idx": 0,
+    "bbox": [72, 112, 420, 134]
+  },
+  {
+    "type": "text",
+    "text": "Pt1-CeO2 reaction enthalpy reached -42.8 kJ/mol at operating pressure of 2.4 MPa and flow rate of 45.0 mL/min [1, 2].",
+    "page_idx": 0,
+    "bbox": [72, 144, 540, 186]
+  },
+  {
+    "type": "equation",
+    "text": "$$k_{\\mathrm{TOF}} = A \\exp\\left(-\\frac{E_a}{RT}\\right)$$",
+    "latex": "k_{\\mathrm{TOF}} = A \\exp\\left(-\\frac{E_a}{RT}\\right)",
+    "text_format": "latex",
+    "page_idx": 0,
+    "bbox": [160, 204, 452, 244]
+  },
+  {
+    "type": "table",
+    "img_path": "images/catalysis_table_1.jpg",
+    "table_caption": ["Table 1: Catalytic enthalpy and selectivity across oxide supports."],
+    "table_footnote": [],
+    "table_body": "<table><thead><tr><th rowspan=\"2\">Catalyst</th><th colspan=\"2\">Operando Performance</th></tr><tr><th>Enthalpy (kJ/mol)</th><th>Selectivity (%)</th></tr></thead><tbody><tr><td>Pt1-CeO2</td><td>-42.8</td><td>96.4</td></tr><tr><td>Pd1-Al2O3</td><td>-36.5</td><td>91.2</td></tr><tr><td>Rh1-ZrO2</td><td>-49.1</td><td>94.8</td></tr></tbody></table>",
+    "page_idx": 0,
+    "bbox": [72, 268, 540, 420]
+  },
+  {
+    "type": "text",
+    "text": "2. Active-Site Stability",
+    "text_level": 2,
+    "page_idx": 1,
+    "bbox": [72, 72, 320, 94]
+  },
+  {
+    "type": "text",
+    "text": "Ir1-MgO maintained 93.1% selectivity across 320–450 K during 120.0 h stream operation [3].",
+    "page_idx": 1,
+    "bbox": [72, 108, 540, 146]
+  }
+]

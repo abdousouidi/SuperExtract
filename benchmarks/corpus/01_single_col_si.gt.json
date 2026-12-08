@@ -1,0 +1,93 @@
+{
+  "doc_id": "01_single_col_si",
+  "pdf": "01_single_col_si.pdf",
+  "pages": 3,
+  "reference_text": "Metrology Characterization of Thin-Film Microresonators\n1.1 Sample Fabrication and Geometry\nSubstrate thickness was measured at 12.5 µm across the central wafer region.\nUnder controlled oscillation, the cantilever achieved 9.81 m/s² reference acceleration.\nThermal annealing was held at 300 K inside a dry nitrogen chamber at 25 °C ambient.\nIn the 1st calibration run and 20th verification trial, batch mass was 1,000 kg.\nAutomated telemetry archived 4,500,000 samples during continuous fatigue monitoring.\n1.2 Electrical and Acoustic Response\n1.2.1 Impedance and Resonance Bandwidth\nSeries resistance settled at 4.7 kΩ while the primary harmonic peaked at 100 MHz.\nBuffer electrolyte concentration was fixed at 50 mg/L prior to wet etching.\nDiagnostics in Section 2A logged 100TFLOPs compute alongside 4K video from the 2020s.\n1.3 Atomic Layer Surface Roughness\n1.3.1 X-Ray Reflectometry Summary\nInterplanar spacing measured 10 Å using grazing-incidence diffraction.\nFinal substrate rinsing relied on deionized H2O without surfactant additives.",
+  "ordered_anchors": [
+    "Metrology Characterization of Thin-Film Microresonators",
+    "1.1 Sample Fabrication and Geometry",
+    "12.5 µm across the central wafer region",
+    "1.2 Electrical and Acoustic Response",
+    "1.2.1 Impedance and Resonance Bandwidth",
+    "1.3 Atomic Layer Surface Roughness",
+    "deionized H2O without surfactant additives"
+  ],
+  "headings": [
+    [
+      1,
+      "Metrology Characterization of Thin-Film Microresonators"
+    ],
+    [
+      2,
+      "1.1 Sample Fabrication and Geometry"
+    ],
+    [
+      2,
+      "1.2 Electrical and Acoustic Response"
+    ],
+    [
+      3,
+      "1.2.1 Impedance and Resonance Bandwidth"
+    ],
+    [
+      2,
+      "1.3 Atomic Layer Surface Roughness"
+    ],
+    [
+      3,
+      "1.3.1 X-Ray Reflectometry Summary"
+    ]
+  ],
+  "tables": [],
+  "si_quantities": [
+    {
+      "value": 12.5,
+      "unit": "µm"
+    },
+    {
+      "value": 9.81,
+      "unit": "m/s²"
+    },
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 25.0,
+      "unit": "°C"
+    },
+    {
+      "value": 1000.0,
+      "unit": "kg"
+    },
+    {
+      "value": 4.7,
+      "unit": "kΩ"
+    },
+    {
+      "value": 100.0,
+      "unit": "MHz"
+    },
+    {
+      "value": 50.0,
+      "unit": "mg/L"
+    },
+    {
+      "value": 10.0,
+      "unit": "Å"
+    }
+  ],
+  "negative_controls": [
+    "1,000 kg",
+    "4,500,000 samples",
+    "1st",
+    "20th",
+    "Section 2A",
+    "100TFLOPs",
+    "4K video",
+    "2020s",
+    "H2O"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

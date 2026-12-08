@@ -1,0 +1,1504 @@
+{
+  "cmap_docs": [
+    "C1_cmap_sign_flip",
+    "C2_cmap_exponent_flip",
+    "C3_cmap_digit_swap",
+    "C4_cmap_decimal_drop",
+    "C5_cmap_digit_permutation"
+  ],
+  "pdflatex_docs": [
+    "L1_physics_thermal_twocol",
+    "L2_biomed_pharmacology",
+    "L3_electrochem_batteries",
+    "L4_chemistry_catalysis_multipage",
+    "L5_ml_systems_benchmarks",
+    "L6_metrology_uncertainty"
+  ],
+  "extractors": {
+    "pymupdf": {
+      "label": "PyMuPDF (raw)",
+      "mode_arg": "default",
+      "summary": {
+        "true_si_f1": 0.13350649350649352,
+        "cmap_ece": null,
+        "clean_pdflatex_ece": null,
+        "detection_precision": null,
+        "detection_recall": null,
+        "detection_f1": null,
+        "auto_scope_recall": null,
+        "tp": 0,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 34,
+        "tp_auto_scope": 0,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.009399499802384526,
+        "max_peak_rss_mb": 72.0625,
+        "post_repair_true_si_f1": 0.13350649350649352,
+        "pre_repair_true_si_f1": 0.13350649350649352,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.009761042019817978,
+          "peak_rss_mb": 71.546875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.0
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": null,
+          "time_s": 0.008765166043303907,
+          "peak_rss_mb": 71.625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.18181818181818182,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.14285714285714285,
+          "ece": null,
+          "time_s": 0.008203790988773108,
+          "peak_rss_mb": 71.109375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.18181818181818182
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": null,
+          "time_s": 0.00764483300736174,
+          "peak_rss_mb": 71.9375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.012622666952665895,
+          "peak_rss_mb": 72.0625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.0
+        }
+      ],
+      "clean_pdflatex_per_doc": []
+    },
+    "pdfplumber": {
+      "label": "pdfplumber (raw)",
+      "mode_arg": "default",
+      "summary": {
+        "true_si_f1": 0.13350649350649352,
+        "cmap_ece": null,
+        "clean_pdflatex_ece": null,
+        "detection_precision": null,
+        "detection_recall": null,
+        "detection_f1": null,
+        "auto_scope_recall": null,
+        "tp": 0,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 34,
+        "tp_auto_scope": 0,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.08114517501089721,
+        "max_peak_rss_mb": 80.859375,
+        "post_repair_true_si_f1": 0.13350649350649352,
+        "pre_repair_true_si_f1": 0.13350649350649352,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.09995883301598951,
+          "peak_rss_mb": 80.859375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.0
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": null,
+          "time_s": 0.07206375000532717,
+          "peak_rss_mb": 79.625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.18181818181818182,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.14285714285714285,
+          "ece": null,
+          "time_s": 0.06846329203108326,
+          "peak_rss_mb": 79.734375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.18181818181818182
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": null,
+          "time_s": 0.07768116699298844,
+          "peak_rss_mb": 79.953125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.08755883300909773,
+          "peak_rss_mb": 80.734375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.0
+        }
+      ],
+      "clean_pdflatex_per_doc": []
+    },
+    "pdftotext": {
+      "label": "pdftotext (Poppler)",
+      "mode_arg": "default",
+      "summary": {
+        "true_si_f1": 0.13350649350649352,
+        "cmap_ece": null,
+        "clean_pdflatex_ece": null,
+        "detection_precision": null,
+        "detection_recall": null,
+        "detection_f1": null,
+        "auto_scope_recall": null,
+        "tp": 0,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 34,
+        "tp_auto_scope": 0,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.026647933409549296,
+        "max_peak_rss_mb": 68.984375,
+        "post_repair_true_si_f1": 0.13350649350649352,
+        "pre_repair_true_si_f1": 0.13350649350649352,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.037698375002946705,
+          "peak_rss_mb": 68.625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.0
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": null,
+          "time_s": 0.021112125017680228,
+          "peak_rss_mb": 68.984375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.18181818181818182,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.14285714285714285,
+          "ece": null,
+          "time_s": 0.02161258301930502,
+          "peak_rss_mb": 68.8125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.18181818181818182
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": null,
+          "time_s": 0.021946333989035338,
+          "peak_rss_mb": 68.59375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.03087025001877919,
+          "peak_rss_mb": 68.8125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.0
+        }
+      ],
+      "clean_pdflatex_per_doc": []
+    },
+    "pymupdf4llm": {
+      "label": "pymupdf4llm",
+      "mode_arg": "default",
+      "summary": {
+        "true_si_f1": 0.13350649350649352,
+        "cmap_ece": null,
+        "clean_pdflatex_ece": null,
+        "detection_precision": null,
+        "detection_recall": null,
+        "detection_f1": null,
+        "auto_scope_recall": null,
+        "tp": 0,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 34,
+        "tp_auto_scope": 0,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.605971724796109,
+        "max_peak_rss_mb": 399.90625,
+        "post_repair_true_si_f1": 0.13350649350649352,
+        "pre_repair_true_si_f1": 0.13350649350649352,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 0.46694562502671033,
+          "peak_rss_mb": 314.875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.0
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": null,
+          "time_s": 0.42763995798304677,
+          "peak_rss_mb": 315.046875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.18181818181818182,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.14285714285714285,
+          "ece": null,
+          "time_s": 0.5310638329829089,
+          "peak_rss_mb": 314.609375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.18181818181818182
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": null,
+          "time_s": 0.5231483329553157,
+          "peak_rss_mb": 314.265625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.0,
+          "true_si_precision": 0.0,
+          "true_si_recall": 0.0,
+          "ece": null,
+          "time_s": 1.0810608750325628,
+          "peak_rss_mb": 399.90625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.0
+        }
+      ],
+      "clean_pdflatex_per_doc": []
+    },
+    "superextract_v1": {
+      "label": "SuperExtract v1.0 (off)",
+      "mode_arg": "verify_off",
+      "summary": {
+        "true_si_f1": 0.34194805194805195,
+        "cmap_ece": 0.6754872340425532,
+        "clean_pdflatex_ece": 0.0022727272727272726,
+        "detection_precision": 0.0,
+        "detection_recall": 0.0,
+        "detection_f1": 0.0,
+        "auto_scope_recall": 0.0,
+        "tp": 0,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 34,
+        "tp_auto_scope": 0,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.2792291083722375,
+        "max_peak_rss_mb": 156.78125,
+        "post_repair_true_si_f1": 0.34194805194805195,
+        "pre_repair_true_si_f1": 0.34194805194805195,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.5454545454545454,
+          "true_si_precision": 0.5454545454545454,
+          "true_si_recall": 0.5454545454545454,
+          "ece": 0.4545454545454546,
+          "time_s": 0.05979308398673311,
+          "peak_rss_mb": 72.828125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.5454545454545454
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": 0.7142857142857143,
+          "time_s": 0.04992791701806709,
+          "peak_rss_mb": 72.265625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.42857142857142855,
+          "true_si_precision": 0.42857142857142855,
+          "true_si_recall": 0.42857142857142855,
+          "ece": 0.5714285714285714,
+          "time_s": 0.050388541945721954,
+          "peak_rss_mb": 72.46875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.42857142857142855
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": 0.7873000000000001,
+          "time_s": 0.05523108295165002,
+          "peak_rss_mb": 72.671875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.25,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.25,
+          "ece": 0.8229083333333334,
+          "time_s": 1.1808049159590155,
+          "peak_rss_mb": 156.78125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.25
+        }
+      ],
+      "clean_pdflatex_per_doc": [
+        {
+          "doc_id": "L1_physics_thermal_twocol",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L2_biomed_pharmacology",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L3_electrochem_batteries",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L4_chemistry_catalysis_multipage",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L5_ml_systems_benchmarks",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L6_metrology_uncertainty",
+          "fp_mismatches": 0
+        }
+      ]
+    },
+    "superextract_v1_verify_auto": {
+      "label": "SuperExtract v1.0 (auto)",
+      "mode_arg": "verify_auto",
+      "summary": {
+        "true_si_f1": 0.34194805194805195,
+        "cmap_ece": 0.5457000000000001,
+        "clean_pdflatex_ece": 0.003681818181817959,
+        "detection_precision": 1.0,
+        "detection_recall": 0.29411764705882354,
+        "detection_f1": 0.45454545454545453,
+        "auto_scope_recall": 0.7692307692307693,
+        "tp": 10,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 24,
+        "tp_auto_scope": 10,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.6316594667849131,
+        "max_peak_rss_mb": 156.53125,
+        "post_repair_true_si_f1": 0.34194805194805195,
+        "pre_repair_true_si_f1": 0.34194805194805195,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.5454545454545454,
+          "true_si_precision": 0.5454545454545454,
+          "true_si_recall": 0.5454545454545454,
+          "ece": 0.2181818181818182,
+          "time_s": 0.7881462500081398,
+          "peak_rss_mb": 76.0625,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tp_auto_scope": 4,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.5454545454545454
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": 0.3071428571428571,
+          "time_s": 0.813647375034634,
+          "peak_rss_mb": 76.046875,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 5,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.42857142857142855,
+          "true_si_precision": 0.42857142857142855,
+          "true_si_recall": 0.42857142857142855,
+          "ece": 0.47857142857142854,
+          "time_s": 0.34538504196098074,
+          "peak_rss_mb": 74.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tp_auto_scope": 1,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.42857142857142855
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": 0.7873000000000001,
+          "time_s": 0.05489187495550141,
+          "peak_rss_mb": 72.375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.25,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.25,
+          "ece": 0.8229083333333334,
+          "time_s": 1.1562267919653095,
+          "peak_rss_mb": 156.53125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.25
+        }
+      ],
+      "clean_pdflatex_per_doc": [
+        {
+          "doc_id": "L1_physics_thermal_twocol",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L2_biomed_pharmacology",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L3_electrochem_batteries",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L4_chemistry_catalysis_multipage",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L5_ml_systems_benchmarks",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L6_metrology_uncertainty",
+          "fp_mismatches": 0
+        }
+      ]
+    },
+    "superextract_v1_verify_all": {
+      "label": "SuperExtract v1.0 (all)",
+      "mode_arg": "verify_all",
+      "summary": {
+        "true_si_f1": 0.34194805194805195,
+        "cmap_ece": 0.2773489361702127,
+        "clean_pdflatex_ece": 0.017181818181817785,
+        "detection_precision": 0.967741935483871,
+        "detection_recall": 0.8823529411764706,
+        "detection_f1": 0.923076923076923,
+        "auto_scope_recall": 0.9230769230769231,
+        "tp": 30,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 1,
+        "fn": 4,
+        "tp_auto_scope": 12,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.5312762413872406,
+        "max_peak_rss_mb": 182.53125,
+        "post_repair_true_si_f1": 0.34194805194805195,
+        "pre_repair_true_si_f1": 0.34194805194805195,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.5454545454545454,
+          "true_si_precision": 0.5454545454545454,
+          "true_si_recall": 0.5454545454545454,
+          "ece": 0.2154545454545455,
+          "time_s": 0.3041106659802608,
+          "peak_rss_mb": 105.515625,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tp_auto_scope": 4,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.5454545454545454
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": 0.30999999999999994,
+          "time_s": 0.33391450002091005,
+          "peak_rss_mb": 104.734375,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 5,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.42857142857142855,
+          "true_si_precision": 0.42857142857142855,
+          "true_si_recall": 0.42857142857142855,
+          "ece": 0.20357142857142854,
+          "time_s": 0.22612795798340812,
+          "peak_rss_mb": 104.140625,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 1,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.42857142857142855
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": 0.29755000000000004,
+          "time_s": 0.3121538329869509,
+          "peak_rss_mb": 104.484375,
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.25,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.25,
+          "ece": 0.352075,
+          "time_s": 1.480074249964673,
+          "peak_rss_mb": 182.53125,
+          "tp": 9,
+          "fp": 0,
+          "fn": 3,
+          "tp_auto_scope": 2,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.25
+        }
+      ],
+      "clean_pdflatex_per_doc": [
+        {
+          "doc_id": "L1_physics_thermal_twocol",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L2_biomed_pharmacology",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L3_electrochem_batteries",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L4_chemistry_catalysis_multipage",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L5_ml_systems_benchmarks",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L6_metrology_uncertainty",
+          "fp_mismatches": 1
+        }
+      ]
+    },
+    "superextract_v1_phase3": {
+      "label": "SuperExtract v1.0 + Phase 3",
+      "mode_arg": "verify_auto",
+      "summary": {
+        "true_si_f1": 0.34194805194805195,
+        "cmap_ece": 0.5457000000000001,
+        "clean_pdflatex_ece": 0.003681818181817959,
+        "detection_precision": 1.0,
+        "detection_recall": 0.29411764705882354,
+        "detection_f1": 0.45454545454545453,
+        "auto_scope_recall": 0.7692307692307693,
+        "tp": 10,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 24,
+        "tp_auto_scope": 10,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.640229083399754,
+        "max_peak_rss_mb": 156.734375,
+        "post_repair_true_si_f1": 0.34194805194805195,
+        "pre_repair_true_si_f1": 0.34194805194805195,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.5454545454545454,
+          "true_si_precision": 0.5454545454545454,
+          "true_si_recall": 0.5454545454545454,
+          "ece": 0.2181818181818182,
+          "time_s": 0.8133622499881312,
+          "peak_rss_mb": 76.390625,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tp_auto_scope": 4,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.5454545454545454
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": 0.3071428571428571,
+          "time_s": 0.8176441249670461,
+          "peak_rss_mb": 76.484375,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 5,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.42857142857142855,
+          "true_si_precision": 0.42857142857142855,
+          "true_si_recall": 0.42857142857142855,
+          "ece": 0.47857142857142854,
+          "time_s": 0.34584299998823553,
+          "peak_rss_mb": 74.265625,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tp_auto_scope": 1,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.42857142857142855
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": 0.7873000000000001,
+          "time_s": 0.08122904202900827,
+          "peak_rss_mb": 72.1875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.25,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.25,
+          "ece": 0.8229083333333334,
+          "time_s": 1.143067000026349,
+          "peak_rss_mb": 156.734375,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.25
+        }
+      ],
+      "clean_pdflatex_per_doc": [
+        {
+          "doc_id": "L1_physics_thermal_twocol",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L2_biomed_pharmacology",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L3_electrochem_batteries",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L4_chemistry_catalysis_multipage",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L5_ml_systems_benchmarks",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L6_metrology_uncertainty",
+          "fp_mismatches": 0
+        }
+      ]
+    },
+    "superextract_v1_phase4": {
+      "label": "SuperExtract v1.0 + Phase 4",
+      "mode_arg": "verify_auto",
+      "summary": {
+        "true_si_f1": 0.34194805194805195,
+        "cmap_ece": 0.5457000000000001,
+        "clean_pdflatex_ece": 0.003681818181817959,
+        "detection_precision": 1.0,
+        "detection_recall": 0.29411764705882354,
+        "detection_f1": 0.45454545454545453,
+        "auto_scope_recall": 0.7692307692307693,
+        "tp": 10,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 24,
+        "tp_auto_scope": 10,
+        "total_auto_scope": 13,
+        "mean_time_s": 1.2482176250079646,
+        "max_peak_rss_mb": 154.3125,
+        "post_repair_true_si_f1": 0.34194805194805195,
+        "pre_repair_true_si_f1": 0.34194805194805195,
+        "detection_basis": "as-extracted"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 0.5454545454545454,
+          "true_si_precision": 0.5454545454545454,
+          "true_si_recall": 0.5454545454545454,
+          "ece": 0.2181818181818182,
+          "time_s": 1.7142327920300886,
+          "peak_rss_mb": 67.1875,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tp_auto_scope": 4,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.5454545454545454
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 0.2857142857142857,
+          "true_si_precision": 0.2857142857142857,
+          "true_si_recall": 0.2857142857142857,
+          "ece": 0.3071428571428571,
+          "time_s": 2.3946743329870515,
+          "peak_rss_mb": 74.765625,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 5,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 0.42857142857142855,
+          "true_si_precision": 0.42857142857142855,
+          "true_si_recall": 0.42857142857142855,
+          "ece": 0.47857142857142854,
+          "time_s": 0.659928500012029,
+          "peak_rss_mb": 74.09375,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tp_auto_scope": 1,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 0.42857142857142855
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 0.20000000000000004,
+          "true_si_precision": 0.2,
+          "true_si_recall": 0.2,
+          "ece": 0.7873000000000001,
+          "time_s": 0.08580516703659669,
+          "peak_rss_mb": 72.6875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 0.25,
+          "true_si_precision": 0.25,
+          "true_si_recall": 0.25,
+          "ece": 0.8229083333333334,
+          "time_s": 1.3864473329740576,
+          "peak_rss_mb": 154.3125,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 0.25
+        }
+      ],
+      "clean_pdflatex_per_doc": [
+        {
+          "doc_id": "L1_physics_thermal_twocol",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L2_biomed_pharmacology",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L3_electrochem_batteries",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L4_chemistry_catalysis_multipage",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L5_ml_systems_benchmarks",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L6_metrology_uncertainty",
+          "fp_mismatches": 0
+        }
+      ]
+    },
+    "superextract_v2": {
+      "label": "SuperExtract v2 (auto)",
+      "mode_arg": "verify_auto",
+      "summary": {
+        "true_si_f1": 1.0,
+        "cmap_ece": 0.13244468085106384,
+        "clean_pdflatex_ece": 0.003681818181817959,
+        "detection_precision": 1.0,
+        "detection_recall": 0.29411764705882354,
+        "detection_f1": 0.45454545454545453,
+        "auto_scope_recall": 0.7692307692307693,
+        "tp": 10,
+        "fp_cmap_clean": 0,
+        "fp_pdflatex_clean": 0,
+        "fn": 24,
+        "tp_auto_scope": 10,
+        "total_auto_scope": 13,
+        "mean_time_s": 0.37730504979845136,
+        "max_peak_rss_mb": 157.71875,
+        "post_repair_true_si_f1": 1.0,
+        "pre_repair_true_si_f1": 0.34194805194805195,
+        "detection_basis": "pre-repair pass (cmap_decrypt=False)"
+      },
+      "cmap_per_doc": [
+        {
+          "doc_id": "C1_cmap_sign_flip",
+          "corruption_kind": "sign_flip",
+          "true_si_f1": 1.0,
+          "true_si_precision": 1.0,
+          "true_si_recall": 1.0,
+          "ece": 0.018181818181818077,
+          "time_s": 0.1957837909576483,
+          "peak_rss_mb": 75.296875,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tp_auto_scope": 4,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 1.0,
+          "pre_repair_true_si_f1": 0.5454545454545454
+        },
+        {
+          "doc_id": "C2_cmap_exponent_flip",
+          "corruption_kind": "exponent_flip",
+          "true_si_f1": 1.0,
+          "true_si_precision": 1.0,
+          "true_si_recall": 1.0,
+          "ece": 0.007857142857142785,
+          "time_s": 0.257608917017933,
+          "peak_rss_mb": 75.734375,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tp_auto_scope": 5,
+          "total_auto_scope": 5,
+          "post_repair_true_si_f1": 1.0,
+          "pre_repair_true_si_f1": 0.2857142857142857
+        },
+        {
+          "doc_id": "C3_cmap_digit_swap",
+          "corruption_kind": "digit_swap",
+          "true_si_f1": 1.0,
+          "true_si_precision": 1.0,
+          "true_si_recall": 1.0,
+          "ece": 0.13214285714285712,
+          "time_s": 0.16502866701921448,
+          "peak_rss_mb": 74.46875,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "tp_auto_scope": 1,
+          "total_auto_scope": 1,
+          "post_repair_true_si_f1": 1.0,
+          "pre_repair_true_si_f1": 0.42857142857142855
+        },
+        {
+          "doc_id": "C4_cmap_decimal_drop",
+          "corruption_kind": "decimal_drop",
+          "true_si_f1": 1.0,
+          "true_si_precision": 1.0,
+          "true_si_recall": 1.0,
+          "ece": 0.192,
+          "time_s": 0.07946866599377245,
+          "peak_rss_mb": 73.90625,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 0,
+          "post_repair_true_si_f1": 1.0,
+          "pre_repair_true_si_f1": 0.20000000000000004
+        },
+        {
+          "doc_id": "C5_cmap_digit_permutation",
+          "corruption_kind": "digit_permutation",
+          "true_si_f1": 1.0,
+          "true_si_precision": 1.0,
+          "true_si_recall": 1.0,
+          "ece": 0.26040833333333335,
+          "time_s": 1.1886352080036886,
+          "peak_rss_mb": 157.71875,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tp_auto_scope": 0,
+          "total_auto_scope": 2,
+          "post_repair_true_si_f1": 1.0,
+          "pre_repair_true_si_f1": 0.25
+        }
+      ],
+      "clean_pdflatex_per_doc": [
+        {
+          "doc_id": "L1_physics_thermal_twocol",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L2_biomed_pharmacology",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L3_electrochem_batteries",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L4_chemistry_catalysis_multipage",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L5_ml_systems_benchmarks",
+          "fp_mismatches": 0
+        },
+        {
+          "doc_id": "L6_metrology_uncertainty",
+          "fp_mismatches": 0
+        }
+      ]
+    }
+  },
+  "repair_audit": {
+    "C1_cmap_sign_flip": {
+      "enabled": true,
+      "fonts_audited": 8,
+      "suspect_fonts": [],
+      "glyphs_fingerprinted": 2,
+      "rosetta_votes": 0,
+      "page_offset": 0,
+      "rewritten_codes": 1,
+      "rewritten_chars": 5,
+      "repairs": [
+        {
+          "font": "CMSY10",
+          "font_xref": 7,
+          "gid": 1,
+          "code": null,
+          "old": "+",
+          "new": "-",
+          "confidence": 0.97,
+          "evidence": "glyph-shape",
+          "occurrences": 5,
+          "page": 1
+        }
+      ]
+    },
+    "C2_cmap_exponent_flip": {
+      "enabled": true,
+      "fonts_audited": 8,
+      "suspect_fonts": [
+        "NimbusSanL-Regu"
+      ],
+      "glyphs_fingerprinted": 3,
+      "rosetta_votes": 0,
+      "page_offset": 0,
+      "rewritten_codes": 1,
+      "rewritten_chars": 5,
+      "repairs": [
+        {
+          "font": "NimbusSanL-Regu",
+          "font_xref": 7,
+          "gid": 1,
+          "code": 45,
+          "old": "+",
+          "new": "-",
+          "confidence": 0.99,
+          "evidence": "encoding-name",
+          "occurrences": 5,
+          "page": 1
+        }
+      ]
+    },
+    "C3_cmap_digit_swap": {
+      "enabled": true,
+      "fonts_audited": 5,
+      "suspect_fonts": [
+        "NimbusSanL-Regu"
+      ],
+      "glyphs_fingerprinted": 6,
+      "rosetta_votes": 0,
+      "page_offset": 0,
+      "rewritten_codes": 1,
+      "rewritten_chars": 4,
+      "repairs": [
+        {
+          "font": "NimbusSanL-Regu",
+          "font_xref": 7,
+          "gid": 10,
+          "code": 53,
+          "old": "8",
+          "new": "5",
+          "confidence": 0.99,
+          "evidence": "encoding-name",
+          "occurrences": 4,
+          "page": 1
+        }
+      ]
+    },
+    "C4_cmap_decimal_drop": {
+      "enabled": true,
+      "fonts_audited": 5,
+      "suspect_fonts": [
+        "NimbusSanL-Regu"
+      ],
+      "glyphs_fingerprinted": 4,
+      "rosetta_votes": 0,
+      "page_offset": 0,
+      "rewritten_codes": 1,
+      "rewritten_chars": 8,
+      "repairs": [
+        {
+          "font": "NimbusSanL-Regu",
+          "font_xref": 7,
+          "gid": 1,
+          "code": 46,
+          "old": " ",
+          "new": ".",
+          "confidence": 0.99,
+          "evidence": "encoding-name",
+          "occurrences": 8,
+          "page": 1
+        }
+      ]
+    },
+    "C5_cmap_digit_permutation": {
+      "enabled": true,
+      "fonts_audited": 9,
+      "suspect_fonts": [],
+      "glyphs_fingerprinted": 2,
+      "rosetta_votes": 11,
+      "page_offset": 0,
+      "rewritten_codes": 10,
+      "rewritten_chars": 66,
+      "repairs": [
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 9,
+          "code": 48,
+          "old": "1",
+          "new": "0",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 9,
+          "page": 1
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 10,
+          "code": 49,
+          "old": "2",
+          "new": "1",
+          "confidence": 0.98,
+          "evidence": "rosetta",
+          "occurrences": 11,
+          "page": 1
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 11,
+          "code": 50,
+          "old": "3",
+          "new": "2",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 9,
+          "page": 1
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 12,
+          "code": 51,
+          "old": "4",
+          "new": "3",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 7,
+          "page": 1
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 13,
+          "code": 52,
+          "old": "5",
+          "new": "4",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 9,
+          "page": 1
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 14,
+          "code": 53,
+          "old": "6",
+          "new": "5",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 8,
+          "page": 2
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 15,
+          "code": 54,
+          "old": "7",
+          "new": "6",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 4,
+          "page": 2
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 16,
+          "code": 55,
+          "old": "8",
+          "new": "7",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 1,
+          "page": 7
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 17,
+          "code": 56,
+          "old": "9",
+          "new": "8",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 6,
+          "page": 1
+        },
+        {
+          "font": "CMR10",
+          "font_xref": 6,
+          "gid": 18,
+          "code": 57,
+          "old": "0",
+          "new": "9",
+          "confidence": 0.96,
+          "evidence": "rosetta",
+          "occurrences": 2,
+          "page": 2
+        }
+      ]
+    },
+    "L1_physics_thermal_twocol": {
+      "enabled": true,
+      "repairs": []
+    },
+    "L2_biomed_pharmacology": {
+      "enabled": true,
+      "repairs": []
+    },
+    "L3_electrochem_batteries": {
+      "enabled": true,
+      "repairs": []
+    },
+    "L4_chemistry_catalysis_multipage": {
+      "enabled": true,
+      "repairs": []
+    },
+    "L5_ml_systems_benchmarks": {
+      "enabled": true,
+      "repairs": []
+    },
+    "L6_metrology_uncertainty": {
+      "enabled": true,
+      "repairs": []
+    }
+  }
+}

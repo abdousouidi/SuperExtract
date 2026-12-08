@@ -1,0 +1,1108 @@
+{
+  "n_papers": 27,
+  "grits_summary": {
+    "superextract_apex_m6_4": {
+      "grits_top": 0.8784,
+      "grits_con": 0.8449
+    },
+    "superextract_m3b": {
+      "grits_top": 0.8784,
+      "grits_con": 0.8449
+    },
+    "superextract_ultra": {
+      "grits_top": 0.8458,
+      "grits_con": 0.8067
+    },
+    "superextract_universal": {
+      "grits_top": 0.845,
+      "grits_con": 0.8004
+    },
+    "docling": {
+      "grits_top": 0.892,
+      "grits_con": 0.8556
+    },
+    "pymupdf4llm": {
+      "grits_top": 0.8881,
+      "grits_con": 0.8166
+    },
+    "pdfplumber": {
+      "grits_top": 0.3734,
+      "grits_con": 0.3299
+    }
+  },
+  "paired_apex_vs_baselines": {
+    "superextract_m3b": {
+      "table_f1": {
+        "mean_diff": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "W": 0.0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 0,
+        "ties": 27,
+        "losses": 0,
+        "n_nonzero": 0
+      },
+      "html_teds": {
+        "mean_diff": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "W": 0.0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 0,
+        "ties": 27,
+        "losses": 0,
+        "n_nonzero": 0
+      },
+      "grits_top": {
+        "mean_diff": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "W": 0.0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 0,
+        "ties": 27,
+        "losses": 0,
+        "n_nonzero": 0
+      },
+      "grits_con": {
+        "mean_diff": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "W": 0.0,
+        "z": 0.0,
+        "p_two_sided": 1.0,
+        "wins": 0,
+        "ties": 27,
+        "losses": 0,
+        "n_nonzero": 0
+      }
+    },
+    "superextract_ultra": {
+      "table_f1": {
+        "mean_diff": 0.0293,
+        "ci95_low": -0.0149,
+        "ci95_high": 0.0773,
+        "W": 78.0,
+        "z": 0.9893,
+        "p_two_sided": 0.322509,
+        "wins": 12,
+        "ties": 7,
+        "losses": 8,
+        "n_nonzero": 20
+      },
+      "html_teds": {
+        "mean_diff": 0.042,
+        "ci95_low": -0.0173,
+        "ci95_high": 0.1008,
+        "W": 57.0,
+        "z": 2.0159,
+        "p_two_sided": 0.043806,
+        "wins": 16,
+        "ties": 6,
+        "losses": 5,
+        "n_nonzero": 21
+      },
+      "grits_top": {
+        "mean_diff": 0.0326,
+        "ci95_low": -0.0267,
+        "ci95_high": 0.0894,
+        "W": 31.0,
+        "z": 1.6187,
+        "p_two_sided": 0.105514,
+        "wins": 12,
+        "ties": 12,
+        "losses": 3,
+        "n_nonzero": 15
+      },
+      "grits_con": {
+        "mean_diff": 0.0382,
+        "ci95_low": -0.0198,
+        "ci95_high": 0.0948,
+        "W": 59.0,
+        "z": 1.9466,
+        "p_two_sided": 0.051586,
+        "wins": 16,
+        "ties": 6,
+        "losses": 5,
+        "n_nonzero": 21
+      }
+    },
+    "superextract_universal": {
+      "table_f1": {
+        "mean_diff": 0.0316,
+        "ci95_low": -0.0245,
+        "ci95_high": 0.0888,
+        "W": 70.0,
+        "z": 0.9859,
+        "p_two_sided": 0.324166,
+        "wins": 11,
+        "ties": 8,
+        "losses": 8,
+        "n_nonzero": 19
+      },
+      "html_teds": {
+        "mean_diff": 0.044,
+        "ci95_low": -0.0235,
+        "ci95_high": 0.1065,
+        "W": 48.0,
+        "z": 2.1093,
+        "p_two_sided": 0.034919,
+        "wins": 17,
+        "ties": 7,
+        "losses": 3,
+        "n_nonzero": 20
+      },
+      "grits_top": {
+        "mean_diff": 0.0333,
+        "ci95_low": -0.0292,
+        "ci95_high": 0.0904,
+        "W": 33.0,
+        "z": 1.7843,
+        "p_two_sided": 0.074383,
+        "wins": 13,
+        "ties": 11,
+        "losses": 3,
+        "n_nonzero": 16
+      },
+      "grits_con": {
+        "mean_diff": 0.0445,
+        "ci95_low": -0.0222,
+        "ci95_high": 0.1059,
+        "W": 46.0,
+        "z": 2.1842,
+        "p_two_sided": 0.028951,
+        "wins": 17,
+        "ties": 7,
+        "losses": 3,
+        "n_nonzero": 20
+      }
+    },
+    "docling": {
+      "table_f1": {
+        "mean_diff": 0.0242,
+        "ci95_low": -0.0461,
+        "ci95_high": 0.1008,
+        "W": 146.0,
+        "z": 0.1,
+        "p_two_sided": 0.920344,
+        "wins": 13,
+        "ties": 3,
+        "losses": 11,
+        "n_nonzero": 24
+      },
+      "html_teds": {
+        "mean_diff": -0.0214,
+        "ci95_low": -0.1172,
+        "ci95_high": 0.0816,
+        "W": 174.0,
+        "z": 0.3484,
+        "p_two_sided": 0.727568,
+        "wins": 16,
+        "ties": 0,
+        "losses": 11,
+        "n_nonzero": 27
+      },
+      "grits_top": {
+        "mean_diff": -0.0136,
+        "ci95_low": -0.0969,
+        "ci95_high": 0.0747,
+        "W": 78.0,
+        "z": 0.664,
+        "p_two_sided": 0.506693,
+        "wins": 8,
+        "ties": 8,
+        "losses": 11,
+        "n_nonzero": 19
+      },
+      "grits_con": {
+        "mean_diff": -0.0107,
+        "ci95_low": -0.0969,
+        "ci95_high": 0.0809,
+        "W": 179.0,
+        "z": 0.2282,
+        "p_two_sided": 0.819462,
+        "wins": 15,
+        "ties": 0,
+        "losses": 12,
+        "n_nonzero": 27
+      }
+    },
+    "pymupdf4llm": {
+      "table_f1": {
+        "mean_diff": 0.1807,
+        "ci95_low": 0.1044,
+        "ci95_high": 0.2575,
+        "W": 33.0,
+        "z": 3.6065,
+        "p_two_sided": 0.00031,
+        "wins": 23,
+        "ties": 1,
+        "losses": 3,
+        "n_nonzero": 26
+      },
+      "html_teds": {
+        "mean_diff": 0.0502,
+        "ci95_low": -0.0313,
+        "ci95_high": 0.1342,
+        "W": 116.0,
+        "z": 1.7418,
+        "p_two_sided": 0.081541,
+        "wins": 19,
+        "ties": 0,
+        "losses": 8,
+        "n_nonzero": 27
+      },
+      "grits_top": {
+        "mean_diff": -0.0097,
+        "ci95_low": -0.0849,
+        "ci95_high": 0.0693,
+        "W": 102.0,
+        "z": 0.4519,
+        "p_two_sided": 0.651353,
+        "wins": 12,
+        "ties": 6,
+        "losses": 9,
+        "n_nonzero": 21
+      },
+      "grits_con": {
+        "mean_diff": 0.0283,
+        "ci95_low": -0.0478,
+        "ci95_high": 0.1056,
+        "W": 133.0,
+        "z": 1.3334,
+        "p_two_sided": 0.182405,
+        "wins": 19,
+        "ties": 0,
+        "losses": 8,
+        "n_nonzero": 27
+      }
+    },
+    "pdfplumber": {
+      "table_f1": {
+        "mean_diff": 0.4157,
+        "ci95_low": 0.272,
+        "ci95_high": 0.5567,
+        "W": 28.0,
+        "z": 3.856,
+        "p_two_sided": 0.000115,
+        "wins": 20,
+        "ties": 0,
+        "losses": 7,
+        "n_nonzero": 27
+      },
+      "html_teds": {
+        "mean_diff": 0.4959,
+        "ci95_low": 0.3475,
+        "ci95_high": 0.6438,
+        "W": 25.0,
+        "z": 3.9281,
+        "p_two_sided": 8.6e-05,
+        "wins": 21,
+        "ties": 0,
+        "losses": 6,
+        "n_nonzero": 27
+      },
+      "grits_top": {
+        "mean_diff": 0.505,
+        "ci95_low": 0.3565,
+        "ci95_high": 0.6517,
+        "W": 10.0,
+        "z": 3.9865,
+        "p_two_sided": 6.7e-05,
+        "wins": 21,
+        "ties": 3,
+        "losses": 3,
+        "n_nonzero": 24
+      },
+      "grits_con": {
+        "mean_diff": 0.515,
+        "ci95_low": 0.3665,
+        "ci95_high": 0.6615,
+        "W": 25.0,
+        "z": 3.9281,
+        "p_two_sided": 8.6e-05,
+        "wins": 21,
+        "ties": 0,
+        "losses": 6,
+        "n_nonzero": 27
+      }
+    }
+  },
+  "grits_per_paper": {
+    "superextract_apex_m6_4": {
+      "PMC13353970": {
+        "grits_top": 1.0,
+        "grits_con": 0.9993
+      },
+      "PMC13805448": {
+        "grits_top": 0.9766,
+        "grits_con": 0.9712
+      },
+      "PMC13734464": {
+        "grits_top": 1.0,
+        "grits_con": 0.9659
+      },
+      "PMC13225346": {
+        "grits_top": 1.0,
+        "grits_con": 0.9904
+      },
+      "PMC13660891": {
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "PMC13194378": {
+        "grits_top": 0.9905,
+        "grits_con": 0.9688
+      },
+      "PMC13473166": {
+        "grits_top": 1.0,
+        "grits_con": 0.9922
+      },
+      "PMC13696513": {
+        "grits_top": 1.0,
+        "grits_con": 0.9697
+      },
+      "PMC13481377": {
+        "grits_top": 1.0,
+        "grits_con": 0.9995
+      },
+      "PMC13791401": {
+        "grits_top": 0.7638,
+        "grits_con": 0.7258
+      },
+      "PMC13667230": {
+        "grits_top": 1.0,
+        "grits_con": 0.984
+      },
+      "PMC13566085": {
+        "grits_top": 0.9587,
+        "grits_con": 0.9289
+      },
+      "PMC13764777": {
+        "grits_top": 0.4082,
+        "grits_con": 0.402
+      },
+      "PMC13610928": {
+        "grits_top": 1.0,
+        "grits_con": 0.9878
+      },
+      "PMC13806508": {
+        "grits_top": 1.0,
+        "grits_con": 0.9907
+      },
+      "PMC12996481": {
+        "grits_top": 0.7222,
+        "grits_con": 0.7063
+      },
+      "PMC13530181": {
+        "grits_top": 0.8633,
+        "grits_con": 0.8426
+      },
+      "PMC13618352": {
+        "grits_top": 0.7743,
+        "grits_con": 0.6687
+      },
+      "PMC13273936": {
+        "grits_top": 0.8333,
+        "grits_con": 0.7963
+      },
+      "PMC13159266": {
+        "grits_top": 0.4954,
+        "grits_con": 0.3726
+      },
+      "PMC13813550": {
+        "grits_top": 0.8,
+        "grits_con": 0.7916
+      },
+      "PMC13360009": {
+        "grits_top": 0.9333,
+        "grits_con": 0.9085
+      },
+      "PMC13330126": {
+        "grits_top": 0.85,
+        "grits_con": 0.7504
+      },
+      "PMC13378248": {
+        "grits_top": 1.0,
+        "grits_con": 0.9982
+      },
+      "PMC13648070": {
+        "grits_top": 0.8482,
+        "grits_con": 0.7059
+      },
+      "PMC13036418": {
+        "grits_top": 0.5,
+        "grits_con": 0.4588
+      },
+      "PMC13559541": {
+        "grits_top": 0.9984,
+        "grits_con": 0.9356
+      }
+    },
+    "superextract_m3b": {
+      "PMC13353970": {
+        "grits_top": 1.0,
+        "grits_con": 0.9993
+      },
+      "PMC13805448": {
+        "grits_top": 0.9766,
+        "grits_con": 0.9712
+      },
+      "PMC13734464": {
+        "grits_top": 1.0,
+        "grits_con": 0.9659
+      },
+      "PMC13225346": {
+        "grits_top": 1.0,
+        "grits_con": 0.9904
+      },
+      "PMC13660891": {
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "PMC13194378": {
+        "grits_top": 0.9905,
+        "grits_con": 0.9688
+      },
+      "PMC13473166": {
+        "grits_top": 1.0,
+        "grits_con": 0.9922
+      },
+      "PMC13696513": {
+        "grits_top": 1.0,
+        "grits_con": 0.9697
+      },
+      "PMC13481377": {
+        "grits_top": 1.0,
+        "grits_con": 0.9995
+      },
+      "PMC13791401": {
+        "grits_top": 0.7638,
+        "grits_con": 0.7258
+      },
+      "PMC13667230": {
+        "grits_top": 1.0,
+        "grits_con": 0.984
+      },
+      "PMC13566085": {
+        "grits_top": 0.9587,
+        "grits_con": 0.9289
+      },
+      "PMC13764777": {
+        "grits_top": 0.4082,
+        "grits_con": 0.402
+      },
+      "PMC13610928": {
+        "grits_top": 1.0,
+        "grits_con": 0.9878
+      },
+      "PMC13806508": {
+        "grits_top": 1.0,
+        "grits_con": 0.9907
+      },
+      "PMC12996481": {
+        "grits_top": 0.7222,
+        "grits_con": 0.7063
+      },
+      "PMC13530181": {
+        "grits_top": 0.8633,
+        "grits_con": 0.8426
+      },
+      "PMC13618352": {
+        "grits_top": 0.7743,
+        "grits_con": 0.6687
+      },
+      "PMC13273936": {
+        "grits_top": 0.8333,
+        "grits_con": 0.7963
+      },
+      "PMC13159266": {
+        "grits_top": 0.4954,
+        "grits_con": 0.3726
+      },
+      "PMC13813550": {
+        "grits_top": 0.8,
+        "grits_con": 0.7916
+      },
+      "PMC13360009": {
+        "grits_top": 0.9333,
+        "grits_con": 0.9085
+      },
+      "PMC13330126": {
+        "grits_top": 0.85,
+        "grits_con": 0.7504
+      },
+      "PMC13378248": {
+        "grits_top": 1.0,
+        "grits_con": 0.9982
+      },
+      "PMC13648070": {
+        "grits_top": 0.8482,
+        "grits_con": 0.7059
+      },
+      "PMC13036418": {
+        "grits_top": 0.5,
+        "grits_con": 0.4588
+      },
+      "PMC13559541": {
+        "grits_top": 0.9984,
+        "grits_con": 0.9356
+      }
+    },
+    "superextract_ultra": {
+      "PMC13353970": {
+        "grits_top": 0.9722,
+        "grits_con": 0.9675
+      },
+      "PMC13805448": {
+        "grits_top": 0.8389,
+        "grits_con": 0.813
+      },
+      "PMC13734464": {
+        "grits_top": 1.0,
+        "grits_con": 0.9762
+      },
+      "PMC13225346": {
+        "grits_top": 1.0,
+        "grits_con": 0.9781
+      },
+      "PMC13660891": {
+        "grits_top": 0.9778,
+        "grits_con": 0.979
+      },
+      "PMC13194378": {
+        "grits_top": 0.9631,
+        "grits_con": 0.945
+      },
+      "PMC13473166": {
+        "grits_top": 1.0,
+        "grits_con": 0.9915
+      },
+      "PMC13696513": {
+        "grits_top": 1.0,
+        "grits_con": 0.9841
+      },
+      "PMC13481377": {
+        "grits_top": 1.0,
+        "grits_con": 0.9988
+      },
+      "PMC13791401": {
+        "grits_top": 0.5089,
+        "grits_con": 0.3961
+      },
+      "PMC13667230": {
+        "grits_top": 0.6667,
+        "grits_con": 0.656
+      },
+      "PMC13566085": {
+        "grits_top": 0.9587,
+        "grits_con": 0.9289
+      },
+      "PMC13764777": {
+        "grits_top": 0.3158,
+        "grits_con": 0.1895
+      },
+      "PMC13610928": {
+        "grits_top": 1.0,
+        "grits_con": 0.9878
+      },
+      "PMC13806508": {
+        "grits_top": 1.0,
+        "grits_con": 0.9907
+      },
+      "PMC12996481": {
+        "grits_top": 0.8354,
+        "grits_con": 0.8154
+      },
+      "PMC13530181": {
+        "grits_top": 0.9259,
+        "grits_con": 0.9185
+      },
+      "PMC13618352": {
+        "grits_top": 0.7743,
+        "grits_con": 0.6687
+      },
+      "PMC13273936": {
+        "grits_top": 0.7311,
+        "grits_con": 0.6855
+      },
+      "PMC13159266": {
+        "grits_top": 0.3979,
+        "grits_con": 0.3163
+      },
+      "PMC13813550": {
+        "grits_top": 0.8,
+        "grits_con": 0.7866
+      },
+      "PMC13360009": {
+        "grits_top": 0.9333,
+        "grits_con": 0.9085
+      },
+      "PMC13330126": {
+        "grits_top": 0.425,
+        "grits_con": 0.3752
+      },
+      "PMC13378248": {
+        "grits_top": 1.0,
+        "grits_con": 0.9982
+      },
+      "PMC13648070": {
+        "grits_top": 0.8282,
+        "grits_con": 0.6933
+      },
+      "PMC13036418": {
+        "grits_top": 1.0,
+        "grits_con": 0.912
+      },
+      "PMC13559541": {
+        "grits_top": 0.984,
+        "grits_con": 0.9202
+      }
+    },
+    "superextract_universal": {
+      "PMC13353970": {
+        "grits_top": 1.0,
+        "grits_con": 0.9955
+      },
+      "PMC13805448": {
+        "grits_top": 0.9014,
+        "grits_con": 0.8873
+      },
+      "PMC13734464": {
+        "grits_top": 0.6667,
+        "grits_con": 0.6317
+      },
+      "PMC13225346": {
+        "grits_top": 0.9828,
+        "grits_con": 0.935
+      },
+      "PMC13660891": {
+        "grits_top": 1.0,
+        "grits_con": 1.0
+      },
+      "PMC13194378": {
+        "grits_top": 0.985,
+        "grits_con": 0.9657
+      },
+      "PMC13473166": {
+        "grits_top": 1.0,
+        "grits_con": 0.9915
+      },
+      "PMC13696513": {
+        "grits_top": 0.8846,
+        "grits_con": 0.7037
+      },
+      "PMC13481377": {
+        "grits_top": 1.0,
+        "grits_con": 0.9988
+      },
+      "PMC13791401": {
+        "grits_top": 0.5089,
+        "grits_con": 0.3961
+      },
+      "PMC13667230": {
+        "grits_top": 0.6667,
+        "grits_con": 0.656
+      },
+      "PMC13566085": {
+        "grits_top": 0.9587,
+        "grits_con": 0.9289
+      },
+      "PMC13764777": {
+        "grits_top": 0.3158,
+        "grits_con": 0.1895
+      },
+      "PMC13610928": {
+        "grits_top": 1.0,
+        "grits_con": 0.9878
+      },
+      "PMC13806508": {
+        "grits_top": 1.0,
+        "grits_con": 0.9907
+      },
+      "PMC12996481": {
+        "grits_top": 0.9653,
+        "grits_con": 0.9527
+      },
+      "PMC13530181": {
+        "grits_top": 0.9495,
+        "grits_con": 0.933
+      },
+      "PMC13618352": {
+        "grits_top": 0.5162,
+        "grits_con": 0.4458
+      },
+      "PMC13273936": {
+        "grits_top": 0.7311,
+        "grits_con": 0.6855
+      },
+      "PMC13159266": {
+        "grits_top": 0.3979,
+        "grits_con": 0.3163
+      },
+      "PMC13813550": {
+        "grits_top": 0.8,
+        "grits_con": 0.7866
+      },
+      "PMC13360009": {
+        "grits_top": 0.9333,
+        "grits_con": 0.9085
+      },
+      "PMC13330126": {
+        "grits_top": 0.85,
+        "grits_con": 0.7504
+      },
+      "PMC13378248": {
+        "grits_top": 1.0,
+        "grits_con": 0.9982
+      },
+      "PMC13648070": {
+        "grits_top": 0.8185,
+        "grits_con": 0.6914
+      },
+      "PMC13036418": {
+        "grits_top": 1.0,
+        "grits_con": 0.9646
+      },
+      "PMC13559541": {
+        "grits_top": 0.984,
+        "grits_con": 0.9202
+      }
+    },
+    "docling": {
+      "PMC13353970": {
+        "grits_top": 1.0,
+        "grits_con": 0.9828
+      },
+      "PMC13805448": {
+        "grits_top": 0.8905,
+        "grits_con": 0.8716
+      },
+      "PMC13734464": {
+        "grits_top": 1.0,
+        "grits_con": 0.9954
+      },
+      "PMC13225346": {
+        "grits_top": 0.9896,
+        "grits_con": 0.9843
+      },
+      "PMC13660891": {
+        "grits_top": 1.0,
+        "grits_con": 0.9989
+      },
+      "PMC13194378": {
+        "grits_top": 0.9956,
+        "grits_con": 0.9242
+      },
+      "PMC13473166": {
+        "grits_top": 1.0,
+        "grits_con": 0.9925
+      },
+      "PMC13696513": {
+        "grits_top": 1.0,
+        "grits_con": 0.952
+      },
+      "PMC13481377": {
+        "grits_top": 1.0,
+        "grits_con": 0.9872
+      },
+      "PMC13791401": {
+        "grits_top": 1.0,
+        "grits_con": 0.9906
+      },
+      "PMC13667230": {
+        "grits_top": 1.0,
+        "grits_con": 0.9817
+      },
+      "PMC13566085": {
+        "grits_top": 1.0,
+        "grits_con": 0.9878
+      },
+      "PMC13764777": {
+        "grits_top": 0.4545,
+        "grits_con": 0.4528
+      },
+      "PMC13610928": {
+        "grits_top": 0.3649,
+        "grits_con": 0.3492
+      },
+      "PMC13806508": {
+        "grits_top": 1.0,
+        "grits_con": 0.9883
+      },
+      "PMC12996481": {
+        "grits_top": 0.8524,
+        "grits_con": 0.8224
+      },
+      "PMC13530181": {
+        "grits_top": 0.9625,
+        "grits_con": 0.9139
+      },
+      "PMC13618352": {
+        "grits_top": 0.5621,
+        "grits_con": 0.4751
+      },
+      "PMC13273936": {
+        "grits_top": 1.0,
+        "grits_con": 0.991
+      },
+      "PMC13159266": {
+        "grits_top": 0.9507,
+        "grits_con": 0.9193
+      },
+      "PMC13813550": {
+        "grits_top": 1.0,
+        "grits_con": 0.9778
+      },
+      "PMC13360009": {
+        "grits_top": 0.875,
+        "grits_con": 0.8255
+      },
+      "PMC13330126": {
+        "grits_top": 0.3333,
+        "grits_con": 0.2136
+      },
+      "PMC13378248": {
+        "grits_top": 0.8571,
+        "grits_con": 0.8394
+      },
+      "PMC13648070": {
+        "grits_top": 1.0,
+        "grits_con": 0.9009
+      },
+      "PMC13036418": {
+        "grits_top": 1.0,
+        "grits_con": 0.9128
+      },
+      "PMC13559541": {
+        "grits_top": 0.9956,
+        "grits_con": 0.8692
+      }
+    },
+    "pymupdf4llm": {
+      "PMC13353970": {
+        "grits_top": 0.9706,
+        "grits_con": 0.917
+      },
+      "PMC13805448": {
+        "grits_top": 0.8477,
+        "grits_con": 0.8038
+      },
+      "PMC13734464": {
+        "grits_top": 0.9706,
+        "grits_con": 0.9456
+      },
+      "PMC13225346": {
+        "grits_top": 0.9479,
+        "grits_con": 0.9079
+      },
+      "PMC13660891": {
+        "grits_top": 0.9841,
+        "grits_con": 0.9399
+      },
+      "PMC13194378": {
+        "grits_top": 0.973,
+        "grits_con": 0.9312
+      },
+      "PMC13473166": {
+        "grits_top": 0.8795,
+        "grits_con": 0.7874
+      },
+      "PMC13696513": {
+        "grits_top": 1.0,
+        "grits_con": 0.91
+      },
+      "PMC13481377": {
+        "grits_top": 0.9641,
+        "grits_con": 0.9323
+      },
+      "PMC13791401": {
+        "grits_top": 0.9244,
+        "grits_con": 0.8265
+      },
+      "PMC13667230": {
+        "grits_top": 1.0,
+        "grits_con": 0.9368
+      },
+      "PMC13566085": {
+        "grits_top": 1.0,
+        "grits_con": 0.8846
+      },
+      "PMC13764777": {
+        "grits_top": 0.4545,
+        "grits_con": 0.4195
+      },
+      "PMC13610928": {
+        "grits_top": 0.3649,
+        "grits_con": 0.3253
+      },
+      "PMC13806508": {
+        "grits_top": 1.0,
+        "grits_con": 0.926
+      },
+      "PMC12996481": {
+        "grits_top": 0.6969,
+        "grits_con": 0.5192
+      },
+      "PMC13530181": {
+        "grits_top": 0.9185,
+        "grits_con": 0.8753
+      },
+      "PMC13618352": {
+        "grits_top": 0.4113,
+        "grits_con": 0.3776
+      },
+      "PMC13273936": {
+        "grits_top": 1.0,
+        "grits_con": 0.9161
+      },
+      "PMC13159266": {
+        "grits_top": 0.908,
+        "grits_con": 0.8371
+      },
+      "PMC13813550": {
+        "grits_top": 1.0,
+        "grits_con": 0.8907
+      },
+      "PMC13360009": {
+        "grits_top": 0.9333,
+        "grits_con": 0.8595
+      },
+      "PMC13330126": {
+        "grits_top": 0.85,
+        "grits_con": 0.738
+      },
+      "PMC13378248": {
+        "grits_top": 1.0,
+        "grits_con": 0.9926
+      },
+      "PMC13648070": {
+        "grits_top": 1.0,
+        "grits_con": 0.842
+      },
+      "PMC13036418": {
+        "grits_top": 1.0,
+        "grits_con": 0.9113
+      },
+      "PMC13559541": {
+        "grits_top": 0.9798,
+        "grits_con": 0.8946
+      }
+    },
+    "pdfplumber": {
+      "PMC13353970": {
+        "grits_top": 0.1875,
+        "grits_con": 0.1829
+      },
+      "PMC13805448": {
+        "grits_top": 0.3806,
+        "grits_con": 0.3786
+      },
+      "PMC13734464": {
+        "grits_top": 0.5,
+        "grits_con": 0.4792
+      },
+      "PMC13225346": {
+        "grits_top": 0.3684,
+        "grits_con": 0.3673
+      },
+      "PMC13660891": {
+        "grits_top": 0.6619,
+        "grits_con": 0.6619
+      },
+      "PMC13194378": {
+        "grits_top": 0.9733,
+        "grits_con": 0.964
+      },
+      "PMC13473166": {
+        "grits_top": 1.0,
+        "grits_con": 0.9945
+      },
+      "PMC13696513": {
+        "grits_top": 1.0,
+        "grits_con": 0.9841
+      },
+      "PMC13481377": {
+        "grits_top": 1.0,
+        "grits_con": 0.9996
+      },
+      "PMC13791401": {
+        "grits_top": 1.0,
+        "grits_con": 0.9958
+      },
+      "PMC13667230": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13566085": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13764777": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13610928": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13806508": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC12996481": {
+        "grits_top": 0.7925,
+        "grits_con": 0.7762
+      },
+      "PMC13530181": {
+        "grits_top": 0.9365,
+        "grits_con": 0.9201
+      },
+      "PMC13618352": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13273936": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13159266": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13813550": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13360009": {
+        "grits_top": 0.0,
+        "grits_con": 0.0
+      },
+      "PMC13330126": {
+        "grits_top": 0.2609,
+        "grits_con": 0.087
+      },
+      "PMC13378248": {
+        "grits_top": 0.4286,
+        "grits_con": 0.0518
+      },
+      "PMC13648070": {
+        "grits_top": 0.0667,
+        "grits_con": 0.0333
+      },
+      "PMC13036418": {
+        "grits_top": 0.4,
+        "grits_con": 0.0074
+      },
+      "PMC13559541": {
+        "grits_top": 0.1241,
+        "grits_con": 0.0231
+      }
+    }
+  },
+  "bootstrap_convention": "rng.choices(diffs, k=n), 10000 draws, seed 42, 0-indexed [249, 9749] matching benchmarks/v9_unseen/score.py"
+}

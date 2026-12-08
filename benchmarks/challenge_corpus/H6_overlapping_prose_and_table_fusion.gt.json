@@ -1,0 +1,120 @@
+{
+  "doc_id": "H6_overlapping_prose_and_table_fusion",
+  "pdf": "H6_overlapping_prose_and_table_fusion.pdf",
+  "pages": 1,
+  "reference_text": "High-Overlap Prose and Booktabs Table Disambiguation Study\n1. Shared-Vocabulary Calibration Summary\nPROSE_SUMMARY_ANCHOR: Material Copper-OFHC and Silicon-Mono were benchmarked for Conductivity and Density across Alumina-99 reference standards in a high-overlap layout prior to booktabs table extraction.\nTable 1: Booktabs thermal conductivity matrix\nMaterial Conductivity (W/mK) Density (g/cm³)\nCopper-OFHC 398.0 8.96\nSilicon-Mono 148.0 2.33\nAlumina-99 30.5 3.95",
+  "ordered_anchors": [
+    "High-Overlap Prose and Booktabs Table Disambiguation Study",
+    "1. Shared-Vocabulary Calibration Summary",
+    "PROSE_SUMMARY_ANCHOR",
+    "Table 1: Booktabs thermal conductivity matrix",
+    "398.0",
+    "148.0",
+    "30.5"
+  ],
+  "headings": [
+    [
+      1,
+      "High-Overlap Prose and Booktabs Table Disambiguation Study"
+    ],
+    [
+      2,
+      "1. Shared-Vocabulary Calibration Summary"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Material",
+        "Conductivity (W/mK)",
+        "Density (g/cm³)"
+      ],
+      [
+        "Copper-OFHC",
+        "398.0",
+        "8.96"
+      ],
+      [
+        "Silicon-Mono",
+        "148.0",
+        "2.33"
+      ],
+      [
+        "Alumina-99",
+        "30.5",
+        "3.95"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Booktabs thermal conductivity matrix"
+  ],
+  "si_quantities": [
+    {
+      "value": 398.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 8.96,
+      "unit": "g/cm³"
+    },
+    {
+      "value": 148.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 2.33,
+      "unit": "g/cm³"
+    },
+    {
+      "value": 30.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 3.95,
+      "unit": "g/cm³"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Copper-OFHC",
+      "property_name": "Conductivity",
+      "value": 398.0,
+      "unit": "W/mK"
+    },
+    {
+      "entity": "Copper-OFHC",
+      "property_name": "Density",
+      "value": 8.96,
+      "unit": "g/cm³"
+    },
+    {
+      "entity": "Silicon-Mono",
+      "property_name": "Conductivity",
+      "value": 148.0,
+      "unit": "W/mK"
+    },
+    {
+      "entity": "Silicon-Mono",
+      "property_name": "Density",
+      "value": 2.33,
+      "unit": "g/cm³"
+    },
+    {
+      "entity": "Alumina-99",
+      "property_name": "Conductivity",
+      "value": 30.5,
+      "unit": "W/mK"
+    },
+    {
+      "entity": "Alumina-99",
+      "property_name": "Density",
+      "value": 3.95,
+      "unit": "g/cm³"
+    }
+  ],
+  "citations": [],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

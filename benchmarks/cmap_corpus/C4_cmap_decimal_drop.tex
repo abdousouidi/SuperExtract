@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{booktabs}
+\pagestyle{empty}
+\begin{document}
+
+\section*{Pharmacokinetic Assay Values with Decimal Point Drop}
+\textbf{Authors:} Priya Nair, Henrik Lindqvist
+
+\section{Abstract}
+Enzymatic screening confirmed that SXR-412 achieved an IC50 of \textsf{14.2 nM} alongside elimination half-life of \textsf{6.8 h} at a temperature of 300 K [1].
+
+\section{Dosing and Electrochemical Stability}
+Clinical dosing delivered \textsf{2.5 mg/kg} in buffer aliquots of 50 mL across parallel titration cells operating at \textsf{4.35 V} cutoff potential [2].
+
+\begin{table}[h]
+\centering
+\caption{Assay parameters with decimal drop corruption targets.}
+\begin{tabular}{lc}
+\toprule
+Parameter & Measurement \\
+\midrule
+Potency & \textsf{14.2 nM} \\
+Half-life & \textsf{6.8 h} \\
+Dose & \textsf{2.5 mg/kg} \\
+Voltage & \textsf{4.35 V} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{References}
+\noindent[1] J. Smith et al., \emph{J. Med. Chem.} 66, 4120 (2023).\\
+\noindent[2] J. B. Goodenough and K. S. Park, \emph{J. Am. Chem. Soc.} 135, 1167 (2013).
+
+\end{document}

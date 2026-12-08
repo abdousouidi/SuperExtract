@@ -1,0 +1,91 @@
+{
+  "corpus_name": "SuperExtract Synthetic Scientific Benchmark",
+  "version": "1.0",
+  "count": 8,
+  "documents": [
+    {
+      "doc_id": "01_single_col_si",
+      "pdf": "01_single_col_si.pdf",
+      "gt": "01_single_col_si.gt.json",
+      "pages": 3,
+      "tables": 0,
+      "si_quantities": 9,
+      "negative_controls": 9,
+      "scanned_pages": []
+    },
+    {
+      "doc_id": "02_two_column_paper",
+      "pdf": "02_two_column_paper.pdf",
+      "gt": "02_two_column_paper.gt.json",
+      "pages": 3,
+      "tables": 0,
+      "si_quantities": 1,
+      "negative_controls": 0,
+      "scanned_pages": []
+    },
+    {
+      "doc_id": "03_tables_bordered_and_booktabs",
+      "pdf": "03_tables_bordered_and_booktabs.pdf",
+      "gt": "03_tables_bordered_and_booktabs.gt.json",
+      "pages": 2,
+      "tables": 2,
+      "si_quantities": 18,
+      "negative_controls": 0,
+      "scanned_pages": []
+    },
+    {
+      "doc_id": "04_mixed_native_and_scanned",
+      "pdf": "04_mixed_native_and_scanned.pdf",
+      "gt": "04_mixed_native_and_scanned.gt.json",
+      "pages": 2,
+      "tables": 0,
+      "si_quantities": 3,
+      "negative_controls": 0,
+      "scanned_pages": [
+        2
+      ]
+    },
+    {
+      "doc_id": "05_european_decimal_datasheet",
+      "pdf": "05_european_decimal_datasheet.pdf",
+      "gt": "05_european_decimal_datasheet.gt.json",
+      "pages": 1,
+      "tables": 1,
+      "si_quantities": 6,
+      "negative_controls": 0,
+      "scanned_pages": []
+    },
+    {
+      "doc_id": "06_figures_rgb_cmyk",
+      "pdf": "06_figures_rgb_cmyk.pdf",
+      "gt": "06_figures_rgb_cmyk.gt.json",
+      "pages": 2,
+      "tables": 0,
+      "si_quantities": 2,
+      "negative_controls": 0,
+      "scanned_pages": []
+    },
+    {
+      "doc_id": "07_noisy_encoding_and_scripts",
+      "pdf": "07_noisy_encoding_and_scripts.pdf",
+      "gt": "07_noisy_encoding_and_scripts.gt.json",
+      "pages": 2,
+      "tables": 1,
+      "si_quantities": 14,
+      "negative_controls": 5,
+      "scanned_pages": []
+    },
+    {
+      "doc_id": "08_scanned_two_column",
+      "pdf": "08_scanned_two_column.pdf",
+      "gt": "08_scanned_two_column.gt.json",
+      "pages": 1,
+      "tables": 0,
+      "si_quantities": 2,
+      "negative_controls": 0,
+      "scanned_pages": [
+        1
+      ]
+    }
+  ]
+}

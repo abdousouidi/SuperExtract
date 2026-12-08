@@ -1,0 +1,373 @@
+{
+  "doc_id": "L1_physics_thermal_twocol",
+  "pdf": "L1_physics_thermal_twocol.pdf",
+  "tex": "L1_physics_thermal_twocol.tex",
+  "pages": 2,
+  "title": "Phonon Thermal Transport and Boundary Resistance in Nanostructured Dielectrics",
+  "authors": [
+    "Elena Vance",
+    "Marcus Chen"
+  ],
+  "abstract": "Steady-state thermal bridge measurements across epitaxial silicon carbide nanowires demonstrated that SiC-NW thermal conductivity reached (12.5 ± 0.3) W/mK at ambient chamber temperature of 25.0 °C [1, 2].",
+  "doi": "10.1103/PhysRevB.2026.144201",
+  "reference_text": "Phonon Thermal Transport and Boundary Resistance in Nanostructured Dielectrics\nElena Vance, Marcus Chen\nDOI: 10.1103/PhysRevB.2026.144201\nAbstract\nSteady-state thermal bridge measurements across epitaxial silicon carbide nanowires demonstrated that SiC-NW thermal conductivity reached (12.5 ± 0.3) W/mK at ambient chamber temperature of 25.0 °C [1, 2].\n1 Experimental Apparatus and Steady-State Metrology\nSuspendable micro-heater platforms operated at reference stage temperature of (300 ± 2) K with sample span thickness of 42.0 µm and optical beam offset of 1.5 × 10⁻³ m [1]. Calibration records in Section 2A archived the 1st baseline run using pure H2O thermal baths [2, 3]. Macroscopic heat flux obeys Eq. (1):\nq = -k ∇ T (1)\n2 Cryogenic and Elevated-Temperature Conductivity\nTable 1 summarizes measured lattice conductivity across four dielectric and metallic reference solids.\nTable 1: Measured thermal conductivity and specific heat across benchmark solids.\nMaterial Thermal Conductivity (W/mK) 300 K Thermal Conductivity (W/mK) 500 K Specific Heat (J/(kg·K))\nCu-OFHC 398.0 385.0 385\nSi-Mono 148.0 78.0 712\nAl2O3-99 30.5 18.2 775\nSiC-Film 112.0 64.5 690\n2.1 Boundary Conductance Analysis\nInterfacial SiC-Au thermal conductance reached (85.4 ± 1.2) MW/(m²·K), confirming strong acoustic impedance matching [4].\nReferences\n[1] C. Kittel, Introduction to Solid State Physics, 8th ed., Wiley (2005).\n[2] D. G. Cahill et al., Nanoscale thermal transport II, Appl. Phys. Rev. 1, 011305 (2014).\n[3] E. Pop, Energy dissipation and transport in nanoscale devices, Nano Res. 3, 147 (2010).\n[4] G. Chen, Non-Fourier phonon heat conduction, Nat. Rev. Phys. 3, 555 (2021).",
+  "reference_markdown": "# Phonon Thermal Transport and Boundary Resistance in Nanostructured Dielectrics\n\nElena Vance, Marcus Chen\n\nDOI: 10.1103/PhysRevB.2026.144201\n\nAbstract\n\nSteady-state thermal bridge measurements across epitaxial silicon carbide nanowires demonstrated that SiC-NW thermal conductivity reached (12.5 ± 0.3) W/mK at ambient chamber temperature of 25.0 °C [1, 2].\n\n## 1 Experimental Apparatus and Steady-State Metrology\n\nSuspendable micro-heater platforms operated at reference stage temperature of (300 ± 2) K with sample span thickness of 42.0 µm and optical beam offset of 1.5 × 10⁻³ m [1]. Calibration records in Section 2A archived the 1st baseline run using pure H2O thermal baths [2, 3]. Macroscopic heat flux obeys Eq. (1):\n\n$$\nq = -k \\nabla T\n$$ (1)\n\n## 2 Cryogenic and Elevated-Temperature Conductivity\n\nTable 1 summarizes measured lattice conductivity across four dielectric and metallic reference solids.\n\n**Table 1: Measured thermal conductivity and specific heat across benchmark solids.**\n\n| Material | Thermal Conductivity (W/mK) 300 K | Thermal Conductivity (W/mK) 500 K | Specific Heat (J/(kg·K)) |\n| --- | --- | --- | --- |\n| Cu-OFHC | 398.0 | 385.0 | 385 |\n| Si-Mono | 148.0 | 78.0 | 712 |\n| Al2O3-99 | 30.5 | 18.2 | 775 |\n| SiC-Film | 112.0 | 64.5 | 690 |\n\n### 2.1 Boundary Conductance Analysis\n\nInterfacial SiC-Au thermal conductance reached (85.4 ± 1.2) MW/(m²·K), confirming strong acoustic impedance matching [4].\n\n## References\n\n[1] C. Kittel, Introduction to Solid State Physics, 8th ed., Wiley (2005).\n\n[2] D. G. Cahill et al., Nanoscale thermal transport II, Appl. Phys. Rev. 1, 011305 (2014).\n\n[3] E. Pop, Energy dissipation and transport in nanoscale devices, Nano Res. 3, 147 (2010).\n\n[4] G. Chen, Non-Fourier phonon heat conduction, Nat. Rev. Phys. 3, 555 (2021).\n",
+  "ordered_anchors": [
+    "Phonon Thermal Transport and Boundary Resistance in Nanostructured Dielectrics",
+    "Steady-state thermal bridge measurements across",
+    "1 Experimental Apparatus and Steady-State Metrology",
+    "Suspendable micro-heater platforms operated at",
+    "2 Cryogenic and Elevated-Temperature Conductivity",
+    "Table 1 summarizes measured lattice",
+    "Cu-OFHC",
+    "2.1 Boundary Conductance Analysis",
+    "Interfacial SiC-Au thermal conductance reached",
+    "References"
+  ],
+  "headings": [
+    [
+      1,
+      "Phonon Thermal Transport and Boundary Resistance in Nanostructured Dielectrics"
+    ],
+    [
+      2,
+      "1 Experimental Apparatus and Steady-State Metrology"
+    ],
+    [
+      2,
+      "2 Cryogenic and Elevated-Temperature Conductivity"
+    ],
+    [
+      3,
+      "2.1 Boundary Conductance Analysis"
+    ],
+    [
+      2,
+      "References"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Material",
+        "Thermal Conductivity (W/mK) 300 K",
+        "Thermal Conductivity (W/mK) 500 K",
+        "Specific Heat (J/(kg·K))"
+      ],
+      [
+        "Cu-OFHC",
+        "398.0",
+        "385.0",
+        "385"
+      ],
+      [
+        "Si-Mono",
+        "148.0",
+        "78.0",
+        "712"
+      ],
+      [
+        "Al2O3-99",
+        "30.5",
+        "18.2",
+        "775"
+      ],
+      [
+        "SiC-Film",
+        "112.0",
+        "64.5",
+        "690"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Measured thermal conductivity and specific heat across benchmark solids."
+  ],
+  "si_quantities": [
+    {
+      "value": 12.5,
+      "unit": "W/mK",
+      "uncertainty": 0.3
+    },
+    {
+      "value": 25.0,
+      "unit": "°C"
+    },
+    {
+      "value": 300.0,
+      "unit": "K",
+      "uncertainty": 2.0
+    },
+    {
+      "value": 42.0,
+      "unit": "µm"
+    },
+    {
+      "value": 0.0015,
+      "unit": "m"
+    },
+    {
+      "value": 398.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 385.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 385.0,
+      "unit": "J/(kg·K)"
+    },
+    {
+      "value": 148.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 78.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 712.0,
+      "unit": "J/(kg·K)"
+    },
+    {
+      "value": 30.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 18.2,
+      "unit": "W/mK"
+    },
+    {
+      "value": 775.0,
+      "unit": "J/(kg·K)"
+    },
+    {
+      "value": 112.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 64.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 690.0,
+      "unit": "J/(kg·K)"
+    },
+    {
+      "value": 85.4,
+      "unit": "MW/(m²·K)",
+      "uncertainty": 1.2
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "SiC-NW",
+      "property_name": "thermal conductivity",
+      "value": 12.5,
+      "unit": "W/mK",
+      "source": "prose",
+      "uncertainty": 0.3
+    },
+    {
+      "entity": "chamber",
+      "property_name": "temperature",
+      "value": 25.0,
+      "unit": "°C",
+      "source": "prose"
+    },
+    {
+      "entity": "stage",
+      "property_name": "temperature",
+      "value": 300.0,
+      "unit": "K",
+      "source": "prose",
+      "uncertainty": 2.0
+    },
+    {
+      "entity": "span",
+      "property_name": "thickness",
+      "value": 42.0,
+      "unit": "µm",
+      "source": "prose"
+    },
+    {
+      "entity": "SiC-NW",
+      "property_name": "beam offset",
+      "value": 0.0015,
+      "unit": "m",
+      "source": "prose"
+    },
+    {
+      "entity": "Cu-OFHC",
+      "property_name": "Thermal Conductivity",
+      "value": 398.0,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "300 K"
+    },
+    {
+      "entity": "Cu-OFHC",
+      "property_name": "Thermal Conductivity",
+      "value": 385.0,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "500 K"
+    },
+    {
+      "entity": "Cu-OFHC",
+      "property_name": "Specific Heat",
+      "value": 385.0,
+      "unit": "J/(kg·K)",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Si-Mono",
+      "property_name": "Thermal Conductivity",
+      "value": 148.0,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "300 K"
+    },
+    {
+      "entity": "Si-Mono",
+      "property_name": "Thermal Conductivity",
+      "value": 78.0,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "500 K"
+    },
+    {
+      "entity": "Si-Mono",
+      "property_name": "Specific Heat",
+      "value": 712.0,
+      "unit": "J/(kg·K)",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Al2O3-99",
+      "property_name": "Thermal Conductivity",
+      "value": 30.5,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "300 K"
+    },
+    {
+      "entity": "Al2O3-99",
+      "property_name": "Thermal Conductivity",
+      "value": 18.2,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "500 K"
+    },
+    {
+      "entity": "Al2O3-99",
+      "property_name": "Specific Heat",
+      "value": 775.0,
+      "unit": "J/(kg·K)",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "SiC-Film",
+      "property_name": "Thermal Conductivity",
+      "value": 112.0,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "300 K"
+    },
+    {
+      "entity": "SiC-Film",
+      "property_name": "Thermal Conductivity",
+      "value": 64.5,
+      "unit": "W/mK",
+      "source": "table_header_inherited",
+      "condition": "500 K"
+    },
+    {
+      "entity": "SiC-Film",
+      "property_name": "Specific Heat",
+      "value": 690.0,
+      "unit": "J/(kg·K)",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Interfacial SiC-Au",
+      "property_name": "thermal conductance",
+      "value": 85.4,
+      "unit": "MW/(m²·K)",
+      "source": "prose",
+      "uncertainty": 1.2
+    }
+  ],
+  "citations": [
+    "[1]",
+    "[2]",
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+  ],
+  "citation_links": [
+    {
+      "marker": "[1]",
+      "target_ref_id": "kittel2005"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "cahill2014"
+    },
+    {
+      "marker": "[1]",
+      "target_ref_id": "kittel2005"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "cahill2014"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "pop2010"
+    },
+    {
+      "marker": "[4]",
+      "target_ref_id": "chen2021"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "kittel2005",
+      "marker": "[1]",
+      "raw": "C. Kittel, Introduction to Solid State Physics, 8th ed., Wiley (2005).",
+      "year": 2005,
+      "doi": null
+    },
+    {
+      "ref_id": "cahill2014",
+      "marker": "[2]",
+      "raw": "D. G. Cahill et al., Nanoscale thermal transport II, Appl. Phys. Rev. 1, 011305 (2014).",
+      "year": 2014,
+      "doi": null
+    },
+    {
+      "ref_id": "pop2010",
+      "marker": "[3]",
+      "raw": "E. Pop, Energy dissipation and transport in nanoscale devices, Nano Res. 3, 147 (2010).",
+      "year": 2010,
+      "doi": null
+    },
+    {
+      "ref_id": "chen2021",
+      "marker": "[4]",
+      "raw": "G. Chen, Non-Fourier phonon heat conduction, Nat. Rev. Phys. 3, 555 (2021).",
+      "year": 2021,
+      "doi": null
+    }
+  ],
+  "negative_controls": [
+    "Section 2A",
+    "1st",
+    "H2O"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

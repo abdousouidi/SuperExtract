@@ -1,0 +1,350 @@
+{
+  "doc_id": "L6_metrology_uncertainty",
+  "pdf": "L6_metrology_uncertainty.pdf",
+  "tex": "L6_metrology_uncertainty.tex",
+  "pages": 1,
+  "title": "Quantum Hall Resistance Traceability and Cryogenic Thermal Expansion Standards",
+  "authors": [
+    "Claire Dubois",
+    "Hans-Peter Richter"
+  ],
+  "abstract": "Interferometric dilatometry determined that Zerodur-M thermal expansion coefficient measured -3.4 × 10⁻⁵ K⁻¹ with annual calibration drift of 1.25 ppm [1, 2]. Manganin-Cu electrical resistivity averaged 18.4 µΩ·cm against Josephson reference voltage of (1.00024 ± 0.00005) V [3].",
+  "doi": "10.1088/1681-7575/ad4b12",
+  "reference_text": "Quantum Hall Resistance Traceability and Cryogenic Thermal Expansion Standards\nClaire Dubois, Hans-Peter Richter\nDOI: 10.1088/1681-7575/ad4b12\nAbstract\nInterferometric dilatometry determined that Zerodur-M thermal expansion coefficient measured -3.4 × 10⁻⁵ K⁻¹ with annual calibration drift of 1.25 ppm [1, 2]. Manganin-Cu electrical resistivity averaged 18.4 µΩ·cm against Josephson reference voltage of (1.00024 ± 0.00005) V [3].\n1 Josephson Array and Resistance Bridge Calibration\nPrimary standard resistance was maintained at (100.012 ± 0.004) Ω across a thermostated oil bath spanning 273.15–373.15 K [4, 1]. Reference audits in Section 2A archived the 1st and 20th inter-laboratory transfers from the 2020s campaign [2, 3, 5]. Combined standard uncertainty propagates via Eq. (1):\nuc²(y) = \\sumi=₁N \\left(\\frac\\partial f\\partial xi\\right)² u²(xi) (1)\n2 Reference Alloy Calibration Summary\nTable 1 compiles thermal expansion, resistivity, and drift across reference alloys [1, 5].\nTable 1: Precision metrology alloy calibration coefficients and drift.\nAlloy CTE (K⁻¹) Resistivity (µΩ·cm) Drift (ppm)\nInvar-36 1.2e-6 78.5 0.85\nZerodur-M -3.4e-5 12.4 0.42\nManganin-Cu 1.5e-5 43.2 1.25\nReferences\n[1] BIPM, The International System of Units (SI), 9th ed. (2019).\n[2] NIST Special Publication 330, Guide for the Use of the SI (2022).\n[3] B. N. Taylor and A. Thompson, Uncertainty in Measurement, Metrologia 45 (2008).\n[4] K. v. Klitzing et al., New method for high-accuracy determination of fine-structure constant, Phys. Rev. Lett. 45, 494 (1980).\n[5] B. Jeanneret and S. P. Benz, Application of the Josephson effect in electrical metrology, Eur. Phys. J. Spec. Top. 172, 181 (2009).",
+  "reference_markdown": "# Quantum Hall Resistance Traceability and Cryogenic Thermal Expansion Standards\n\nClaire Dubois, Hans-Peter Richter\n\nDOI: 10.1088/1681-7575/ad4b12\n\nAbstract\n\nInterferometric dilatometry determined that Zerodur-M thermal expansion coefficient measured -3.4 × 10⁻⁵ K⁻¹ with annual calibration drift of 1.25 ppm [1, 2]. Manganin-Cu electrical resistivity averaged 18.4 µΩ·cm against Josephson reference voltage of (1.00024 ± 0.00005) V [3].\n\n## 1 Josephson Array and Resistance Bridge Calibration\n\nPrimary standard resistance was maintained at (100.012 ± 0.004) Ω across a thermostated oil bath spanning 273.15–373.15 K [4, 1]. Reference audits in Section 2A archived the 1st and 20th inter-laboratory transfers from the 2020s campaign [2, 3, 5]. Combined standard uncertainty propagates via Eq. (1):\n\n$$\nu_c^2(y) = \\sum_{i=1}^{N} \\left(\\frac{\\partial f}{\\partial x_i}\\right)^2 u^2(x_i)\n$$ (1)\n\n## 2 Reference Alloy Calibration Summary\n\nTable 1 compiles thermal expansion, resistivity, and drift across reference alloys [1, 5].\n\n**Table 1: Precision metrology alloy calibration coefficients and drift.**\n\n| Alloy | CTE (K⁻¹) | Resistivity (µΩ·cm) | Drift (ppm) |\n| --- | --- | --- | --- |\n| Invar-36 | 1.2e-6 | 78.5 | 0.85 |\n| Zerodur-M | -3.4e-5 | 12.4 | 0.42 |\n| Manganin-Cu | 1.5e-5 | 43.2 | 1.25 |\n\n## References\n\n[1] BIPM, The International System of Units (SI), 9th ed. (2019).\n\n[2] NIST Special Publication 330, Guide for the Use of the SI (2022).\n\n[3] B. N. Taylor and A. Thompson, Uncertainty in Measurement, Metrologia 45 (2008).\n\n[4] K. v. Klitzing et al., New method for high-accuracy determination of fine-structure constant, Phys. Rev. Lett. 45, 494 (1980).\n\n[5] B. Jeanneret and S. P. Benz, Application of the Josephson effect in electrical metrology, Eur. Phys. J. Spec. Top. 172, 181 (2009).\n",
+  "ordered_anchors": [
+    "Quantum Hall Resistance Traceability and Cryogenic Thermal Expansion Standards",
+    "Interferometric dilatometry determined that Zerodur-M",
+    "1 Josephson Array and Resistance Bridge Calibration",
+    "Primary standard resistance was maintained",
+    "2 Reference Alloy Calibration Summary",
+    "Table 1 compiles thermal expansion,",
+    "Invar-36",
+    "References"
+  ],
+  "headings": [
+    [
+      1,
+      "Quantum Hall Resistance Traceability and Cryogenic Thermal Expansion Standards"
+    ],
+    [
+      2,
+      "1 Josephson Array and Resistance Bridge Calibration"
+    ],
+    [
+      2,
+      "2 Reference Alloy Calibration Summary"
+    ],
+    [
+      2,
+      "References"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Alloy",
+        "CTE (K⁻¹)",
+        "Resistivity (µΩ·cm)",
+        "Drift (ppm)"
+      ],
+      [
+        "Invar-36",
+        "1.2e-6",
+        "78.5",
+        "0.85"
+      ],
+      [
+        "Zerodur-M",
+        "-3.4e-5",
+        "12.4",
+        "0.42"
+      ],
+      [
+        "Manganin-Cu",
+        "1.5e-5",
+        "43.2",
+        "1.25"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Precision metrology alloy calibration coefficients and drift."
+  ],
+  "si_quantities": [
+    {
+      "value": -3.4e-05,
+      "unit": "K⁻¹"
+    },
+    {
+      "value": 1.25,
+      "unit": "ppm"
+    },
+    {
+      "value": 18.4,
+      "unit": "µΩ·cm"
+    },
+    {
+      "value": 1.00024,
+      "unit": "V",
+      "uncertainty": 5e-05
+    },
+    {
+      "value": 100.012,
+      "unit": "Ω",
+      "uncertainty": 0.004
+    },
+    {
+      "value": 323.15,
+      "unit": "K",
+      "range_min": 273.15,
+      "range_max": 373.15
+    },
+    {
+      "value": 1.2e-06,
+      "unit": "K⁻¹"
+    },
+    {
+      "value": 78.5,
+      "unit": "µΩ·cm"
+    },
+    {
+      "value": 0.85,
+      "unit": "ppm"
+    },
+    {
+      "value": -3.4e-05,
+      "unit": "K⁻¹"
+    },
+    {
+      "value": 12.4,
+      "unit": "µΩ·cm"
+    },
+    {
+      "value": 0.42,
+      "unit": "ppm"
+    },
+    {
+      "value": 1.5e-05,
+      "unit": "K⁻¹"
+    },
+    {
+      "value": 43.2,
+      "unit": "µΩ·cm"
+    },
+    {
+      "value": 1.25,
+      "unit": "ppm"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Zerodur-M",
+      "property_name": "thermal expansion coefficient",
+      "value": -3.4e-05,
+      "unit": "K⁻¹",
+      "source": "prose"
+    },
+    {
+      "entity": "calibration",
+      "property_name": "drift",
+      "value": 1.25,
+      "unit": "ppm",
+      "source": "prose"
+    },
+    {
+      "entity": "Manganin-Cu",
+      "property_name": "resistivity",
+      "value": 18.4,
+      "unit": "µΩ·cm",
+      "source": "prose"
+    },
+    {
+      "entity": "Josephson",
+      "property_name": "reference voltage",
+      "value": 1.00024,
+      "unit": "V",
+      "source": "prose",
+      "uncertainty": 5e-05
+    },
+    {
+      "entity": "Primary standard",
+      "property_name": "resistance",
+      "value": 100.012,
+      "unit": "Ω",
+      "source": "prose",
+      "uncertainty": 0.004
+    },
+    {
+      "entity": "Zerodur-M",
+      "property_name": "temperature",
+      "value": 323.15,
+      "unit": "K",
+      "range_min": 273.15,
+      "range_max": 373.15,
+      "source": "prose"
+    },
+    {
+      "entity": "Invar-36",
+      "property_name": "CTE",
+      "value": 1.2e-06,
+      "unit": "K⁻¹",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Invar-36",
+      "property_name": "Resistivity",
+      "value": 78.5,
+      "unit": "µΩ·cm",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Invar-36",
+      "property_name": "Drift",
+      "value": 0.85,
+      "unit": "ppm",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Zerodur-M",
+      "property_name": "CTE",
+      "value": -3.4e-05,
+      "unit": "K⁻¹",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Zerodur-M",
+      "property_name": "Resistivity",
+      "value": 12.4,
+      "unit": "µΩ·cm",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Zerodur-M",
+      "property_name": "Drift",
+      "value": 0.42,
+      "unit": "ppm",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Manganin-Cu",
+      "property_name": "CTE",
+      "value": 1.5e-05,
+      "unit": "K⁻¹",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Manganin-Cu",
+      "property_name": "Resistivity",
+      "value": 43.2,
+      "unit": "µΩ·cm",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Manganin-Cu",
+      "property_name": "Drift",
+      "value": 1.25,
+      "unit": "ppm",
+      "source": "table_header_inherited"
+    }
+  ],
+  "citations": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]",
+    "[1]",
+    "[2]",
+    "[3]",
+    "[5]",
+    "[1]",
+    "[5]"
+  ],
+  "citation_links": [
+    {
+      "marker": "[1]",
+      "target_ref_id": "bipm2019"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "nist2022"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "taylor2008"
+    },
+    {
+      "marker": "[4]",
+      "target_ref_id": "klitzing1980"
+    },
+    {
+      "marker": "[1]",
+      "target_ref_id": "bipm2019"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "nist2022"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "taylor2008"
+    },
+    {
+      "marker": "[5]",
+      "target_ref_id": "jeanneret2009"
+    },
+    {
+      "marker": "[1]",
+      "target_ref_id": "bipm2019"
+    },
+    {
+      "marker": "[5]",
+      "target_ref_id": "jeanneret2009"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "bipm2019",
+      "marker": "[1]",
+      "raw": "BIPM, The International System of Units (SI), 9th ed. (2019).",
+      "year": 2019,
+      "doi": null
+    },
+    {
+      "ref_id": "nist2022",
+      "marker": "[2]",
+      "raw": "NIST Special Publication 330, Guide for the Use of the SI (2022).",
+      "year": 2022,
+      "doi": null
+    },
+    {
+      "ref_id": "taylor2008",
+      "marker": "[3]",
+      "raw": "B. N. Taylor and A. Thompson, Uncertainty in Measurement, Metrologia 45 (2008).",
+      "year": 2008,
+      "doi": null
+    },
+    {
+      "ref_id": "klitzing1980",
+      "marker": "[4]",
+      "raw": "K. v. Klitzing et al., New method for high-accuracy determination of fine-structure constant, Phys. Rev. Lett. 45, 494 (1980).",
+      "year": 1980,
+      "doi": null
+    },
+    {
+      "ref_id": "jeanneret2009",
+      "marker": "[5]",
+      "raw": "B. Jeanneret and S. P. Benz, Application of the Josephson effect in electrical metrology, Eur. Phys. J. Spec. Top. 172, 181 (2009).",
+      "year": 2009,
+      "doi": null
+    }
+  ],
+  "negative_controls": [
+    "Section 2A",
+    "1st",
+    "20th",
+    "2020s"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

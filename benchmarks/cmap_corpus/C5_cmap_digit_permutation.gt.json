@@ -1,0 +1,132 @@
+{
+  "doc_id": "C5_cmap_digit_permutation",
+  "title": "Multi-Digit Permutation Cipher Without Encoding Names",
+  "corruption_kind": "digit_permutation",
+  "page_count": 10,
+  "patched_cmap_streams": 2,
+  "true_quantities": [
+    {
+      "value": 42.8,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 385.0,
+      "unit": "K"
+    },
+    {
+      "value": 96.4,
+      "unit": "%"
+    },
+    {
+      "value": 12.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 148.0,
+      "unit": "W/mK"
+    },
+    {
+      "value": 6.8,
+      "unit": "h"
+    },
+    {
+      "value": 2.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 14.2,
+      "unit": "nM"
+    },
+    {
+      "value": 0.35,
+      "unit": "V"
+    },
+    {
+      "value": 64.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 4.35,
+      "unit": "V"
+    }
+  ],
+  "corrupted_targets": [
+    {
+      "true_value": 42.8,
+      "corrupted_value": 53.9,
+      "unit": "kJ/mol",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 300.0,
+      "corrupted_value": 411.0,
+      "unit": "K",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 385.0,
+      "corrupted_value": 496.0,
+      "unit": "K",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 96.4,
+      "corrupted_value": 7.5,
+      "unit": "%",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 12.5,
+      "corrupted_value": 23.6,
+      "unit": "W/mK",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 148.0,
+      "corrupted_value": 259.0,
+      "unit": "W/mK",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 6.8,
+      "corrupted_value": 7.9,
+      "unit": "h",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 2.5,
+      "corrupted_value": 3.6,
+      "unit": "mg/kg",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 14.2,
+      "corrupted_value": 25.3,
+      "unit": "nM",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 0.35,
+      "corrupted_value": 1.46,
+      "unit": "V",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 64.5,
+      "corrupted_value": 75.6,
+      "unit": "W/mK",
+      "high_risk_auto": false
+    },
+    {
+      "true_value": 4.35,
+      "corrupted_value": 5.46,
+      "unit": "V",
+      "high_risk_auto": false
+    }
+  ],
+  "clean_controls": []
+}

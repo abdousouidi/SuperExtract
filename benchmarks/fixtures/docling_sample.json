@@ -1,0 +1,297 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.2.0",
+  "name": "docling_thermal_sample",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 1029384756,
+    "filename": "docling_thermal_sample.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {"$ref": "#/texts/0"},
+      {"$ref": "#/texts/1"},
+      {"$ref": "#/texts/2"},
+      {"$ref": "#/texts/3"},
+      {"$ref": "#/texts/4"},
+      {"$ref": "#/tables/0"}
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "pages": {
+    "1": {
+      "size": {"width": 612.0, "height": 792.0},
+      "page_no": 1
+    }
+  },
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {"$ref": "#/body"},
+      "children": [],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {"l": 72.0, "t": 730.0, "r": 540.0, "b": 698.0, "coord_origin": "BOTTOMLEFT"},
+          "charspan": [0, 62]
+        }
+      ],
+      "orig": "Thermal Conductivity Metrology of Epitaxial Silicon Carbide",
+      "text": "Thermal Conductivity Metrology of Epitaxial Silicon Carbide"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {"$ref": "#/body"},
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "level": 1,
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {"l": 72.0, "t": 680.0, "r": 340.0, "b": 660.0, "coord_origin": "BOTTOMLEFT"},
+          "charspan": [0, 27]
+        }
+      ],
+      "orig": "1. Experimental Measurements",
+      "text": "1. Experimental Measurements"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {"$ref": "#/body"},
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {"l": 72.0, "t": 648.0, "r": 540.0, "b": 604.0, "coord_origin": "BOTTOMLEFT"},
+          "charspan": [0, 121]
+        }
+      ],
+      "orig": "SiC-NW thermal conductivity reached 12.5 ± 0.3 W/mK at 300 K with substrate thickness of 42.0 µm [1, 2].",
+      "text": "SiC-NW thermal conductivity reached 12.5 ± 0.3 W/mK at 300 K with substrate thickness of 42.0 µm [1, 2]."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {"$ref": "#/body"},
+      "children": [],
+      "content_layer": "body",
+      "label": "formula",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {"l": 180.0, "t": 588.0, "r": 430.0, "b": 556.0, "coord_origin": "BOTTOMLEFT"},
+          "charspan": [0, 14]
+        }
+      ],
+      "orig": "q = -k \\nabla T",
+      "text": "q = -k \\nabla T"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {"$ref": "#/body"},
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {"l": 72.0, "t": 532.0, "r": 460.0, "b": 516.0, "coord_origin": "BOTTOMLEFT"},
+          "charspan": [0, 46]
+        }
+      ],
+      "orig": "Table 1: Benchmark solid thermal conductivity.",
+      "text": "Table 1: Benchmark solid thermal conductivity."
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {"$ref": "#/body"},
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "captions": [{"$ref": "#/texts/4"}],
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {"l": 72.0, "t": 508.0, "r": 540.0, "b": 388.0, "coord_origin": "BOTTOMLEFT"},
+          "charspan": [0, 0]
+        }
+      ],
+      "data": {
+        "num_rows": 4,
+        "num_cols": 3,
+        "grid": [
+          [
+            {
+              "text": "Material",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "column_header": true,
+              "row_header": false,
+              "bbox": {"l": 72.0, "t": 508.0, "r": 220.0, "b": 478.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "Conductivity (W/mK)",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "column_header": true,
+              "row_header": false,
+              "bbox": {"l": 220.0, "t": 508.0, "r": 380.0, "b": 478.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "Density (g/cm³)",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "column_header": true,
+              "row_header": false,
+              "bbox": {"l": 380.0, "t": 508.0, "r": 540.0, "b": 478.0, "coord_origin": "BOTTOMLEFT"}
+            }
+          ],
+          [
+            {
+              "text": "Cu-OFHC",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "column_header": false,
+              "row_header": true,
+              "bbox": {"l": 72.0, "t": 478.0, "r": 220.0, "b": 448.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "398.0",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "column_header": false,
+              "row_header": false,
+              "bbox": {"l": 220.0, "t": 478.0, "r": 380.0, "b": 448.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "8.96",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "column_header": false,
+              "row_header": false,
+              "bbox": {"l": 380.0, "t": 478.0, "r": 540.0, "b": 448.0, "coord_origin": "BOTTOMLEFT"}
+            }
+          ],
+          [
+            {
+              "text": "Si-Mono",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "column_header": false,
+              "row_header": true,
+              "bbox": {"l": 72.0, "t": 448.0, "r": 220.0, "b": 418.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "148.0",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "column_header": false,
+              "row_header": false,
+              "bbox": {"l": 220.0, "t": 448.0, "r": 380.0, "b": 418.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "2.33",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "column_header": false,
+              "row_header": false,
+              "bbox": {"l": 380.0, "t": 448.0, "r": 540.0, "b": 418.0, "coord_origin": "BOTTOMLEFT"}
+            }
+          ],
+          [
+            {
+              "text": "Al2O3-99",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "column_header": false,
+              "row_header": true,
+              "bbox": {"l": 72.0, "t": 418.0, "r": 220.0, "b": 388.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "30.5",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "column_header": false,
+              "row_header": false,
+              "bbox": {"l": 220.0, "t": 418.0, "r": 380.0, "b": 388.0, "coord_origin": "BOTTOMLEFT"}
+            },
+            {
+              "text": "3.95",
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "column_header": false,
+              "row_header": false,
+              "bbox": {"l": 380.0, "t": 418.0, "r": 540.0, "b": 388.0, "coord_origin": "BOTTOMLEFT"}
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "pictures": []
+}

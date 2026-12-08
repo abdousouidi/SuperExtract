@@ -1,0 +1,39 @@
+{
+  "doc_id": "04_mixed_native_and_scanned",
+  "pdf": "04_mixed_native_and_scanned.pdf",
+  "pages": 2,
+  "reference_text": "Hybrid Digital and Optical Telemetry Report\nNATIVE_PAGE_1_ANCHOR: Native vector instrumentation recorded compressive yield stress at 42.5 MPa under standard loading.\nSCANNED PAGE TWO\nApplied anode voltage reached 15.0 kV.\nOptical emission wavelength peaked at 300 nm.",
+  "ordered_anchors": [
+    "Hybrid Digital and Optical Telemetry Report",
+    "NATIVE_PAGE_1_ANCHOR",
+    "SCANNED PAGE TWO",
+    "15.0 kV",
+    "300 nm"
+  ],
+  "headings": [
+    [
+      1,
+      "Hybrid Digital and Optical Telemetry Report"
+    ]
+  ],
+  "tables": [],
+  "si_quantities": [
+    {
+      "value": 42.5,
+      "unit": "MPa"
+    },
+    {
+      "value": 15.0,
+      "unit": "kV"
+    },
+    {
+      "value": 300.0,
+      "unit": "nm"
+    }
+  ],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": [
+    2
+  ]
+}

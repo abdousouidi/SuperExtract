@@ -1,0 +1,68 @@
+\documentclass[twocolumn]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,multirow,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+\newcommand{\docdoi}[1]{\par\noindent\textbf{DOI:} \href{https://doi.org/#1}{#1}\par}
+
+\title{Phonon Thermal Transport and Boundary Resistance in Nanostructured Dielectrics}
+\author{Elena Vance \and Marcus Chen}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+\docdoi{10.1103/PhysRevB.2026.144201}
+
+\begin{abstract}
+Steady-state thermal bridge measurements across epitaxial silicon carbide nanowires
+demonstrated that SiC-NW thermal conductivity reached \qty{12.5 +- 0.3}{W.m^{-1}.K^{-1}}
+at ambient chamber temperature of \qty{25.0}{\celsius}~\cite{kittel2005,cahill2014}.
+\end{abstract}
+
+\section{Experimental Apparatus and Steady-State Metrology}
+Suspendable micro-heater platforms operated at reference stage temperature of
+\qty{300 +- 2}{\kelvin} with sample span thickness of \qty{42.0}{\micro\metre} and
+optical beam offset of \qty{1.5e-3}{\metre}~\cite{kittel2005}.
+Calibration records in \negctrl{Section 2A} archived the \negctrl{1st} baseline run
+using pure \negctrl{H2O} thermal baths~\cite{cahill2014,pop2010}.
+Macroscopic heat flux obeys Eq.~\eqref{eq:fourier}:
+\begin{equation}
+q = -k \nabla T
+\label{eq:fourier}
+\end{equation}
+
+\section{Cryogenic and Elevated-Temperature Conductivity}
+Table~\ref{tab:thermal} summarizes measured lattice conductivity across four
+dielectric and metallic reference solids.
+
+\begin{table*}[htbp]
+\centering
+\caption{Measured thermal conductivity and specific heat across benchmark solids.}
+\label{tab:thermal}
+\begin{tabular}{lccc}
+\toprule
+\multirow{2}{*}{Material} & \multicolumn{2}{c}{Thermal Conductivity (\unit{W.m^{-1}.K^{-1}})} & \multirow{2}{*}{Specific Heat (\unit{J.kg^{-1}.K^{-1}})} \\
+\cmidrule(lr){2-3}
+ & \qty{300}{\kelvin} & \qty{500}{\kelvin} & \\
+\midrule
+Cu-OFHC & 398.0 & 385.0 & 385 \\
+Si-Mono & 148.0 & 78.0 & 712 \\
+Al2O3-99 & 30.5 & 18.2 & 775 \\
+SiC-Film & 112.0 & 64.5 & 690 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Boundary Conductance Analysis}
+Interfacial SiC-Au thermal conductance reached \qty{85.4 +- 1.2}{MW.m^{-2}.K^{-1}},
+confirming strong acoustic impedance matching~\cite{chen2021}.
+
+\begin{thebibliography}{9}
+\bibitem{kittel2005} C. Kittel, \emph{Introduction to Solid State Physics}, 8th ed., Wiley (2005).
+\bibitem{cahill2014} D. G. Cahill et al., Nanoscale thermal transport II, \emph{Appl. Phys. Rev.} 1, 011305 (2014).
+\bibitem{pop2010} E. Pop, Energy dissipation and transport in nanoscale devices, \emph{Nano Res.} 3, 147 (2010).
+\bibitem{chen2021} G. Chen, Non-Fourier phonon heat conduction, \emph{Nat. Rev. Phys.} 3, 555 (2021).
+\end{thebibliography}
+\end{document}

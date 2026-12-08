@@ -1,0 +1,125 @@
+{
+  "doc_id": "H2_three_column_asymmetric_journal",
+  "pdf": "H2_three_column_asymmetric_journal.pdf",
+  "pages": 2,
+  "reference_text": "Three-Column Synchrotron Beamline Diagnostics and Lattice Strain Mapping\nAbstract\nDense three-column scientific layouts challenge document segmentation algorithms when narrow gutters separate independent experimental streams across pages.\n1. Beamline Optics\nCOL1_A initiates the leftmost column.\nMirror modulus reached 18.5 GPa.\nCOL1_B concludes column one.\n2. Thermal Stability\nCOL2_A starts the center column.\nMonochromator temperature reached 420 K.\nCOL2_B concludes column two.\n3. Detector Resolution\nCOL3_A opens the rightmost column.\nFocal spot spacing measured 3.2 nm.\nCOL3_B concludes column three.\n4. Diffraction Strain\nCOL1_C begins page two left.\nLattice pressure reached 2.4 GPa.\n5. Temporal Jitter\nCOL2_C continues in middle column.\nPhotodiode latency settled at 12.0 ps.\n6. Summary Outlook\nCOL3_C concludes the third column.\nDetector bias reached 150 V.",
+  "ordered_anchors": [
+    "Three-Column Synchrotron Beamline Diagnostics",
+    "Abstract",
+    "COL1_A",
+    "COL1_B",
+    "COL2_A",
+    "COL2_B",
+    "COL3_A",
+    "COL3_B",
+    "COL1_C",
+    "COL2_C",
+    "COL3_C"
+  ],
+  "headings": [
+    [
+      1,
+      "Three-Column Synchrotron Beamline Diagnostics and Lattice Strain Mapping"
+    ],
+    [
+      2,
+      "Abstract"
+    ],
+    [
+      2,
+      "1. Beamline Optics"
+    ],
+    [
+      2,
+      "2. Thermal Stability"
+    ],
+    [
+      2,
+      "3. Detector Resolution"
+    ],
+    [
+      2,
+      "4. Diffraction Strain"
+    ],
+    [
+      2,
+      "5. Temporal Jitter"
+    ],
+    [
+      2,
+      "6. Summary Outlook"
+    ]
+  ],
+  "tables": [],
+  "captions": [],
+  "si_quantities": [
+    {
+      "value": 18.5,
+      "unit": "GPa"
+    },
+    {
+      "value": 420.0,
+      "unit": "K"
+    },
+    {
+      "value": 3.2,
+      "unit": "nm"
+    },
+    {
+      "value": 2.4,
+      "unit": "GPa"
+    },
+    {
+      "value": 12.0,
+      "unit": "ps"
+    },
+    {
+      "value": 150.0,
+      "unit": "V"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "mirror",
+      "property_name": "modulus",
+      "value": 18.5,
+      "unit": "GPa"
+    },
+    {
+      "entity": "monochromator",
+      "property_name": "temperature",
+      "value": 420.0,
+      "unit": "K"
+    },
+    {
+      "entity": "focal spot",
+      "property_name": "spacing",
+      "value": 3.2,
+      "unit": "nm"
+    },
+    {
+      "entity": "lattice",
+      "property_name": "pressure",
+      "value": 2.4,
+      "unit": "GPa"
+    },
+    {
+      "entity": "photodiode",
+      "property_name": "latency",
+      "value": 12.0,
+      "unit": "ps"
+    },
+    {
+      "entity": "detector",
+      "property_name": "bias",
+      "value": 150.0,
+      "unit": "V"
+    }
+  ],
+  "citations": [],
+  "negative_controls": [],
+  "expected_headers_footers": [
+    "Physical Review Applied Metrology — 2026"
+  ],
+  "scanned_pages": []
+}

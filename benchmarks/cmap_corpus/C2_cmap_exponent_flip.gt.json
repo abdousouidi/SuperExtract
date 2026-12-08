@@ -1,0 +1,79 @@
+{
+  "doc_id": "C2_cmap_exponent_flip",
+  "title": "Scientific E-Notation Exponent Sign Flip Across Helvet Tables and Prose",
+  "corruption_kind": "exponent_flip",
+  "page_count": 1,
+  "patched_cmap_streams": 1,
+  "true_quantities": [
+    {
+      "value": 3.4e-05,
+      "unit": "K⁻¹"
+    },
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 12.5,
+      "unit": "W/mK"
+    },
+    {
+      "value": 0.0015,
+      "unit": "m"
+    },
+    {
+      "value": 3.4e-05,
+      "unit": "K⁻¹"
+    },
+    {
+      "value": 2.8e-06,
+      "unit": "S/m"
+    },
+    {
+      "value": 0.00064,
+      "unit": "Ω"
+    }
+  ],
+  "corrupted_targets": [
+    {
+      "true_value": 3.4e-05,
+      "corrupted_value": 340000.0,
+      "unit": "K⁻¹",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 0.0015,
+      "corrupted_value": 1500.0,
+      "unit": "m",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 3.4e-05,
+      "corrupted_value": 340000.0,
+      "unit": "K⁻¹",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 2.8e-06,
+      "corrupted_value": 2800000.0,
+      "unit": "S/m",
+      "high_risk_auto": true
+    },
+    {
+      "true_value": 0.00064,
+      "corrupted_value": 64000.0,
+      "unit": "Ω",
+      "high_risk_auto": true
+    }
+  ],
+  "clean_controls": [
+    {
+      "value": 300.0,
+      "unit": "K"
+    },
+    {
+      "value": 12.5,
+      "unit": "W/mK"
+    }
+  ]
+}

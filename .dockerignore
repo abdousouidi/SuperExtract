@@ -1,0 +1,14 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+replay/
+benchmarks/v12_pub/sources/
+experiments/phase_b/v13_unseen/sources/
+experiments/phase_a/a3_omnidocbench/ori_pdfs/

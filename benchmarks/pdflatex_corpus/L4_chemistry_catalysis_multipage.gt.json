@@ -1,0 +1,435 @@
+{
+  "doc_id": "L4_chemistry_catalysis_multipage",
+  "pdf": "L4_chemistry_catalysis_multipage.pdf",
+  "tex": "L4_chemistry_catalysis_multipage.tex",
+  "pages": 2,
+  "title": "Enthalpic Stabilization and Turnover Kinetics in Single-Atom Heterogeneous Catalysis",
+  "authors": [
+    "Amara Patel",
+    "Lukas Weber"
+  ],
+  "abstract": "Operando microcalorimetry confirmed that Pt1-CeO2 adsorption reaction enthalpy reached -42.8 kJ/mol across a reactor temperature window spanning 320–450 K [1, 2].",
+  "doi": "10.1002/anie.202601847",
+  "reference_text": "Enthalpic Stabilization and Turnover Kinetics in Single-Atom Heterogeneous Catalysis\nAmara Patel, Lukas Weber\nDOI: 10.1002/anie.202601847\nAbstract\nOperando microcalorimetry confirmed that Pt1-CeO2 adsorption reaction enthalpy reached -42.8 kJ/mol across a reactor temperature window spanning 320–450 K [1, 2].\n1 Reactor Conditioning and Enthalpy Profiling\nFixed-bed syngas feeds were regulated at an operating pressure of 2.4 MPa and volumetric flow rate of 45.0 mL/min [1]. Control runs in Section 2A archived the 1st breakthrough pulse over H2O-saturated support pellets. Apparent Arrhenius turnover follows Eq. (1):\nkTOF = A \\exp\\left(-\\fracEaRT\\right) (1)\n2 Cross-Page Catalyst Screening Matrix\nTable 1 initiates on page one and continues at the top of page two with identical column headers for deterministic multi-page table stitching [2, 3].\nTable 1: Single-atom catalyst enthalpy, operating temperature, and selectivity.\nCatalyst Enthalpy (kJ/mol) Temperature (K) Selectivity (%)\nPt1-CeO2 -42.8 385.0 96.4\nPd1-Al2O3 -36.5 410.0 91.2\nRh1-ZrO2 -49.1 360.0 94.8\nTable 1 (continued)\nAu1-TiO2 -28.4 335.0 88.5\nIr1-MgO -51.2 440.0 93.1\nRu1-SiO2 -39.0 395.0 90.7\n3 Active-Site Stability and Desorption\nPost-reaction desorption confirmed that Ir1-MgO retained 93.1% selectivity after 120.0 h continuous stream operation [3].\nReferences\n[1] M. Flytzani-Stephanopoulos, Single-atom catalysis on oxide supports, Acc. Chem. Res. 52, 2750 (2019).\n[2] B. Qiao et al., Single-atom catalysis of CO oxidation using Pt1/FeOx, Nat. Chem. 3, 634 (2011).\n[3] S. Mitchell and J. Perez-Ramirez, Single atom catalysis: a decade of progress, Nat. Commun. 12, 1110 (2021).",
+  "reference_markdown": "# Enthalpic Stabilization and Turnover Kinetics in Single-Atom Heterogeneous Catalysis\n\nAmara Patel, Lukas Weber\n\nDOI: 10.1002/anie.202601847\n\nAbstract\n\nOperando microcalorimetry confirmed that Pt1-CeO2 adsorption reaction enthalpy reached -42.8 kJ/mol across a reactor temperature window spanning 320–450 K [1, 2].\n\n## 1 Reactor Conditioning and Enthalpy Profiling\n\nFixed-bed syngas feeds were regulated at an operating pressure of 2.4 MPa and volumetric flow rate of 45.0 mL/min [1]. Control runs in Section 2A archived the 1st breakthrough pulse over H2O-saturated support pellets. Apparent Arrhenius turnover follows Eq. (1):\n\n$$\nk_{\\mathrm{TOF}} = A \\exp\\left(-\\frac{E_a}{RT}\\right)\n$$ (1)\n\n## 2 Cross-Page Catalyst Screening Matrix\n\nTable 1 initiates on page one and continues at the top of page two with identical column headers for deterministic multi-page table stitching [2, 3].\n\n**Table 1: Single-atom catalyst enthalpy, operating temperature, and selectivity.**\n\n| Catalyst | Enthalpy (kJ/mol) | Temperature (K) | Selectivity (%) |\n| --- | --- | --- | --- |\n| Pt1-CeO2 | -42.8 | 385.0 | 96.4 |\n| Pd1-Al2O3 | -36.5 | 410.0 | 91.2 |\n| Rh1-ZrO2 | -49.1 | 360.0 | 94.8 |\n\n## 3 Active-Site Stability and Desorption\n\nPost-reaction desorption confirmed that Ir1-MgO retained 93.1% selectivity after 120.0 h continuous stream operation [3].\n\n## References\n\n[1] M. Flytzani-Stephanopoulos, Single-atom catalysis on oxide supports, Acc. Chem. Res. 52, 2750 (2019).\n\n[2] B. Qiao et al., Single-atom catalysis of CO oxidation using Pt1/FeOx, Nat. Chem. 3, 634 (2011).\n\n[3] S. Mitchell and J. Perez-Ramirez, Single atom catalysis: a decade of progress, Nat. Commun. 12, 1110 (2021).\n",
+  "ordered_anchors": [
+    "Enthalpic Stabilization and Turnover Kinetics in Single-Atom Heterogeneous Catalysis",
+    "Operando microcalorimetry confirmed that Pt1-CeO2",
+    "1 Reactor Conditioning and Enthalpy Profiling",
+    "Fixed-bed syngas feeds were regulated",
+    "2 Cross-Page Catalyst Screening Matrix",
+    "Table 1 initiates on page",
+    "Pt1-CeO2",
+    "Au1-TiO2",
+    "3 Active-Site Stability and Desorption",
+    "Post-reaction desorption confirmed that Ir1-MgO",
+    "References"
+  ],
+  "headings": [
+    [
+      1,
+      "Enthalpic Stabilization and Turnover Kinetics in Single-Atom Heterogeneous Catalysis"
+    ],
+    [
+      2,
+      "1 Reactor Conditioning and Enthalpy Profiling"
+    ],
+    [
+      2,
+      "2 Cross-Page Catalyst Screening Matrix"
+    ],
+    [
+      2,
+      "3 Active-Site Stability and Desorption"
+    ],
+    [
+      2,
+      "References"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Catalyst",
+        "Enthalpy (kJ/mol)",
+        "Temperature (K)",
+        "Selectivity (%)"
+      ],
+      [
+        "Pt1-CeO2",
+        "-42.8",
+        "385.0",
+        "96.4"
+      ],
+      [
+        "Pd1-Al2O3",
+        "-36.5",
+        "410.0",
+        "91.2"
+      ],
+      [
+        "Rh1-ZrO2",
+        "-49.1",
+        "360.0",
+        "94.8"
+      ],
+      [
+        "Au1-TiO2",
+        "-28.4",
+        "335.0",
+        "88.5"
+      ],
+      [
+        "Ir1-MgO",
+        "-51.2",
+        "440.0",
+        "93.1"
+      ],
+      [
+        "Ru1-SiO2",
+        "-39.0",
+        "395.0",
+        "90.7"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Single-atom catalyst enthalpy, operating temperature, and selectivity."
+  ],
+  "si_quantities": [
+    {
+      "value": -42.8,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 385.0,
+      "unit": "K",
+      "range_min": 320.0,
+      "range_max": 450.0
+    },
+    {
+      "value": 2.4,
+      "unit": "MPa"
+    },
+    {
+      "value": 45.0,
+      "unit": "mL/min"
+    },
+    {
+      "value": -42.8,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 385.0,
+      "unit": "K"
+    },
+    {
+      "value": 96.4,
+      "unit": "%"
+    },
+    {
+      "value": -36.5,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 410.0,
+      "unit": "K"
+    },
+    {
+      "value": 91.2,
+      "unit": "%"
+    },
+    {
+      "value": -49.1,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 360.0,
+      "unit": "K"
+    },
+    {
+      "value": 94.8,
+      "unit": "%"
+    },
+    {
+      "value": -28.4,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 335.0,
+      "unit": "K"
+    },
+    {
+      "value": 88.5,
+      "unit": "%"
+    },
+    {
+      "value": -51.2,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 440.0,
+      "unit": "K"
+    },
+    {
+      "value": 93.1,
+      "unit": "%"
+    },
+    {
+      "value": -39.0,
+      "unit": "kJ/mol"
+    },
+    {
+      "value": 395.0,
+      "unit": "K"
+    },
+    {
+      "value": 90.7,
+      "unit": "%"
+    },
+    {
+      "value": 93.1,
+      "unit": "%"
+    },
+    {
+      "value": 120.0,
+      "unit": "h"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "Pt1-CeO2 adsorption",
+      "property_name": "reaction enthalpy",
+      "value": -42.8,
+      "unit": "kJ/mol",
+      "source": "prose"
+    },
+    {
+      "entity": "Pt1-CeO2",
+      "property_name": "temperature",
+      "value": 385.0,
+      "unit": "K",
+      "range_min": 320.0,
+      "range_max": 450.0,
+      "source": "prose"
+    },
+    {
+      "entity": "Pt1-CeO2",
+      "property_name": "operating pressure",
+      "value": 2.4,
+      "unit": "MPa",
+      "source": "prose"
+    },
+    {
+      "entity": "Pt1-CeO2",
+      "property_name": "volumetric flow rate",
+      "value": 45.0,
+      "unit": "mL/min",
+      "source": "prose"
+    },
+    {
+      "entity": "Pt1-CeO2",
+      "property_name": "Enthalpy",
+      "value": -42.8,
+      "unit": "kJ/mol",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Pt1-CeO2",
+      "property_name": "Temperature",
+      "value": 385.0,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Pt1-CeO2",
+      "property_name": "Selectivity",
+      "value": 96.4,
+      "unit": "%",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Pd1-Al2O3",
+      "property_name": "Enthalpy",
+      "value": -36.5,
+      "unit": "kJ/mol",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Pd1-Al2O3",
+      "property_name": "Temperature",
+      "value": 410.0,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Pd1-Al2O3",
+      "property_name": "Selectivity",
+      "value": 91.2,
+      "unit": "%",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Rh1-ZrO2",
+      "property_name": "Enthalpy",
+      "value": -49.1,
+      "unit": "kJ/mol",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Rh1-ZrO2",
+      "property_name": "Temperature",
+      "value": 360.0,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Rh1-ZrO2",
+      "property_name": "Selectivity",
+      "value": 94.8,
+      "unit": "%",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Au1-TiO2",
+      "property_name": "Enthalpy",
+      "value": -28.4,
+      "unit": "kJ/mol",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Au1-TiO2",
+      "property_name": "Temperature",
+      "value": 335.0,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Au1-TiO2",
+      "property_name": "Selectivity",
+      "value": 88.5,
+      "unit": "%",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ir1-MgO",
+      "property_name": "Enthalpy",
+      "value": -51.2,
+      "unit": "kJ/mol",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ir1-MgO",
+      "property_name": "Temperature",
+      "value": 440.0,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ir1-MgO",
+      "property_name": "Selectivity",
+      "value": 93.1,
+      "unit": "%",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ru1-SiO2",
+      "property_name": "Enthalpy",
+      "value": -39.0,
+      "unit": "kJ/mol",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ru1-SiO2",
+      "property_name": "Temperature",
+      "value": 395.0,
+      "unit": "K",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ru1-SiO2",
+      "property_name": "Selectivity",
+      "value": 90.7,
+      "unit": "%",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Ir1-MgO",
+      "property_name": "selectivity",
+      "value": 93.1,
+      "unit": "%",
+      "source": "prose"
+    },
+    {
+      "entity": "Ir1-MgO",
+      "property_name": "duration",
+      "value": 120.0,
+      "unit": "h",
+      "source": "prose"
+    }
+  ],
+  "citations": [
+    "[1]",
+    "[2]",
+    "[1]",
+    "[2]",
+    "[3]",
+    "[3]"
+  ],
+  "citation_links": [
+    {
+      "marker": "[1]",
+      "target_ref_id": "flytzani2019"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "qiao2011"
+    },
+    {
+      "marker": "[1]",
+      "target_ref_id": "flytzani2019"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "qiao2011"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "mitchell2021"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "mitchell2021"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "flytzani2019",
+      "marker": "[1]",
+      "raw": "M. Flytzani-Stephanopoulos, Single-atom catalysis on oxide supports, Acc. Chem. Res. 52, 2750 (2019).",
+      "year": 2019,
+      "doi": null
+    },
+    {
+      "ref_id": "qiao2011",
+      "marker": "[2]",
+      "raw": "B. Qiao et al., Single-atom catalysis of CO oxidation using Pt1/FeOx, Nat. Chem. 3, 634 (2011).",
+      "year": 2011,
+      "doi": null
+    },
+    {
+      "ref_id": "mitchell2021",
+      "marker": "[3]",
+      "raw": "S. Mitchell and J. Perez-Ramirez, Single atom catalysis: a decade of progress, Nat. Commun. 12, 1110 (2021).",
+      "year": 2021,
+      "doi": null
+    }
+  ],
+  "negative_controls": [
+    "Section 2A",
+    "1st",
+    "H2O"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

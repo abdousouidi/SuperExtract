@@ -1,0 +1,83 @@
+"""Document Graph IR and subsystems for SuperExtract v1.0."""
+
+from .adapters import (
+    from_docling_json,
+    from_extraction_result,
+    from_markdown,
+    from_marker_json,
+    from_mineru_json,
+)
+from .adapters_docx import from_docx_ooxml
+from .equations import (
+    EquationOCRProvider,
+    HeuristicLatexEquationProvider,
+    RapidLatexOCREquationProvider,
+    enrich_graph_equations,
+)
+from .fusion import fuse_and_order_graph
+from .ingest import build_raw_document_graph
+from .model import (
+    LAYER_ROLES,
+    SCENARIO_REGIMES,
+    BBox,
+    BibMetadata,
+    BibReference,
+    CitationLink,
+    DeviceScenario,
+    DocumentGraph,
+    FigureRegion,
+    GraphEdge,
+    GraphNode,
+    InterfaceSpec,
+    LayerSpec,
+    MeasurementRecord,
+    PageGraphSummary,
+    PhysicsResidual,
+    SpanNode,
+    TableCellNode,
+    TableNode,
+    ValueHypothesis,
+    bbox_containment,
+    bbox_iou,
+    union_bboxes,
+)
+from .scholarly import extract_scholarly_metadata
+
+__all__ = [
+    "LAYER_ROLES",
+    "SCENARIO_REGIMES",
+    "BBox",
+    "BibMetadata",
+    "BibReference",
+    "CitationLink",
+    "DeviceScenario",
+    "DocumentGraph",
+    "EquationOCRProvider",
+    "FigureRegion",
+    "GraphEdge",
+    "GraphNode",
+    "HeuristicLatexEquationProvider",
+    "InterfaceSpec",
+    "LayerSpec",
+    "MeasurementRecord",
+    "PageGraphSummary",
+    "PhysicsResidual",
+    "RapidLatexOCREquationProvider",
+    "SpanNode",
+    "TableCellNode",
+    "TableNode",
+    "ValueHypothesis",
+    "bbox_containment",
+    "bbox_iou",
+    "build_raw_document_graph",
+    "enrich_graph_equations",
+    "extract_scholarly_metadata",
+    "from_docling_json",
+    "from_docx_ooxml",
+    "from_extraction_result",
+    "from_markdown",
+    "from_marker_json",
+    "from_mineru_json",
+    "fuse_and_order_graph",
+    "union_bboxes",
+]

@@ -1,0 +1,354 @@
+{
+  "doc_id": "L2_biomed_pharmacology",
+  "pdf": "L2_biomed_pharmacology.pdf",
+  "tex": "L2_biomed_pharmacology.tex",
+  "pages": 1,
+  "title": "Pharmacokinetic Profiling and Renal Clearance of Selective Kinase Inhibitor SXR-412",
+  "authors": [
+    "Priya Nair",
+    "Henrik Lindqvist",
+    "Sofia Alvarez"
+  ],
+  "abstract": "Preclinical enzymatic assays showed that SXR-412 achieved EGFR-L858R IC50 of 14.2 nM with plasma elimination half-life of 6.8 h in healthy volunteers at an oral dose of 2.5 mg/kg [Smith et al., 2023]. Renal cohort mean eGFR averaged 78.5 mL/min across mildly impaired subjects [FDA, 2022].",
+  "doi": "10.1056/NEJMoa20260891",
+  "reference_text": "Pharmacokinetic Profiling and Renal Clearance of Selective Kinase Inhibitor SXR-412\nPriya Nair, Henrik Lindqvist, Sofia Alvarez\nDOI: 10.1056/NEJMoa20260891\nAbstract\nPreclinical enzymatic assays showed that SXR-412 achieved EGFR-L858R IC50 of 14.2 nM with plasma elimination half-life of 6.8 h in healthy volunteers at an oral dose of 2.5 mg/kg [Smith et al., 2023]. Renal cohort mean eGFR averaged 78.5 mL/min across mildly impaired subjects [FDA, 2022].\n1 Biochemical Potency and In Vitro Binding\nIn recombinant kinase inhibition panels, SXR-412 maintained an assay volume of 50.0 µL at physiological temperature of 37.0 °C, while off-target HER2 IC50 measured 185.0 nM [Zhang et al., 2024]. Protocol milestones in Phase 2B completed the 1st titration using H2O vehicle controls during the 2024 cohort enrollment. Dose-response occupancy follows the Hill model in Eq. (1):\nE = \\fracEmax CIC₅₀ + C (1)\n2 Clinical Pharmacokinetics Across Renal Cohorts\nTable 1 summarizes steady-state exposure parameters across renal function strata [Jones and Lee, 2021].\nTable 1: Pharmacokinetic and renal clearance parameters across clinical cohorts.\nCohort Dose (mg/kg) Half-Life (h) eGFR (mL/min) Cmax (nM)\nHealthy-Control 2.5 6.8 94.2 412.0\nMild-Renal 2.5 9.4 78.5 485.0\nModerate-Renal 1.5 13.1 46.0 390.0\nReferences\n[Smith et al., 2023] J. Smith et al., Selective kinase blockade in solid tumors, J. Med. Chem. 66, 4120 (2023).\n[FDA, 2022] FDA Guidance for Industry: Pharmacokinetics in Patients with Impaired Renal Function (2022).\n[Zhang et al., 2024] L. Zhang et al., Allosteric EGFR selectivity profiling, Nat. Chem. Biol. 20, 211 (2024).\n[Jones and Lee, 2021] R. Jones and K. Lee, Clinical renal dosing models, Clin. Pharmacol. Ther. 110, 902 (2021).",
+  "reference_markdown": "# Pharmacokinetic Profiling and Renal Clearance of Selective Kinase Inhibitor SXR-412\n\nPriya Nair, Henrik Lindqvist, Sofia Alvarez\n\nDOI: 10.1056/NEJMoa20260891\n\nAbstract\n\nPreclinical enzymatic assays showed that SXR-412 achieved EGFR-L858R IC50 of 14.2 nM with plasma elimination half-life of 6.8 h in healthy volunteers at an oral dose of 2.5 mg/kg [Smith et al., 2023]. Renal cohort mean eGFR averaged 78.5 mL/min across mildly impaired subjects [FDA, 2022].\n\n## 1 Biochemical Potency and In Vitro Binding\n\nIn recombinant kinase inhibition panels, SXR-412 maintained an assay volume of 50.0 µL at physiological temperature of 37.0 °C, while off-target HER2 IC50 measured 185.0 nM [Zhang et al., 2024]. Protocol milestones in Phase 2B completed the 1st titration using H2O vehicle controls during the 2024 cohort enrollment. Dose-response occupancy follows the Hill model in Eq. (1):\n\n$$\nE = \\frac{E_{\\max} C}{\\mathrm{IC}_{50} + C}\n$$ (1)\n\n## 2 Clinical Pharmacokinetics Across Renal Cohorts\n\nTable 1 summarizes steady-state exposure parameters across renal function strata [Jones and Lee, 2021].\n\n**Table 1: Pharmacokinetic and renal clearance parameters across clinical cohorts.**\n\n| Cohort | Dose (mg/kg) | Half-Life (h) | eGFR (mL/min) | Cmax (nM) |\n| --- | --- | --- | --- | --- |\n| Healthy-Control | 2.5 | 6.8 | 94.2 | 412.0 |\n| Mild-Renal | 2.5 | 9.4 | 78.5 | 485.0 |\n| Moderate-Renal | 1.5 | 13.1 | 46.0 | 390.0 |\n\n## References\n\n[Smith et al., 2023] J. Smith et al., Selective kinase blockade in solid tumors, J. Med. Chem. 66, 4120 (2023).\n\n[FDA, 2022] FDA Guidance for Industry: Pharmacokinetics in Patients with Impaired Renal Function (2022).\n\n[Zhang et al., 2024] L. Zhang et al., Allosteric EGFR selectivity profiling, Nat. Chem. Biol. 20, 211 (2024).\n\n[Jones and Lee, 2021] R. Jones and K. Lee, Clinical renal dosing models, Clin. Pharmacol. Ther. 110, 902 (2021).\n",
+  "ordered_anchors": [
+    "Pharmacokinetic Profiling and Renal Clearance of Selective Kinase Inhibitor SXR-412",
+    "Preclinical enzymatic assays showed that",
+    "1 Biochemical Potency and In Vitro Binding",
+    "In recombinant kinase inhibition panels,",
+    "2 Clinical Pharmacokinetics Across Renal Cohorts",
+    "Table 1 summarizes steady-state exposure",
+    "Healthy-Control",
+    "References"
+  ],
+  "headings": [
+    [
+      1,
+      "Pharmacokinetic Profiling and Renal Clearance of Selective Kinase Inhibitor SXR-412"
+    ],
+    [
+      2,
+      "1 Biochemical Potency and In Vitro Binding"
+    ],
+    [
+      2,
+      "2 Clinical Pharmacokinetics Across Renal Cohorts"
+    ],
+    [
+      2,
+      "References"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Cohort",
+        "Dose (mg/kg)",
+        "Half-Life (h)",
+        "eGFR (mL/min)",
+        "Cmax (nM)"
+      ],
+      [
+        "Healthy-Control",
+        "2.5",
+        "6.8",
+        "94.2",
+        "412.0"
+      ],
+      [
+        "Mild-Renal",
+        "2.5",
+        "9.4",
+        "78.5",
+        "485.0"
+      ],
+      [
+        "Moderate-Renal",
+        "1.5",
+        "13.1",
+        "46.0",
+        "390.0"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Pharmacokinetic and renal clearance parameters across clinical cohorts."
+  ],
+  "si_quantities": [
+    {
+      "value": 14.2,
+      "unit": "nM"
+    },
+    {
+      "value": 6.8,
+      "unit": "h"
+    },
+    {
+      "value": 2.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 78.5,
+      "unit": "mL/min"
+    },
+    {
+      "value": 50.0,
+      "unit": "µL"
+    },
+    {
+      "value": 37.0,
+      "unit": "°C"
+    },
+    {
+      "value": 185.0,
+      "unit": "nM"
+    },
+    {
+      "value": 2.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 6.8,
+      "unit": "h"
+    },
+    {
+      "value": 94.2,
+      "unit": "mL/min"
+    },
+    {
+      "value": 412.0,
+      "unit": "nM"
+    },
+    {
+      "value": 2.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 9.4,
+      "unit": "h"
+    },
+    {
+      "value": 78.5,
+      "unit": "mL/min"
+    },
+    {
+      "value": 485.0,
+      "unit": "nM"
+    },
+    {
+      "value": 1.5,
+      "unit": "mg/kg"
+    },
+    {
+      "value": 13.1,
+      "unit": "h"
+    },
+    {
+      "value": 46.0,
+      "unit": "mL/min"
+    },
+    {
+      "value": 390.0,
+      "unit": "nM"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "SXR-412 EGFR-L858R",
+      "property_name": "IC50",
+      "value": 14.2,
+      "unit": "nM",
+      "source": "prose"
+    },
+    {
+      "entity": "plasma",
+      "property_name": "elimination half-life",
+      "value": 6.8,
+      "unit": "h",
+      "source": "prose"
+    },
+    {
+      "entity": "SXR-412",
+      "property_name": "dose",
+      "value": 2.5,
+      "unit": "mg/kg",
+      "source": "prose"
+    },
+    {
+      "entity": "Renal cohort",
+      "property_name": "eGFR",
+      "value": 78.5,
+      "unit": "mL/min",
+      "source": "prose"
+    },
+    {
+      "entity": "SXR-412",
+      "property_name": "assay volume",
+      "value": 50.0,
+      "unit": "µL",
+      "source": "prose"
+    },
+    {
+      "entity": "SXR-412",
+      "property_name": "temperature",
+      "value": 37.0,
+      "unit": "°C",
+      "source": "prose"
+    },
+    {
+      "entity": "off-target HER2",
+      "property_name": "IC50",
+      "value": 185.0,
+      "unit": "nM",
+      "source": "prose"
+    },
+    {
+      "entity": "Healthy-Control",
+      "property_name": "Dose",
+      "value": 2.5,
+      "unit": "mg/kg",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Healthy-Control",
+      "property_name": "Half-Life",
+      "value": 6.8,
+      "unit": "h",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Healthy-Control",
+      "property_name": "eGFR",
+      "value": 94.2,
+      "unit": "mL/min",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Healthy-Control",
+      "property_name": "Cmax",
+      "value": 412.0,
+      "unit": "nM",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Mild-Renal",
+      "property_name": "Dose",
+      "value": 2.5,
+      "unit": "mg/kg",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Mild-Renal",
+      "property_name": "Half-Life",
+      "value": 9.4,
+      "unit": "h",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Mild-Renal",
+      "property_name": "eGFR",
+      "value": 78.5,
+      "unit": "mL/min",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Mild-Renal",
+      "property_name": "Cmax",
+      "value": 485.0,
+      "unit": "nM",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Moderate-Renal",
+      "property_name": "Dose",
+      "value": 1.5,
+      "unit": "mg/kg",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Moderate-Renal",
+      "property_name": "Half-Life",
+      "value": 13.1,
+      "unit": "h",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Moderate-Renal",
+      "property_name": "eGFR",
+      "value": 46.0,
+      "unit": "mL/min",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "Moderate-Renal",
+      "property_name": "Cmax",
+      "value": 390.0,
+      "unit": "nM",
+      "source": "table_header_inherited"
+    }
+  ],
+  "citations": [
+    "[Smith et al., 2023]",
+    "[FDA, 2022]",
+    "[Zhang et al., 2024]",
+    "[Jones and Lee, 2021]"
+  ],
+  "citation_links": [
+    {
+      "marker": "[Smith et al., 2023]",
+      "target_ref_id": "smith2023"
+    },
+    {
+      "marker": "[FDA, 2022]",
+      "target_ref_id": "fda2022"
+    },
+    {
+      "marker": "[Zhang et al., 2024]",
+      "target_ref_id": "zhang2024"
+    },
+    {
+      "marker": "[Jones and Lee, 2021]",
+      "target_ref_id": "jones2021"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "smith2023",
+      "marker": "[Smith et al., 2023]",
+      "raw": "J. Smith et al., Selective kinase blockade in solid tumors, J. Med. Chem. 66, 4120 (2023).",
+      "year": 2023,
+      "doi": null
+    },
+    {
+      "ref_id": "fda2022",
+      "marker": "[FDA, 2022]",
+      "raw": "FDA Guidance for Industry: Pharmacokinetics in Patients with Impaired Renal Function (2022).",
+      "year": 2022,
+      "doi": null
+    },
+    {
+      "ref_id": "zhang2024",
+      "marker": "[Zhang et al., 2024]",
+      "raw": "L. Zhang et al., Allosteric EGFR selectivity profiling, Nat. Chem. Biol. 20, 211 (2024).",
+      "year": 2024,
+      "doi": null
+    },
+    {
+      "ref_id": "jones2021",
+      "marker": "[Jones and Lee, 2021]",
+      "raw": "R. Jones and K. Lee, Clinical renal dosing models, Clin. Pharmacol. Ther. 110, 902 (2021).",
+      "year": 2021,
+      "doi": null
+    }
+  ],
+  "negative_controls": [
+    "Phase 2B",
+    "1st",
+    "H2O",
+    "2024"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}

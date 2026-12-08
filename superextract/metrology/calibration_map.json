@@ -1,0 +1,29 @@
+{
+  "fitted_at": "2026-11-27T22:06:53",
+  "n_pairs": 270,
+  "raw_accuracy": 0.837,
+  "raw_mean_confidence": 0.5778,
+  "sources": [
+    "results/apex_v7_rows_harvest (inspected v7, apex)",
+    "results/claims_apex_pairs_20261127 (claims_gold_v1)"
+  ],
+  "n_bins": 20,
+  "knots": [
+    [
+      0.0,
+      0.8111
+    ],
+    [
+      0.5043,
+      0.8111
+    ],
+    [
+      0.9586,
+      0.8545
+    ],
+    [
+      1.0,
+      0.8545
+    ]
+  ]
+}

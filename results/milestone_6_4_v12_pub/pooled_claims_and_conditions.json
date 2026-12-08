@@ -1,0 +1,116 @@
+{
+  "pooled_unseen_claims": {
+    "all_22_unseen": {
+      "n_papers": 22,
+      "total_gold": 1114,
+      "base_correct": 372,
+      "base_emitted": 1134,
+      "base_retained": 1134,
+      "rev_correct": 434,
+      "rev_emitted": 1134,
+      "rev_retained": 656,
+      "rev_abstained": 478,
+      "base_precision_pct": 32.8,
+      "rev_precision_pct": 66.2,
+      "precision_lift_pp": 33.4,
+      "precision_lift_ci95_pp": [
+        0.2,
+        54.3
+      ],
+      "non_abstention_pct": 57.8,
+      "base_recall_pct": 33.4,
+      "rev_recall_pct": 39.0,
+      "base_pooled_f1": 0.331,
+      "rev_pooled_f1": 0.3861,
+      "pooled_f1_ci95": [
+        -0.0962,
+        0.1517
+      ],
+      "base_macro_f1": 0.5286,
+      "rev_macro_f1": 0.4784,
+      "macro_f1_diff_ci95": [
+        -0.2045,
+        0.0873
+      ],
+      "macro_f1_wilcoxon_p": 0.833434,
+      "macro_f1_wtl": "5/14/3",
+      "paper_prec_wilcoxon_p_retained_papers": 0.554113,
+      "paper_prec_wtl_retained_papers": "5/10/2"
+    },
+    "loo_21_without_PMC13566085": {
+      "n_papers": 21,
+      "total_gold": 954,
+      "base_correct": 372,
+      "base_emitted": 974,
+      "base_retained": 974,
+      "rev_correct": 434,
+      "rev_emitted": 974,
+      "rev_retained": 656,
+      "rev_abstained": 318,
+      "base_precision_pct": 38.2,
+      "rev_precision_pct": 66.2,
+      "precision_lift_pp": 28.0,
+      "precision_lift_ci95_pp": [
+        -6.6,
+        49.8
+      ],
+      "non_abstention_pct": 67.4,
+      "base_recall_pct": 39.0,
+      "rev_recall_pct": 45.5,
+      "base_pooled_f1": 0.3859,
+      "rev_pooled_f1": 0.4502,
+      "pooled_f1_ci95": [
+        -0.1236,
+        0.1678
+      ],
+      "base_macro_f1": 0.5538,
+      "rev_macro_f1": 0.5012,
+      "macro_f1_diff_ci95": [
+        -0.2209,
+        0.0923
+      ],
+      "macro_f1_wilcoxon_p": 0.833434,
+      "macro_f1_wtl": "5/13/3",
+      "paper_prec_wilcoxon_p_retained_papers": 0.554113,
+      "paper_prec_wtl_retained_papers": "5/10/2"
+    }
+  },
+  "positive_condition_binding": {
+    "dev_claims_v9": {
+      "gold_total": 162,
+      "gold_with_conditions": 77,
+      "arms": {
+        "binder_off": {
+          "papers_with_pos_cond": 4,
+          "correct": 0,
+          "gold_with_conditions": 77,
+          "condition_claim_recall_pct": 0.0
+        },
+        "binder_on": {
+          "papers_with_pos_cond": 4,
+          "correct": 71,
+          "gold_with_conditions": 77,
+          "condition_claim_recall_pct": 92.2
+        }
+      }
+    },
+    "diag_cohort_a_v10": {
+      "gold_total": 151,
+      "gold_with_conditions": 56,
+      "arms": {
+        "revised_arm": {
+          "papers_with_pos_cond": 3,
+          "correct": 28,
+          "gold_with_conditions": 56,
+          "condition_claim_recall_pct": 50.0
+        },
+        "prior_arm": {
+          "papers_with_pos_cond": 3,
+          "correct": 0,
+          "gold_with_conditions": 56,
+          "condition_claim_recall_pct": 0.0
+        }
+      }
+    }
+  }
+}

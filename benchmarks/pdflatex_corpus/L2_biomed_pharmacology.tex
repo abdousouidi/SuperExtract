@@ -1,0 +1,61 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,multirow,siunitx}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\negctrl}[1]{#1}
+\newcommand{\docdoi}[1]{\par\noindent\textbf{DOI:} \href{https://doi.org/#1}{#1}\par}
+
+\title{Pharmacokinetic Profiling and Renal Clearance of Selective Kinase Inhibitor SXR-412}
+\author{Priya Nair \and Henrik Lindqvist \and Sofia Alvarez}
+\date{March 2026}
+
+\begin{document}
+\maketitle
+\docdoi{10.1056/NEJMoa20260891}
+
+\begin{abstract}
+Preclinical enzymatic assays showed that SXR-412 achieved EGFR-L858R IC50 of \qty{14.2}{nM}
+with plasma elimination half-life of \qty{6.8}{h} in healthy volunteers at an oral dose
+of \qty{2.5}{mg.kg^{-1}}~\cite{smith2023}. Renal cohort mean eGFR averaged \qty{78.5}{mL.min^{-1}}
+across mildly impaired subjects~\cite{fda2022}.
+\end{abstract}
+
+\section{Biochemical Potency and In Vitro Binding}
+In recombinant kinase inhibition panels, SXR-412 maintained an assay volume of
+\qty{50.0}{\micro\litre} at physiological temperature of \qty{37.0}{\celsius}, while
+off-target HER2 IC50 measured \qty{185.0}{nM}~\cite{zhang2024}.
+Protocol milestones in \negctrl{Phase 2B} completed the \negctrl{1st} titration using
+\negctrl{H2O} vehicle controls during the \negctrl{2024} cohort enrollment.
+Dose-response occupancy follows the Hill model in Eq.~\eqref{eq:hill}:
+\begin{equation}
+E = \frac{E_{\max} C}{\mathrm{IC}_{50} + C}
+\label{eq:hill}
+\end{equation}
+
+\section{Clinical Pharmacokinetics Across Renal Cohorts}
+Table~\ref{tab:pk} summarizes steady-state exposure parameters across renal function strata~\cite{jones2021}.
+
+\begin{table}[htbp]
+\centering
+\caption{Pharmacokinetic and renal clearance parameters across clinical cohorts.}
+\label{tab:pk}
+\begin{tabular}{lcccc}
+\toprule
+Cohort & Dose (\unit{mg.kg^{-1}}) & Half-Life (\unit{h}) & eGFR (\unit{mL.min^{-1}}) & $C_{\max}$ (\unit{nM}) \\
+\midrule
+Healthy-Control & 2.5 & 6.8 & 94.2 & 412.0 \\
+Mild-Renal & 2.5 & 9.4 & 78.5 & 485.0 \\
+Moderate-Renal & 1.5 & 13.1 & 46.0 & 390.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem[Smith et al., 2023]{smith2023} J. Smith et al., Selective kinase blockade in solid tumors, \emph{J. Med. Chem.} 66, 4120 (2023).
+\bibitem[FDA, 2022]{fda2022} FDA Guidance for Industry: Pharmacokinetics in Patients with Impaired Renal Function (2022).
+\bibitem[Zhang et al., 2024]{zhang2024} L. Zhang et al., Allosteric EGFR selectivity profiling, \emph{Nat. Chem. Biol.} 20, 211 (2024).
+\bibitem[Jones and Lee, 2021]{jones2021} R. Jones and K. Lee, Clinical renal dosing models, \emph{Clin. Pharmacol. Ther.} 110, 902 (2021).
+\end{thebibliography}
+\end{document}

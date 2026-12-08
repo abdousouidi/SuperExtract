@@ -1,0 +1,249 @@
+{
+  "protocol": "Persistent single-process warm daemon across 27 frozen Pub-Eval PDFs; matched JSON-only serialization; offline mode; single run per arm.",
+  "apex_warm": {
+    "system": "superextract_apex_warm",
+    "init_s": 0.0,
+    "total_warm_s": 157.6682,
+    "median_s": 4.383,
+    "mean_s": 5.8396,
+    "p95_s": 14.034,
+    "peak_rss_mib": 358.33,
+    "n_papers": 27,
+    "per_paper": {
+      "PMC13353970": {
+        "elapsed_s": 4.0379,
+        "json_bytes": 360518
+      },
+      "PMC13805448": {
+        "elapsed_s": 14.034,
+        "json_bytes": 1135454
+      },
+      "PMC13734464": {
+        "elapsed_s": 3.6905,
+        "json_bytes": 287208
+      },
+      "PMC13225346": {
+        "elapsed_s": 3.0583,
+        "json_bytes": 286464
+      },
+      "PMC13660891": {
+        "elapsed_s": 3.7347,
+        "json_bytes": 285072
+      },
+      "PMC13194378": {
+        "elapsed_s": 9.844,
+        "json_bytes": 1294671
+      },
+      "PMC13473166": {
+        "elapsed_s": 7.5725,
+        "json_bytes": 647651
+      },
+      "PMC13696513": {
+        "elapsed_s": 3.1875,
+        "json_bytes": 256817
+      },
+      "PMC13481377": {
+        "elapsed_s": 4.919,
+        "json_bytes": 476940
+      },
+      "PMC13791401": {
+        "elapsed_s": 3.8642,
+        "json_bytes": 427445
+      },
+      "PMC13667230": {
+        "elapsed_s": 4.6705,
+        "json_bytes": 475064
+      },
+      "PMC13566085": {
+        "elapsed_s": 28.2698,
+        "json_bytes": 712183
+      },
+      "PMC13764777": {
+        "elapsed_s": 4.634,
+        "json_bytes": 756522
+      },
+      "PMC13610928": {
+        "elapsed_s": 4.1156,
+        "json_bytes": 589340
+      },
+      "PMC13806508": {
+        "elapsed_s": 3.2142,
+        "json_bytes": 480578
+      },
+      "PMC12996481": {
+        "elapsed_s": 6.2183,
+        "json_bytes": 630279
+      },
+      "PMC13530181": {
+        "elapsed_s": 4.383,
+        "json_bytes": 366231
+      },
+      "PMC13618352": {
+        "elapsed_s": 3.4247,
+        "json_bytes": 663429
+      },
+      "PMC13273936": {
+        "elapsed_s": 6.7973,
+        "json_bytes": 576578
+      },
+      "PMC13159266": {
+        "elapsed_s": 5.243,
+        "json_bytes": 802798
+      },
+      "PMC13813550": {
+        "elapsed_s": 5.5606,
+        "json_bytes": 584513
+      },
+      "PMC13360009": {
+        "elapsed_s": 1.7177,
+        "json_bytes": 229082
+      },
+      "PMC13330126": {
+        "elapsed_s": 3.6704,
+        "json_bytes": 428761
+      },
+      "PMC13378248": {
+        "elapsed_s": 3.071,
+        "json_bytes": 286341
+      },
+      "PMC13648070": {
+        "elapsed_s": 5.0879,
+        "json_bytes": 430762
+      },
+      "PMC13036418": {
+        "elapsed_s": 3.8573,
+        "json_bytes": 484655
+      },
+      "PMC13559541": {
+        "elapsed_s": 5.7904,
+        "json_bytes": 648145
+      }
+    }
+  },
+  "docling_warm": {
+    "system": "docling_2.152.0_warm",
+    "init_s": 4.6494,
+    "total_warm_s": 435.7108,
+    "median_s": 15.2597,
+    "mean_s": 16.1374,
+    "p95_s": 33.5356,
+    "peak_rss_mib": 800.16,
+    "n_papers": 27,
+    "accelerator_setting": "auto",
+    "per_paper": {
+      "PMC13353970": {
+        "elapsed_s": 12.1112,
+        "json_bytes": 263478
+      },
+      "PMC13805448": {
+        "elapsed_s": 44.4655,
+        "json_bytes": 797643
+      },
+      "PMC13734464": {
+        "elapsed_s": 7.6169,
+        "json_bytes": 286651
+      },
+      "PMC13225346": {
+        "elapsed_s": 10.677,
+        "json_bytes": 238851
+      },
+      "PMC13660891": {
+        "elapsed_s": 19.0144,
+        "json_bytes": 350143
+      },
+      "PMC13194378": {
+        "elapsed_s": 33.5356,
+        "json_bytes": 1093165
+      },
+      "PMC13473166": {
+        "elapsed_s": 21.1866,
+        "json_bytes": 697388
+      },
+      "PMC13696513": {
+        "elapsed_s": 6.986,
+        "json_bytes": 178963
+      },
+      "PMC13481377": {
+        "elapsed_s": 17.4452,
+        "json_bytes": 425281
+      },
+      "PMC13791401": {
+        "elapsed_s": 9.4033,
+        "json_bytes": 311907
+      },
+      "PMC13667230": {
+        "elapsed_s": 10.615,
+        "json_bytes": 292067
+      },
+      "PMC13566085": {
+        "elapsed_s": 16.4958,
+        "json_bytes": 416664
+      },
+      "PMC13764777": {
+        "elapsed_s": 13.4882,
+        "json_bytes": 449653
+      },
+      "PMC13610928": {
+        "elapsed_s": 17.6,
+        "json_bytes": 556896
+      },
+      "PMC13806508": {
+        "elapsed_s": 11.3662,
+        "json_bytes": 202202
+      },
+      "PMC12996481": {
+        "elapsed_s": 28.1594,
+        "json_bytes": 643598
+      },
+      "PMC13530181": {
+        "elapsed_s": 27.6895,
+        "json_bytes": 299388
+      },
+      "PMC13618352": {
+        "elapsed_s": 22.8016,
+        "json_bytes": 420897
+      },
+      "PMC13273936": {
+        "elapsed_s": 13.7312,
+        "json_bytes": 350443
+      },
+      "PMC13159266": {
+        "elapsed_s": 15.9846,
+        "json_bytes": 447375
+      },
+      "PMC13813550": {
+        "elapsed_s": 15.5832,
+        "json_bytes": 406957
+      },
+      "PMC13360009": {
+        "elapsed_s": 6.8622,
+        "json_bytes": 150537
+      },
+      "PMC13330126": {
+        "elapsed_s": 7.2784,
+        "json_bytes": 189733
+      },
+      "PMC13378248": {
+        "elapsed_s": 4.3543,
+        "json_bytes": 192264
+      },
+      "PMC13648070": {
+        "elapsed_s": 8.3076,
+        "json_bytes": 308370
+      },
+      "PMC13036418": {
+        "elapsed_s": 15.2597,
+        "json_bytes": 201619
+      },
+      "PMC13559541": {
+        "elapsed_s": 17.6921,
+        "json_bytes": 559693
+      }
+    }
+  },
+  "ratios": {
+    "rss_docling_over_apex": 2.23,
+    "warm_time_docling_over_apex": 2.76,
+    "warm_p95_docling_over_apex": 2.39
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "doc_id": "06_figures_rgb_cmyk",
+  "pdf": "06_figures_rgb_cmyk.pdf",
+  "pages": 2,
+  "reference_text": "Multi-Modal Optical and CMYK Imaging Figures\n1. Transmission Spectrum Figure\nFigure 1 displays an embedded RGB bar chart sampled at 550 nm center wavelength.\n2. Print-Space CMYK Density Figure\nFigure 2 embeds a 4-channel CMYK JPEG target calibrated for 200 Pa ink transfer.",
+  "ordered_anchors": [
+    "Multi-Modal Optical and CMYK Imaging Figures",
+    "1. Transmission Spectrum Figure",
+    "550 nm center wavelength",
+    "2. Print-Space CMYK Density Figure",
+    "4-channel CMYK JPEG"
+  ],
+  "headings": [
+    [
+      1,
+      "Multi-Modal Optical and CMYK Imaging Figures"
+    ],
+    [
+      2,
+      "1. Transmission Spectrum Figure"
+    ],
+    [
+      2,
+      "2. Print-Space CMYK Density Figure"
+    ]
+  ],
+  "tables": [],
+  "si_quantities": [
+    {
+      "value": 550.0,
+      "unit": "nm"
+    },
+    {
+      "value": 200.0,
+      "unit": "Pa"
+    }
+  ],
+  "negative_controls": [],
+  "expected_headers_footers": [],
+  "scanned_pages": [],
+  "expected_shared_logo_xref": 5
+}

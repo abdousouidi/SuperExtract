@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention"
+message: "If you use SuperExtract in your research, please cite both the software release and the accompanying IJDAR manuscript."
+type: software
+authors:
+  - family-names: "Souidi"
+    given-names: "Mohamed Abdou"
+    email: "mohamedabdou.souidi@univ-saida.dz"
+    orcid: "https://orcid.org/0000-0002-7034-9115"
+    affiliation: "Faculty of Mathematics, Computer Science and Telecommunications, University of Saida Dr. Moulay Tahar, Saida 20000, Algeria"
+version: "1.1.0"
+date-released: "2026-12-08"
+license: "MIT"
+repository-code: "https://github.com/abdousouidi/SuperExtract"
+url: "https://github.com/abdousouidi/SuperExtract"
+keywords:
+  - "scientific document analysis"
+  - "table structure recognition"
+  - "measurement auditing"
+  - "unit normalization"
+  - "selective abstention"
+  - "PDF extraction"
+  - "metrology"
+preferred-citation:
+  type: article
+  title: "SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention"
+  authors:
+    - family-names: "Souidi"
+      given-names: "Mohamed Abdou"
+      orcid: "https://orcid.org/0000-0002-7034-9115"
+      affiliation: "Faculty of Mathematics, Computer Science and Telecommunications, University of Saida Dr. Moulay Tahar, Saida 20000, Algeria"
+  journal: "International Journal on Document Analysis and Recognition (IJDAR)"
+  year: 2026
+  notes: "Manuscript under review; accompanying software and reproduction archive."

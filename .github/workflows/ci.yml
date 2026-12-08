@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "${{ matrix.python-version }}"
+      - name: Install Tesseract OCR
+        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+      - name: Install SuperExtract
+        run: pip install -e ".[dev]"
+      - name: Run portable unit & integration tests
+        run: python -m pytest tests -q
+      - name: Run example scripts
+        run: |
+          python examples/basic.py
+          python examples/cmap_repair_demo.py
+      - name: CLI smoke test (L1 booktabs & C1 CMap repair)
+        run: |
+          superextract extract benchmarks/pdflatex_corpus/L1_physics_thermal_twocol.pdf --apex --format json -o /tmp/l1.json
+          superextract extract benchmarks/cmap_corpus/C1_cmap_sign_flip.pdf --cmap-decrypt --verify-numbers auto --format json -o /tmp/c1.json
+          python -c "import json; d = json.load(open('/tmp/c1.json')); assert any('-42.8' in str(m.get('canonical')) for m in d['measurements']), d['measurements']"
+      - name: Verify cryptographic freeze seal (superextract/)
+        run: |
+          python -c "
+          import json, hashlib, pathlib
+          freeze = json.load(open('results/milestone_6_4_v12_pub/freeze.json'))
+          root = pathlib.Path('superextract')
+          cur = {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*.py')}
+          assert cur == freeze['m6_4'], 'superextract/ seal mismatch'
+          print(f'Verified {len(cur)} superextract/*.py files against freeze.json')
+          "

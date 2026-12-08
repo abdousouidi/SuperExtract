@@ -1,0 +1,344 @@
+{
+  "doc_id": "L3_electrochem_batteries",
+  "pdf": "L3_electrochem_batteries.pdf",
+  "tex": "L3_electrochem_batteries.tex",
+  "pages": 1,
+  "title": "High-Rate Cathode Interphase Kinetics in Nickel-Rich Layered Oxides",
+  "authors": [
+    "Kenji Takahashi",
+    "Laura Okafor"
+  ],
+  "abstract": "Single-crystal NMC-811 electrodes exhibited discharge capacity of 214.5 mAh/g at applied current density of 1.5 mA/cm² and pseudocapacitance of 340.0 F/g under cyclic sweep scan rate of 20.0 mV/s [1, 2].",
+  "doi": "10.1021/jacs.2026.04192",
+  "reference_text": "High-Rate Cathode Interphase Kinetics in Nickel-Rich Layered Oxides\nKenji Takahashi, Laura Okafor\nDOI: 10.1021/jacs.2026.04192\nAbstract\nSingle-crystal NMC-811 electrodes exhibited discharge capacity of 214.5 mAh/g at applied current density of 1.5 mA/cm² and pseudocapacitance of 340.0 F/g under cyclic sweep scan rate of 20.0 mV/s [1, 2].\n1 Cyclic Voltammetry and Diffusion Kinetics\nHalf-cells operated up to an upper cutoff potential of 4.35 V while electrolyte ionic conductivity stabilized at 12.4 mS [3]. Diagnostic logs in Section 3B verified the 1st formation cycle without residual Li2O surface film artifacts. Peak diffusive current obeys the Randles-Sevcik relation in Eq. (1):\nip = k n³/² A C D¹/² \\nu¹/² (1)\n2 Cathode Rate-Capability Benchmark\nTable 1 compares rate retention and interfacial capacitance across four cathode chemistries [4].\nTable 1: Merged-header electrochemical performance across layered and olivine cathodes.\nCathode Specific Capacity (mAh/g) 0.5 mA/cm² Specific Capacity (mAh/g) 5.0 mA/cm² Capacitance (F/g)\nNMC-811 214.5 172.0 340.0\nNCA-80 204.2 158.4 312.5\nLFP-C 162.0 144.8 285.0\nLCO-Ref 155.4 112.0 195.0\nReferences\n[1] J. B. Goodenough and K. S. Park, The Li-ion rechargeable battery, J. Am. Chem. Soc. 135, 1167 (2013).\n[2] A. Manthiram, A reflection on lithium-ion battery cathode chemistry, Nat. Commun. 11, 1550 (2020).\n[3] J. M. Tarascon, Key challenges in battery interfaces, Joule 3, 2581 (2019).\n[4] M. Armand et al., Lithium-ion batteries: current state and future, J. Power Sources 479, 228708 (2020).",
+  "reference_markdown": "# High-Rate Cathode Interphase Kinetics in Nickel-Rich Layered Oxides\n\nKenji Takahashi, Laura Okafor\n\nDOI: 10.1021/jacs.2026.04192\n\nAbstract\n\nSingle-crystal NMC-811 electrodes exhibited discharge capacity of 214.5 mAh/g at applied current density of 1.5 mA/cm² and pseudocapacitance of 340.0 F/g under cyclic sweep scan rate of 20.0 mV/s [1, 2].\n\n## 1 Cyclic Voltammetry and Diffusion Kinetics\n\nHalf-cells operated up to an upper cutoff potential of 4.35 V while electrolyte ionic conductivity stabilized at 12.4 mS [3]. Diagnostic logs in Section 3B verified the 1st formation cycle without residual Li2O surface film artifacts. Peak diffusive current obeys the Randles-Sevcik relation in Eq. (1):\n\n$$\ni_p = k n^{3/2} A C D^{1/2} \\nu^{1/2}\n$$ (1)\n\n## 2 Cathode Rate-Capability Benchmark\n\nTable 1 compares rate retention and interfacial capacitance across four cathode chemistries [4].\n\n**Table 1: Merged-header electrochemical performance across layered and olivine cathodes.**\n\n| Cathode | Specific Capacity (mAh/g) 0.5 mA/cm² | Specific Capacity (mAh/g) 5.0 mA/cm² | Capacitance (F/g) |\n| --- | --- | --- | --- |\n| NMC-811 | 214.5 | 172.0 | 340.0 |\n| NCA-80 | 204.2 | 158.4 | 312.5 |\n| LFP-C | 162.0 | 144.8 | 285.0 |\n| LCO-Ref | 155.4 | 112.0 | 195.0 |\n\n## References\n\n[1] J. B. Goodenough and K. S. Park, The Li-ion rechargeable battery, J. Am. Chem. Soc. 135, 1167 (2013).\n\n[2] A. Manthiram, A reflection on lithium-ion battery cathode chemistry, Nat. Commun. 11, 1550 (2020).\n\n[3] J. M. Tarascon, Key challenges in battery interfaces, Joule 3, 2581 (2019).\n\n[4] M. Armand et al., Lithium-ion batteries: current state and future, J. Power Sources 479, 228708 (2020).\n",
+  "ordered_anchors": [
+    "High-Rate Cathode Interphase Kinetics in Nickel-Rich Layered Oxides",
+    "Single-crystal NMC-811 electrodes exhibited discharge",
+    "1 Cyclic Voltammetry and Diffusion Kinetics",
+    "Half-cells operated up to an",
+    "2 Cathode Rate-Capability Benchmark",
+    "Table 1 compares rate retention",
+    "NMC-811",
+    "References"
+  ],
+  "headings": [
+    [
+      1,
+      "High-Rate Cathode Interphase Kinetics in Nickel-Rich Layered Oxides"
+    ],
+    [
+      2,
+      "1 Cyclic Voltammetry and Diffusion Kinetics"
+    ],
+    [
+      2,
+      "2 Cathode Rate-Capability Benchmark"
+    ],
+    [
+      2,
+      "References"
+    ]
+  ],
+  "tables": [
+    [
+      [
+        "Cathode",
+        "Specific Capacity (mAh/g) 0.5 mA/cm²",
+        "Specific Capacity (mAh/g) 5.0 mA/cm²",
+        "Capacitance (F/g)"
+      ],
+      [
+        "NMC-811",
+        "214.5",
+        "172.0",
+        "340.0"
+      ],
+      [
+        "NCA-80",
+        "204.2",
+        "158.4",
+        "312.5"
+      ],
+      [
+        "LFP-C",
+        "162.0",
+        "144.8",
+        "285.0"
+      ],
+      [
+        "LCO-Ref",
+        "155.4",
+        "112.0",
+        "195.0"
+      ]
+    ]
+  ],
+  "captions": [
+    "Table 1: Merged-header electrochemical performance across layered and olivine cathodes."
+  ],
+  "si_quantities": [
+    {
+      "value": 214.5,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 1.5,
+      "unit": "mA/cm²"
+    },
+    {
+      "value": 340.0,
+      "unit": "F/g"
+    },
+    {
+      "value": 20.0,
+      "unit": "mV/s"
+    },
+    {
+      "value": 4.35,
+      "unit": "V"
+    },
+    {
+      "value": 12.4,
+      "unit": "mS"
+    },
+    {
+      "value": 214.5,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 172.0,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 340.0,
+      "unit": "F/g"
+    },
+    {
+      "value": 204.2,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 158.4,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 312.5,
+      "unit": "F/g"
+    },
+    {
+      "value": 162.0,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 144.8,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 285.0,
+      "unit": "F/g"
+    },
+    {
+      "value": 155.4,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 112.0,
+      "unit": "mAh/g"
+    },
+    {
+      "value": 195.0,
+      "unit": "F/g"
+    }
+  ],
+  "relational_measurements": [
+    {
+      "entity": "NMC-811",
+      "property_name": "discharge capacity",
+      "value": 214.5,
+      "unit": "mAh/g",
+      "source": "prose"
+    },
+    {
+      "entity": "NMC-811",
+      "property_name": "current density",
+      "value": 1.5,
+      "unit": "mA/cm²",
+      "source": "prose"
+    },
+    {
+      "entity": "NMC-811",
+      "property_name": "pseudocapacitance",
+      "value": 340.0,
+      "unit": "F/g",
+      "source": "prose"
+    },
+    {
+      "entity": "cyclic sweep",
+      "property_name": "scan rate",
+      "value": 20.0,
+      "unit": "mV/s",
+      "source": "prose"
+    },
+    {
+      "entity": "NMC-811",
+      "property_name": "cutoff potential",
+      "value": 4.35,
+      "unit": "V",
+      "source": "prose"
+    },
+    {
+      "entity": "NMC-811",
+      "property_name": "Specific Capacity",
+      "value": 214.5,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "0.5 mA/cm²"
+    },
+    {
+      "entity": "NMC-811",
+      "property_name": "Specific Capacity",
+      "value": 172.0,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "5.0 mA/cm²"
+    },
+    {
+      "entity": "NMC-811",
+      "property_name": "Capacitance",
+      "value": 340.0,
+      "unit": "F/g",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "NCA-80",
+      "property_name": "Specific Capacity",
+      "value": 204.2,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "0.5 mA/cm²"
+    },
+    {
+      "entity": "NCA-80",
+      "property_name": "Specific Capacity",
+      "value": 158.4,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "5.0 mA/cm²"
+    },
+    {
+      "entity": "NCA-80",
+      "property_name": "Capacitance",
+      "value": 312.5,
+      "unit": "F/g",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "LFP-C",
+      "property_name": "Specific Capacity",
+      "value": 162.0,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "0.5 mA/cm²"
+    },
+    {
+      "entity": "LFP-C",
+      "property_name": "Specific Capacity",
+      "value": 144.8,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "5.0 mA/cm²"
+    },
+    {
+      "entity": "LFP-C",
+      "property_name": "Capacitance",
+      "value": 285.0,
+      "unit": "F/g",
+      "source": "table_header_inherited"
+    },
+    {
+      "entity": "LCO-Ref",
+      "property_name": "Specific Capacity",
+      "value": 155.4,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "0.5 mA/cm²"
+    },
+    {
+      "entity": "LCO-Ref",
+      "property_name": "Specific Capacity",
+      "value": 112.0,
+      "unit": "mAh/g",
+      "source": "table_header_inherited",
+      "condition": "5.0 mA/cm²"
+    },
+    {
+      "entity": "LCO-Ref",
+      "property_name": "Capacitance",
+      "value": 195.0,
+      "unit": "F/g",
+      "source": "table_header_inherited"
+    }
+  ],
+  "citations": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+  ],
+  "citation_links": [
+    {
+      "marker": "[1]",
+      "target_ref_id": "goodenough2013"
+    },
+    {
+      "marker": "[2]",
+      "target_ref_id": "manthiram2020"
+    },
+    {
+      "marker": "[3]",
+      "target_ref_id": "tarascon2019"
+    },
+    {
+      "marker": "[4]",
+      "target_ref_id": "armand2020"
+    }
+  ],
+  "references": [
+    {
+      "ref_id": "goodenough2013",
+      "marker": "[1]",
+      "raw": "J. B. Goodenough and K. S. Park, The Li-ion rechargeable battery, J. Am. Chem. Soc. 135, 1167 (2013).",
+      "year": 2013,
+      "doi": null
+    },
+    {
+      "ref_id": "manthiram2020",
+      "marker": "[2]",
+      "raw": "A. Manthiram, A reflection on lithium-ion battery cathode chemistry, Nat. Commun. 11, 1550 (2020).",
+      "year": 2020,
+      "doi": null
+    },
+    {
+      "ref_id": "tarascon2019",
+      "marker": "[3]",
+      "raw": "J. M. Tarascon, Key challenges in battery interfaces, Joule 3, 2581 (2019).",
+      "year": 2019,
+      "doi": null
+    },
+    {
+      "ref_id": "armand2020",
+      "marker": "[4]",
+      "raw": "M. Armand et al., Lithium-ion batteries: current state and future, J. Power Sources 479, 228708 (2020).",
+      "year": 2020,
+      "doi": null
+    }
+  ],
+  "negative_controls": [
+    "Section 3B",
+    "1st",
+    "Li2O"
+  ],
+  "expected_headers_footers": [],
+  "scanned_pages": []
+}
