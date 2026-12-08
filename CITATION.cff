@@ -11,6 +11,7 @@ authors:
 version: "1.1.0"
 date-released: "2026-12-08"
 license: "MIT"
+doi: "10.5281/zenodo.24974137"
 repository-code: "https://github.com/abdousouidi/SuperExtract"
 url: "https://github.com/abdousouidi/SuperExtract"
 keywords:

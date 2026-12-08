@@ -7,7 +7,7 @@
 [![PyMuPDF: AGPL-3.0](https://img.shields.io/badge/PyMuPDF%20Dep-AGPL--3.0-orange.svg)](THIRD_PARTY_LICENSES.md)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![IJDAR 2026](https://img.shields.io/badge/Paper-IJDAR%202026%20(Under%20Review)-2ea44f.svg)](CITATION.cff)
-[![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.XXXXXXX-blue.svg)](.zenodo.json)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24974137.svg)](https://doi.org/10.5281/zenodo.24974137)
 
 > **Accompanying Article:** Mohamed Abdou Souidi, *"SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention,"* submitted to the *International Journal on Document Analysis and Recognition (IJDAR)* (2026).
 
@@ -260,6 +260,6 @@ python benchmarks/benchmark_cmap.py
   title   = {SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention},
   journal = {International Journal on Document Analysis and Recognition (IJDAR)},
   year    = {2026},
-  note    = {Manuscript under review; accompanying software v1.1.0}
+  note    = {Manuscript under review; accompanying software v1.1.0, Zenodo DOI: 10.5281/zenodo.24974137}
 }
 ```
