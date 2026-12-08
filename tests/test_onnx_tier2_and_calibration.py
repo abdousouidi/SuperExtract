@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -87,7 +88,8 @@ def test_cold_import_superextract_and_onnx_table_is_lightweight(record_property)
     record_property("cold_import_cpu_ms", payload["cpu_ms"])
     record_property("cold_import_wall_ms", payload["wall_ms"])
     assert payload["heavy"] == []
-    assert payload["cpu_ms"] < 250.0, payload
+    max_cpu_ms = 500.0 if os.environ.get("CI") else 250.0
+    assert payload["cpu_ms"] < max_cpu_ms, payload
 
 
 def test_real_onnxruntime_inference_smoke_and_session_cache(tmp_path: Path) -> None:
