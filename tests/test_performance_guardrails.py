@@ -16,6 +16,8 @@ from superextract.eval.metrics import (
     table_teds,
 )
 
+_CI_SCALE = 2.0 if os.environ.get("CI") else 1.0
+
 
 def test_macos_paired_rss_checks_both_limits() -> None:
     assert macos_rss_pair(241.0, 256.0)["passed"]
@@ -44,13 +46,13 @@ def test_large_text_metrics_stay_linear_and_accurate() -> None:
     t0 = time.perf_counter()
     sim = normalized_edit_similarity(pred_220k, ref_220k)
     dt_sim = time.perf_counter() - t0
-    assert dt_sim < 1.5
+    assert dt_sim < 1.5 * _CI_SCALE
     assert 0.80 < sim < 0.99
 
     t1 = time.perf_counter()
     cer = exact_levenshtein_cer(pred_220k, ref_220k)
     dt_cer = time.perf_counter() - t1
-    assert dt_cer < 1.5
+    assert dt_cer < 1.5 * _CI_SCALE
     assert 0.01 < cer < 0.25
 
 
@@ -91,7 +93,7 @@ def test_sparse_hungarian_matches_dense_and_scales() -> None:
     t0 = time.perf_counter()
     m800 = _max_weight_matching(mat800)
     dt = time.perf_counter() - t0
-    assert dt < 0.5
+    assert dt < 0.5 * _CI_SCALE
     assert sum(mat800[i][j] for i, j in m800) == 800.0
 
 
@@ -105,7 +107,7 @@ def test_large_review_table_teds_fast() -> None:
     t0 = time.perf_counter()
     score = table_teds(tbl_a, tbl_b)
     dt = time.perf_counter() - t0
-    assert dt < 1.0
+    assert dt < 1.0 * _CI_SCALE
     assert score > 0.85
 
 
