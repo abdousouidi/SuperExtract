@@ -9,6 +9,11 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: "1"
+      OMP_THREAD_LIMIT: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
     strategy:
       fail-fast: false
       matrix:
@@ -23,8 +28,10 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
       - name: Install SuperExtract
         run: pip install -e ".[dev]"
-      - name: Run portable unit & integration tests
-        run: python -m pytest tests -q
+      - name: Run portable unit & integration tests (core & Apex)
+        run: python -m pytest tests --ignore=tests/test_onnx_tier2_and_calibration.py --ignore=tests/test_ultra_v3.py -q
+      - name: Run ONNX & ultra preset tests (isolated process)
+        run: python -m pytest tests/test_onnx_tier2_and_calibration.py tests/test_ultra_v3.py -q
       - name: Run example scripts
         run: |
           python examples/basic.py

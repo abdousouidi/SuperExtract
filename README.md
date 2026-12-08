@@ -2,6 +2,7 @@
 
 **Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention**
 
+[![CI](https://github.com/abdousouidi/SuperExtract/actions/workflows/ci.yml/badge.svg)](https://github.com/abdousouidi/SuperExtract/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![PyMuPDF: AGPL-3.0](https://img.shields.io/badge/PyMuPDF%20Dep-AGPL--3.0-orange.svg)](THIRD_PARTY_LICENSES.md)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
@@ -32,8 +33,8 @@ flowchart LR
     C --> D["Vector + Booktabs Table Reconstruction"]
     D --> E["Compositional SI Unit Algebra & Metrology"]
     E --> F{"Zero-Output Conservation Gate"}
-    F -- "Clean / Resolved" --> G["Schema Binder (H1-H6) & Abstention (e = empty)"]
-    F -- "Alarmed Page j" --> H["Targeted Visual Escalation (e.g., Docling)"]
+    F -->|"Clean / Resolved"| G["Schema Binder (H1-H6) & Abstention (e = empty)"]
+    F -->|"Alarmed Page j"| H["Targeted Visual Escalation (e.g., Docling)"]
     H --> G
     G --> I["DocumentGraph (JSON / Markdown / JATS XML)"]
 ```

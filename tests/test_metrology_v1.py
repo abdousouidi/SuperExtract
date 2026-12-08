@@ -713,7 +713,7 @@ def test_multiscale_consensus_rejects_noise_and_catches_real_cmap_corruption() -
         assert any(m.raw == "+42.8" and m.value == pytest.approx(42.8) for m in r_c1_off.measurements)
 
         r_c1_auto = Pipeline(verify_numbers="auto", cmap_decrypt=False).run(c1_pdf)
-        assert r_c1_auto.metadata["verification_stats"]["mismatched"] >= 4
+        assert r_c1_auto.metadata["verification_stats"]["mismatched"] >= 3  # Ubuntu Tesseract 5.3 flags 3/4, macOS 5.5 flags 4/4 (0 when off)
 
         r_c2_auto = Pipeline(verify_numbers="auto", cmap_decrypt=False).run(c2_pdf)
         assert r_c2_auto.metadata["verification_stats"]["mismatched"] == 5
