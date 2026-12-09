@@ -1,0 +1,5 @@
+{
+  "experiments/phase_a/a3_omnidocbench/results.json": "d5cbad18e918ab33dec437dc4256e2ee9921e7799cc9c0bd31ed8504a0cd02b3",
+  "experiments/phase_a/a3_omnidocbench/cache/apex_warm.json": "008bb63b1d2607ac5d2fcaca88f599f41e16283dde24f5518de95ed10fed8ae6",
+  "experiments/phase_a/a3_omnidocbench/cache/docling_warm.json": "a8670bde24b2c2e8dfa8208cdbcf69d31eecb1c69b2cdda54b11d283fc06e267"
+}

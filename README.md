@@ -6,10 +6,9 @@
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![PyMuPDF: AGPL-3.0](https://img.shields.io/badge/PyMuPDF%20Dep-AGPL--3.0-orange.svg)](THIRD_PARTY_LICENSES.md)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
-[![IJDAR 2026](https://img.shields.io/badge/Paper-IJDAR%202026%20(Under%20Review)-2ea44f.svg)](CITATION.cff)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24974137.svg)](https://doi.org/10.5281/zenodo.24974137)
 
-> **Accompanying Article:** Mohamed Abdou Souidi, *"SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention,"* submitted to the *International Journal on Document Analysis and Recognition (IJDAR)* (2026).
+> **Research manuscript:** *SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention*. The DOI above identifies the frozen software, not the research manuscript or later analysis.
 
 ---
 
@@ -43,7 +42,7 @@ flowchart LR
 
 ---
 
-## Headline Benchmark Results (IJDAR 2026)
+## Benchmark results
 
 ### 1. Zero-Touch STM-Eval (27 Open-Access 2026 Articles, 102 JATS Tables)
 
@@ -56,18 +55,18 @@ flowchart LR
 | `pymupdf4llm` | 0.5602 | 0.4886 | 0.7786 | 0.8881 | 0.8166 | 422.5 | 409.5 / 635.6 |
 | `pdfplumber` (raw) | 0.3251 | 0.2534 | 0.3330 | 0.3734 | 0.3299 | **82.6** | 162.8 / **280.4** |
 
-*\*Warm Docling `435.7 s` excludes `4.65 s` model initialization (`440.4 s` including initialization). Paired 95% CIs between SE-Native and Docling span zero across all five structural metrics while SE-Native uses `2.76×` less warm runtime and `2.23×` less warm RSS. Against TATR (`p <= 0.0017` on Table F1, TEDS, GriTS) and Marker (`27/0/0` W/T/L, `p < 0.0001`), unadjusted exploratory gains are statistically significant.*
+*\*Warm Docling `435.7 s` excludes `4.65 s` model initialization (`440.4 s` including initialization). Paired 95% CIs between SE-Native and Docling span zero across all five structural metrics while the observed warm times are 157.7 s versus 435.7 s and peak **parent-process** RSS is 358.3 versus 800.2 MiB. Against TATR (`p <= 0.0017` on Table F1, TEDS, GriTS) and Marker (`27/0/0` W/T/L, `p < 0.0001`), unadjusted exploratory gains are statistically significant.*
 
 ### 2. Conservation-Gated Hybrid Escalation (`SE-Native + Docling 2.152.0`)
 
 - **STM-Eval (524 pages):** Escalates only **`9/524` (`1.7%`)** alarmed pages, keeping `21/27` papers at pure-PDF cold median RSS (`137.0 MiB`) and **`2.05×` faster** warm runtime than full-corpus Docling including initialization (`215.2` vs. `440.4 s`). Commit-on-Clearance clears `1/9` layout alarms (vs. `0/9` for Random-9) and diagnoses `8/9` as dimensionless or unparsed compound-unit tables.
-- **OmniDocBench v1.0 Born-Digital Academic Subset (58 pages, 79 tables):** Escalates **`22/58` (`37.9%`)** pages; **Hybrid Unconditional Replace** recovers **`+0.059` to `+0.110`** across all five structural metrics (unadjusted exploratory Wilcoxon `p <= 0.0018`) while cutting warm runtime by `29%` (`342.1` vs. `482.3 s`).
+- **OmniDocBench (58 pages):** The retrospective alarm replay reached 0.6708 HTML TEDS (native-only 0.5964; full Docling 0.7650). At the same 22-page budget, uniform selection had expected score 0.6603 and fewest-native-tables-first reached 0.7202 (0.7015 averaged over ties). This is a structural replay, not measured end-to-end speed or validated measurement recovery. See the [portable routing diagnostic](revision_diagnostic/README.txt).
 
 ### 3. Font-Map Repair, Specificity & Abstention
 
 - **Corrupted `/ToUnicode` Stress (`C1`–`C5`):** Raw readers score `0.134` SI F1; opt-in font-map repair + risk-gated OCR achieves **`1.000` SI F1** with zero mismatch flags on clean `pdflatex` controls (`L1`–`L6`).
 - **Table-Free Specificity:** **`0/5`** false-positive tables across 80 pages of unseen table-free 2026 articles.
-- **Abstention & Calibration:** Deterministic abstention raises STM-Eval retained scalar precision from **`37.3%` (`156/418`) to `75.2%` (`167/222`)** at `53.1%` retention (`40.6%` recall); post-hoc 15-feature $L_2$-logistic calibration cuts pooled unseen 10-bin ECE by **`61%`** (`0.4444 -> 0.1730`).
+- **Historical checkpoints:** Within 25 admitted tables, the prior checkpoint matched 156/418 retained outputs and the revision matched 167/222, with 53.1% retention and 167/411 reference recall. Twelve newly matching records in the same-anchor comparison lost a source-row current-density link. Agreement with parser-derived references is not verified scientific correctness. The offline calibration operating point had 47.5% observed error against the 20% tuning target.
 
 ---
 
@@ -254,12 +253,14 @@ python benchmarks/benchmark_cmap.py
 
 ## Citation
 
+Cite the archived software separately from the research manuscript.
+
 ```bibtex
-@article{souidi2026superextract,
-  author  = {Souidi, Mohamed Abdou},
-  title   = {SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention},
-  journal = {International Journal on Document Analysis and Recognition (IJDAR)},
-  year    = {2026},
-  note    = {Manuscript under review; accompanying software v1.1.0, Zenodo DOI: 10.5281/zenodo.24974137}
+@misc{souidi2026superextractsoftware,
+  author = {Souidi, Mohamed Abdou},
+  title = {SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention},
+  year = {2026},
+  howpublished = {Zenodo, software version 1.1.0},
+  doi = {10.5281/zenodo.24974137}
 }
 ```
