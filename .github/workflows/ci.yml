@@ -41,6 +41,17 @@ jobs:
           superextract extract benchmarks/pdflatex_corpus/L1_physics_thermal_twocol.pdf --apex --format json -o /tmp/l1.json
           superextract extract benchmarks/cmap_corpus/C1_cmap_sign_flip.pdf --cmap-decrypt --verify-numbers auto --format json -o /tmp/c1.json
           python -c "import json; d = json.load(open('/tmp/c1.json')); assert any('-42.8' in str(m.get('canonical')) for m in d['measurements']), d['measurements']"
+      - name: Compare installed wheel calibration with the source checkout
+        run: |
+          scratch="$(mktemp -d)"
+          python -m pip wheel --no-deps --wheel-dir "$scratch/dist" .
+          # Reuse the same dependency versions; ensure our package itself comes from the wheel.
+          python -m venv --system-site-packages "$scratch/venv"
+          "$scratch/venv/bin/python" -m pip install --no-deps --ignore-installed "$scratch"/dist/*.whl
+          cd "$scratch"
+          unset PYTHONPATH
+          "$scratch/venv/bin/superextract" extract "$GITHUB_WORKSPACE/benchmarks/pdflatex_corpus/L1_physics_thermal_twocol.pdf" --apex --format json -o "$scratch/l1-wheel.json"
+          "$scratch/venv/bin/python" -I "$GITHUB_WORKSPACE/.github/scripts/check_wheel_calibration.py" "$GITHUB_WORKSPACE" /tmp/l1.json "$scratch/l1-wheel.json"
       - name: Verify cryptographic freeze seal (superextract/)
         run: |
           python -c "

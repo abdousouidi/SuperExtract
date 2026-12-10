@@ -8,7 +8,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24974137.svg)](https://doi.org/10.5281/zenodo.24974137)
 
-> **Research manuscript:** *SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention*. The DOI above identifies the frozen software, not the research manuscript or later analysis.
+> **Research manuscript:** *SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention*. The DOI badge above identifies the frozen **v1.1.0** software used in the paper. The separate **v1.1.1** software DOI is [10.5281/zenodo.25051552](https://doi.org/10.5281/zenodo.25051552). Neither DOI identifies the manuscript.
 
 ---
 
@@ -77,12 +77,11 @@ flowchart LR
 Tested on **Python 3.10–3.12** (CI and `requirements-linux-lock.txt` target Python 3.12).
 
 ```bash
-git clone https://github.com/abdousouidi/SuperExtract.git
-cd SuperExtract
-pip install -e .
+# In the extracted maintenance source directory, or after applying its patch:
+python -m pip install .
 ```
 
-> **Note on Package Version & Cryptographic Seal:** Distribution metadata and the Zenodo release are tagged `1.1.0`, while `superextract/__init__.py` intentionally retains `__version__ = "1.0.0"` untouched to preserve exact byte-for-byte SHA-256 parity with the `M6.4` freeze seal (`results/milestone_6_4_v12_pub/freeze.json`).
+> **Note on Package Version & Cryptographic Seal:** This maintenance release reports `1.1.1` through `importlib.metadata.version("superextract")`. The archived benchmark and its Zenodo DOI remain at `1.1.0`; `superextract/__init__.py` intentionally retains `__version__ = "1.0.0"` untouched to preserve exact byte-for-byte SHA-256 parity with the `M6.4` freeze seal (`results/milestone_6_4_v12_pub/freeze.json`).
 
 Optional extras:
 
@@ -99,8 +98,8 @@ For risk-gated OCR digit verification (`--verify-numbers auto`), install **Tesse
 ### Pinned Linux Docker Environment
 
 ```bash
-docker build -t superextract:1.1.0 .
-docker run --rm --memory=4g --cpus=1 superextract:1.1.0 python -m pytest tests -q
+docker build -t superextract:1.1.1 .
+docker run --rm --memory=4g --cpus=1 superextract:1.1.1 python -m pytest tests -q
 ```
 
 ---
@@ -161,6 +160,8 @@ python examples/cmap_repair_demo.py
 
 ## Reproducibility & Paper Verification
 
+Running `python reproduce_paper.py` alone prints the available commands; it runs no tests. The `verify` and `all` suites also need private v8 inputs that are not distributed. To check the public files without them, run the integrity check below. For the 27-paper benchmark, use the acquisition and replay commands in section 3.
+
 ### 1. Verify Cryptographic Integrity
 
 ```bash
@@ -199,7 +200,13 @@ python benchmarks/benchmark_cmap.py
 - **Warm-daemon & GriTS/Wilcoxon statistics:** `paper/run_warm_benchmark.py`, `paper/compute_ijdar_stats_and_grits.py`
 - **Conservation-gated hybrid escalation:** `paper/run_hybrid_escalation.py` -> `experiments/phase_a/a1_hybrid_escalation/results.json`
 - **External neural comparators (requires Docling/TATR/Marker installed):** `paper/run_step_a2_tatr.py`, `paper/run_step_a2_marker.py`
-- **OmniDocBench v1.0 academic subset (requires OmniDocBench v1.0 PDFs):** `paper/run_step_a3_omnidocbench.py`
+- **OmniDocBench v1.0 academic subset:** The redistribution contains only identifiers, 79 annotation hashes for 58 pages, and derived scores. To rebuild the table annotations locally, obtain the official [v1_0 annotations](https://huggingface.co/datasets/opendatalab/OmniDocBench/blob/v1_0/OmniDocBench.json) and the matching `ori_pdfs/` under the [upstream research/noncommercial use terms](https://huggingface.co/datasets/opendatalab/OmniDocBench#copyright-statement). From the repository root run:
+
+  ```sh
+  python experiments/phase_a/a3_omnidocbench/rebuild_omnidocbench_manifest.py --annotations /path/to/OmniDocBench.json --pdf-root /path/to/dataset
+  ```
+
+  This checks each annotation against its stored hash and writes a new local `manifest_v10.json`; keep that file and the downloaded inputs out of redistributions. `paper/run_step_a3_omnidocbench.py` is the historical full evaluation script; the simpler [routing replay](revision_diagnostic/README.txt) needs no publisher inputs or raw annotations.
 - **Post-hoc $L_2$-logistic uncertainty calibrator:** `experiments/phase_b/conformal_calibrator.py`
 
 ---

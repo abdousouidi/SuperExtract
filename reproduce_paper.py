@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import argparse
-from hashlib import file_digest
+from hashlib import sha256
 from importlib.util import module_from_spec, spec_from_file_location
 import json
 import os
@@ -30,8 +30,11 @@ ENV = {
 
 
 def _sha256(path: Path) -> str:
+    digest = sha256()
     with path.open("rb") as fh:
-        return file_digest(fh, "sha256").hexdigest()
+        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
 def run_step(label: str, cmd: list[str]) -> None:
@@ -41,7 +44,11 @@ def run_step(label: str, cmd: list[str]) -> None:
 
 def verify_locked_hashes() -> None:
     if not V8_ADDENDUM.is_file():
-        raise SystemExit(f"Missing locked addendum: {V8_ADDENDUM}")
+        raise SystemExit(
+            f"Missing locked addendum: {V8_ADDENDUM}. Suites 'verify' and 'all' "
+            "require the original v8 audit inputs, which are not distributed. "
+            "See --help for the portable Pub-Eval procedure."
+        )
     actual = _sha256(V8_ADDENDUM)
     if actual != V8_ADDENDUM_SHA:
         raise SystemExit(f"Locked addendum SHA-256 mismatch: {actual} != {V8_ADDENDUM_SHA}")
@@ -67,6 +74,11 @@ def verify_pub_eval_seal(reference_root: Path | None) -> None:
         "scorer": ROOT / "benchmarks/v9_unseen/score.py",
     }
     for name, path in inputs.items():
+        if not path.is_file():
+            raise SystemExit(
+                f"Missing frozen Pub-Eval {name}: {path}. Follow the README steps "
+                "to fetch checked inputs and rebuild gold before replay."
+            )
         if _sha256(path) != seal["inputs"][name]:
             raise SystemExit(f"Pub-Eval frozen {name} hash mismatch: {path}")
 
@@ -81,8 +93,41 @@ def verify_pub_eval_seal(reference_root: Path | None) -> None:
             raise SystemExit(f"Pub-Eval {arm} module tree differs from the freeze: {tree}")
 
 
+def _score_claims(scoring, pred: list[dict], truth: list[dict]) -> dict:
+    """Retain the sealed all-record score; independently match the retained set."""
+    full = scoring.claim_score(pred, truth)
+    # Same abstention definition as the frozen scorer; do not alter its source seal.
+    retained = [
+        p for p in pred
+        if "scope_binding_abstained" not in p.get("review_flags", ())
+        and not (p.get("binding") or {}).get("unresolved_fields")
+    ]
+    if len(retained) != full["emitted"] - full["abstained"]:
+        raise ValueError("Retained-set predicate disagrees with the frozen scorer")
+    scored = scoring.claim_score(retained, truth)
+    return {**full, "retained": len(retained), "retained_correct": scored["correct"]}
+
+
+def _pooled_claim_summary(claims: list[dict]) -> dict:
+    counts = {
+        k: sum(c[k] for c in claims)
+        for k in ("correct", "emitted", "gold", "abstained", "accepted", "retained", "retained_correct")
+    }
+    # Undefined conditional ratios are JSON null, not zero (nor a fabricated denominator).
+    return {
+        **counts,
+        "claim_f1_macro": statistics.mean(c["f1"] for c in claims) if claims else 0.0,
+        "claim_f1_pooled": 2 * counts["correct"] / max(1, counts["gold"] + counts["emitted"]),
+        "selective_precision": counts["retained_correct"] / counts["retained"] if counts["retained"] else None,
+        "retained_reference_recall": counts["retained_correct"] / counts["gold"] if counts["gold"] else None,
+        "coverage": counts["retained"] / counts["emitted"] if counts["emitted"] else None,
+    }
+
+
 def run_pub_eval_portable(out_dir: Path, reference_root: Path | None = None) -> None:
     """Run a verified current or historical Apex arm on the frozen Pub-Eval corpus."""
+    if sys.version_info < (3, 11):
+        raise SystemExit("Pub-Eval needs Python 3.11+ for its frozen worker; use Python 3.12 as in the README.")
     verify_pub_eval_seal(reference_root)
     v12 = ROOT / "benchmarks/v12_pub"
     v9 = ROOT / "benchmarks/v9_unseen"
@@ -149,7 +194,7 @@ def run_pub_eval_portable(out_dir: Path, reference_root: Path | None = None) -> 
         }
         if truth["claims"]:
             pred = scoring.scoped_claims(apex["claims"], truth["regions"])
-            item["claims"] = scoring.claim_score(pred, truth["claims"])
+            item["claims"] = _score_claims(scoring, pred, truth["claims"])
         per_paper[pmc] = item
         print(
             f"[{idx:02d}/{len(papers)}] [{paper['family']}] {pmc}: "
@@ -160,8 +205,6 @@ def run_pub_eval_portable(out_dir: Path, reference_root: Path | None = None) -> 
 
     all_rows = list(per_paper.values())
     claims = [r["claims"] for r in all_rows if "claims" in r]
-    counts = {k: sum(c[k] for c in claims) for k in ("correct", "emitted", "gold", "abstained", "accepted")}
-    non_abstained = max(1, counts["emitted"] - counts["abstained"])
     summary = {
         "arm": "m6_4_on" if reference_root is None else "m3b",
         "platform": platform.platform(),
@@ -171,11 +214,7 @@ def run_pub_eval_portable(out_dir: Path, reference_root: Path | None = None) -> 
         "claim_papers": len(claims),
         "table_f1": statistics.mean(r["table_f1"] for r in all_rows),
         "html_teds": statistics.mean(r["html_teds"] for r in all_rows),
-        "claim_f1_macro": statistics.mean(c["f1"] for c in claims) if claims else 0.0,
-        "claim_f1_pooled": 2 * counts["correct"] / max(1, counts["gold"] + counts["emitted"]),
-        "selective_precision": counts["correct"] / non_abstained,
-        "coverage": non_abstained / max(1, counts["emitted"]),
-        **counts,
+        **_pooled_claim_summary(claims),
         "total_time_s": sum(r["seconds"] for r in all_rows),
         "p95_s": replay.percentile([r["seconds"] for r in all_rows]),
         "median_parent_peak_mib": statistics.median(r["parent_peak_mib"] for r in all_rows),
@@ -192,12 +231,18 @@ def run_pub_eval_portable(out_dir: Path, reference_root: Path | None = None) -> 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Reproduce SuperExtract Milestone 6.4 verification, benchmarks, and LaTeX paper tables/figures."
+        description="Reproduce SuperExtract Milestone 6.4 benchmarks and paper artifacts.",
+        epilog=(
+            "No arguments: show this guide; no checks are run. "
+            "For the public 27-paper replay, use Python 3.12, fetch the frozen inputs "
+            "and rebuild the gold as described in the README, then run: "
+            "python reproduce_paper.py --suite pub_eval --out-dir replay/apex. "
+            "Suites verify and all additionally require the original, undistributed v8 audit inputs."
+        ),
     )
     parser.add_argument(
         "--suite",
         choices=("verify", "worker_tests", "core", "pub_eval", "artifacts", "all"),
-        default="verify",
         help=(
             "verify: v8 SHA-256 locks, perf_guard, and the full test suite; "
             "worker_tests: isolated PageWorker test module; "
@@ -217,7 +262,12 @@ def main() -> None:
         type=Path,
         help="With --suite pub_eval, replay the sealed M3B module tree in this directory.",
     )
+    if len(sys.argv) == 1:
+        parser.print_help()
+        return
     args = parser.parse_args()
+    if args.suite is None:
+        parser.error("select --suite (or run without arguments for the replay guide)")
     if args.reference_root is not None and args.suite != "pub_eval":
         parser.error("--reference-root requires --suite pub_eval")
 

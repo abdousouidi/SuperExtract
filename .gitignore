@@ -21,6 +21,7 @@ benchmarks/v12_pub/gold.json
 benchmarks/external_corpus/
 benchmarks/blind_holdout_*/
 experiments/phase_a/a3_omnidocbench/ori_pdfs/
+experiments/phase_a/a3_omnidocbench/manifest_v10.json
 experiments/phase_b/v13_unseen/sources/
 replay/
 

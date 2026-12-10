@@ -3,7 +3,8 @@
 
 Replay the packaged aggregate scores: python3 routing_equal_budget.py
 Rebuild its de-identified aggregate input from local project caches:
-  .venv/bin/python -B routing_equal_budget.py --project /path/to/SuperExtract
+  /path/to/SuperExtract/.venv/bin/python -B routing_equal_budget.py \
+      --project /path/to/SuperExtract --out-dir ./routing-rebuild
 No PDF content/boxes are written. This is not an end-to-end deployment run.
 """
 import argparse,csv,hashlib,json,random,statistics,sys
@@ -73,16 +74,57 @@ def analyze(rows):
         "uniform_random_expected":fixed+k/N*sum(tt),"fewest_native_tables":fixed+sum(tt[i] for i in few)}
     return ans
 
-def main():
-    p=argparse.ArgumentParser()
-    p.add_argument("--project",type=Path)
-    x=p.parse_args()
-    if x.project:
-        rows,meta=rebuild(x.project)
-        with CSV.open("x",newline="",encoding="utf-8") as f:
-            w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-        (HERE/"routing_source_hashes.json").write_text(json.dumps(meta,indent=2)+"\n")
-    else:
-        with CSV.open(newline="",encoding="utf-8") as f: rows=list(csv.DictReader(f))
-    print(json.dumps(analyze(rows),indent=2,sort_keys=True))
-if __name__=="__main__": main()
+def archived_csv_terminator():
+    # Git archives the CSV with LF; the journal supplement uses CRLF. Preserve
+    # only the mirror's text convention, never its scores, when rebuilding.
+    if CSV.is_file():
+        with CSV.open("rb") as f:
+            if f.readline().endswith(b"\r\n"):
+                return "\r\n"
+    return "\n"
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument("--project", type=Path, metavar="ROOT",
+                   help="Rebuild the aggregate from the original project's private caches.")
+    p.add_argument("--out-dir", type=Path, metavar="NEW_DIR",
+                   help="New directory for regenerated files (default: ./routing-rebuild).")
+    args = p.parse_args(argv)
+    if args.project is None:
+        if args.out_dir is not None:
+            p.error("--out-dir requires --project; normal replay only prints JSON.")
+        with CSV.open(newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        print(json.dumps(analyze(rows), indent=2, sort_keys=True))
+        return
+
+    dest = args.out_dir if args.out_dir is not None else Path("routing-rebuild")
+    if dest.exists() or dest.is_symlink():
+        p.error(f"Destination already exists: {dest}. Choose a new --out-dir; nothing is overwritten.")
+    try:
+        rows, meta = rebuild(args.project)
+    except FileNotFoundError as e:
+        p.error(f"Cache rebuild requires the original project and caches: {e.filename}")
+
+    result_text = json.dumps(analyze(rows), indent=2, sort_keys=True)
+    terminator = archived_csv_terminator()
+    # Claim a *new* workspace after input validation. Never modify a shipped
+    # file or overwrite a prior rebuild, including if another run races us.
+    try:
+        dest.mkdir(parents=True, exist_ok=False)
+    except FileExistsError:
+        p.error(f"Destination already exists: {dest}. Choose a new --out-dir.")
+    with (dest / CSV.name).open("x", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator=terminator)
+        w.writeheader()
+        w.writerows(rows)
+    for name, contents in (("routing_source_hashes.json", json.dumps(meta, indent=2)),
+                           ("routing_equal_budget.json", result_text)):
+        with (dest / name).open("x", encoding="utf-8", newline="\n") as f:
+            f.write(contents + "\n")
+    print(result_text)
+
+
+if __name__ == "__main__":
+    main()

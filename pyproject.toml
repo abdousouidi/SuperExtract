@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "superextract"
-version = "1.1.0"
+version = "1.1.1"
 description = "Native-PDF scientific table extraction, SI unit normalization, measurement conservation auditing, opt-in /ToUnicode CMap repair, and deterministic structural abstention."
 readme = "README.md"
 license = { text = "MIT" }
@@ -73,6 +73,9 @@ superextract = "superextract.cli:app"
 
 [tool.setuptools.packages.find]
 include = ["superextract*"]
+
+[tool.setuptools.package-data]
+"superextract.metrology" = ["calibration_map.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 title: "SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention"
-message: "If you use SuperExtract, please cite the frozen software release and specify the version you evaluated."
+message: "Please cite the software version you used. For the frozen manuscript benchmark, cite v1.1.0 (DOI 10.5281/zenodo.24974137), not this v1.1.1 maintenance release."
 type: software
 authors:
   - family-names: "Souidi"
     given-names: "Mohamed Abdou"
     email: "mohamedabdou.souidi@univ-saida.dz"
     orcid: "https://orcid.org/0000-0002-7034-9115"
-    affiliation: "Faculty of Mathematics, Computer Science and Telecommunications, University of Saida Dr. Moulay Tahar, Saida 20000, Algeria"
-version: "1.1.0"
-date-released: "2026-12-08"
+    affiliation: "Faculty of Mathematics, Informatics and Telecommunications, University of Saida Dr. Moulay Tahar, Saida 20000, Algeria"
+version: "1.1.1"
+doi: "10.5281/zenodo.25051552"
+date-released: "2026-12-10"
 license: "MIT"
-doi: "10.5281/zenodo.24974137"
 repository-code: "https://github.com/abdousouidi/SuperExtract"
 url: "https://github.com/abdousouidi/SuperExtract"
 keywords:
